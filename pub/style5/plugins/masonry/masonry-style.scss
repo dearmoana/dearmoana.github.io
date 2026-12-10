@@ -1,0 +1,74 @@
+@charset "utf-8";
+@import '../../css/variables';
+/*by. bellatrix*/
+
+
+
+.grid {
+	margin:{
+		right: -1.5%;
+		left: -1.5%;
+	};
+	width: auto $imp;
+}
+
+.grid-item {
+	margin:{
+		//right: 1.5%;
+		right: 4%;
+		bottom: 2.1875rem;
+		//left: 1.5%;
+		left: 4%;
+	};
+	//width: 30.333333%;
+	width: 42%;
+}
+
+.grid--counting .grid-item:before {
+	content: none;
+}
+
+
+
+/*responsive*/
+@include maxw(1280px) {
+	.grid {
+		margin:{
+			right: -2.5%;
+			left: -2.5%;
+		};
+	}
+
+	.grid-item {
+		margin:{
+			right: 2.5%;
+			left: 2.5%;
+		};
+		width: 45%;
+	}
+}//1280
+
+@include maxw(768px) {
+	.grid {
+		margin:{
+			right: -2%;
+			left: -2%;
+		};
+	}
+
+	.grid-item {
+		margin:{
+			right: 2%;
+			left: 2%;
+		};
+		width: 46%;
+	}
+}//768
+
+@include maxw(480px) {
+	.grid-item {
+		margin:{
+			bottom: 1.5625rem;
+		};
+	}
+}//480

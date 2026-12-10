@@ -1,0 +1,105 @@
+@charset "utf-8";
+@import '../../css/variables';
+/*by. bellatrix*/
+
+
+
+// header {
+// 	@include pos($fix, $t: 0, $l: 0, $z: 1);
+// 	width: 100%;
+// }
+
+.indicator {
+	position: $rel;
+	@include wh(100%, 3px);
+	//@include bgc($mcr);
+}
+
+.indicator-line {
+	@include pos($abs, $t: -2px, $l: 0);
+	@include wh(auto, 100%);
+	@include bgc($scr);
+	transition: width ease .3s, left cubic-bezier(.4, .95, .5, 1.5) .5s;
+}
+
+.hor-nav {
+	position: $rel;
+	height: 100%;
+
+	> ul {
+		@include full;
+		display: flex;
+		justify-content: center;
+
+		> li {
+			align-self: center;
+
+			a {
+				display: block;
+			}
+		}
+	}
+}//hor-nav
+
+.nav-item {
+	padding: .6rem 1.5rem;
+
+
+
+	//break
+	@include maxw(1280px) {
+		padding:{
+			right: .75rem;
+			left: .75rem;
+		};
+	}//1280
+}
+
+.nav-active {
+	color: $scr;
+}
+
+/*
+===================
+===================
+content
+===================
+===================
+*/
+
+/*
+.section {
+	position: $rel;
+	margin: 4rem auto;
+	padding: 2rem;
+	width: 90%;
+	max-width: 680px;
+	@include bgc(#fff);
+	border: $bdr;
+	box-shadow: 0 8px 16px rgba(50, 50, 90, 0.1), 0 2px 7px rgba(0, 0, 0, 0.07);
+
+	::before,
+	::after {
+		content: "";
+		@include pos($abs, $l: 50%, $z: -1);
+		-webkit-transform: translateX(-50%);
+		-ms-transform: translateX(-50%);
+		-o-transform: translateX(-50%);
+		transform: translateX(-50%);
+		@include bgc(darken($scr, 15%));
+	}
+
+	::before {
+		bottom: -13px;
+		width: 40%;
+		max-width: 200px;
+		height: 13px;
+	}
+
+	::after {
+		@include same(50px);
+		bottom: -25px;
+		@include radius(25px);
+	}
+}
+*/

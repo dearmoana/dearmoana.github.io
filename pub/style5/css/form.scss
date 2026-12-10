@@ -1,0 +1,1398 @@
+@charset "utf-8";
+@import 'variables';
+
+
+
+/*variables*/
+$form-padding: 25px;
+$form-item-height: 60px;
+$chkbox-ctrl: 17px;
+$agree-chk-width: 20px;
+$agree-chk-height: 20px;
+
+
+
+/*CHECKBOX*/
+.checkbox {
+	position: $rel;
+	padding:{
+		left: 1.375rem;
+	};
+	font-size: .8125rem;
+	line-height: $chkbox-ctrl;
+	@include ib-ctrl(top);
+	cursor: pointer;
+	@include prefix(user-select, none, webkit moz ms);
+
+	&:hover input ~ .checkmark {
+		border-color: $clr2;
+	}
+
+	input {
+		position: $abs;
+		@include same(0);
+		opacity: 0;
+		cursor: pointer;
+	}
+
+	.checkmark {
+		@include pos($abs, $t: 0, $l: 0);
+		@include same($chkbox-ctrl);
+		@include bgc( #fff);
+		@include bdr(1px, darken($bdr-clr, 10%));
+
+		&::after {
+			content: "";
+			@include pos($abs, $t: 3px, $l: 6px);
+			@include wh(4px, 6px);
+			@include bdr2(right, bottom, 1px, $clr2);
+			@include rotate(45);
+			display: none;
+		}
+	}
+
+	input:checked ~ .checkmark {
+		@include bgc($clr2);
+		border: 0;
+
+		&::after {
+			top: 4px;
+			left: 7px;
+			display: block;
+			border-color: #fff;
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(480px) {
+		font-size: .75rem;
+	}//480
+}//checkbox
+
+
+
+/*RADIO*/
+.radio {
+	position: $rel;
+	padding:{
+		left: 28px;
+	};
+	@include ib-ctrl;
+	cursor: pointer;
+	@include prefix(user-select, none, webkit moz ms);
+
+	&:nth-of-type(1) ~ .radio {
+		margin:{
+			left: 15px;
+		};
+	}
+
+	&:hover {
+		color: $clr2;
+	}
+
+	input[type=radio] {
+		position: $abs;
+		opacity: 0;
+		cursor: pointer;
+	}
+
+	.checkmark {
+		@include pos($abs, $t: 50%, $l: 0);
+		@include wh(22px, 22px);
+		@include bgc(darken($gray, 5%));
+		@include radius(50%);
+		@include translateY(-50%);
+
+		&::after {
+			content: "";
+			@include pos($abs, $t: 8px, $l: 8px);
+			@include same(6px);
+			@include radius(50%);
+			@include bgc(#fff);
+			display: none;
+		}
+	}
+
+	&:hover input ~ .checkmark {
+		@include bgc(darken($gray, 5%));
+	}
+
+	input:checked ~ .checkmark {
+		@include bgc($bgc);
+
+		&::after {
+			display: block;
+		}
+	}
+}//radio
+
+
+
+/*SELECT*/
+.select {
+	padding:{
+		right: 2.5rem;
+		left: .9375rem;
+	};
+	@include wh(100%, $form-item-height);
+	line-height: $form-item-height;
+	@include ib-ctrl;
+	@include bgi(img/sub, select_down_arrow, png);
+	@include bgc(#fff);
+	@include bgp(95% 50%);
+	transition: border-color .1s ease-in-out, box-shadow .1s ease-in-out;
+	outline: none $imp;
+	@include bdr(1px, darken($bdr-clr, 3%));
+
+	&:hover {
+		@include bdr(1px, #222);
+	}
+
+	&:focus {
+		@include bdr(1px, #222);
+		box-shadow: 0 3px 5px 0 rgba(0,0,0,.2);
+		outline: none;
+	}
+
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		font-size: .75rem;
+	}//768
+}//select
+
+
+
+/*CONTENTS BOTTOM BUTTON*/
+.contents-btm-btn {
+	font-size: 0;
+	text-align: center;
+
+	&:not(.full) {
+		margin:{
+			right: -10px;
+		};
+	}
+
+	&.full {
+		margin:{
+			bottom: -10px;
+		};
+
+		a,
+		button {
+			margin:{
+				right: auto;
+				bottom: 10px;
+			};
+			width: 100%;
+		}
+	}
+
+	&.other-type {
+		a,
+		button {
+			font-weight: 600;
+			letter-spacing: .06rem;
+			@include bgc(lighten($bgc, 10%));
+		}
+	}
+
+	a,
+	button {
+		margin:{
+			right: 10px;
+		};
+		padding:{
+			right: .9375rem;
+			left: .9375rem;
+		};
+		min-width: 120px;
+		height: $form-item-height;
+		font-size: .9375rem;
+		line-height: $form-item-height;
+		white-space: nowrap;
+	}
+
+	a {
+		@include ib-ctrl;
+	}
+
+	.large {
+		font-size: 1.25rem;
+	}
+
+	.medium {
+		font-size: 1.125rem;
+	}
+
+	.small {
+		font-size: 1rem;
+	}
+
+	.cancel {
+		color: lighten($clr, 35%);
+		@include bgc(darken($gray, 5%));
+	}
+
+	.ok {
+		color: #fff;
+		@include bgc($clr);
+	}
+
+	.login {
+		@include font($n, #fff, 500);
+		@include bgc($clr1);
+	}
+
+	.etc {
+		@include font($n, #fff, 300);
+		@include bgc($clr2);
+	}
+
+	.print,
+	.home {
+		font-weight: 600;
+		@include bdr-ctrl(1px, darken($bdr-clr, 65%) $imp);
+		@include bdr(1px, $bdr-clr);
+
+		i {
+			@include pos($rel, $t: 1px);
+			margin:{
+				right: 5px;
+			};
+		}
+	}
+
+	.next {
+		color: #fff;
+		@include bgc($clr2);
+	}
+
+	.bdr-btn {
+		font-size: .875rem;
+		@include bdr(1px, $clr3);
+	}
+
+
+
+	/*responsive*/
+	@include maxw(960px) {
+		.large {
+			font-size: 1.125rem;
+		}
+
+		.small {
+			font-size: .9375rem;
+		}
+	}//960
+
+	@include maxw(768px) {
+		a,
+		button {
+			min-width: 100px;
+			height: $form-item-height - 10;
+			font-size: .75rem;
+			line-height: $form-item-height - 10;
+		}
+
+		.large {
+			font-size: 1rem;
+		}
+
+		.small {
+			font-size: .875rem;
+		}
+
+		.bdr-btn {
+			font-size: .75rem;
+		}
+	}//768
+
+	@include maxw(480px) {
+		a,
+		button {
+			min-width: 85px;
+			height: $form-item-height - 20;
+			line-height: $form-item-height - 20;
+		}
+	}//480
+}//contents-btm-btn
+
+
+
+/*FORM*/
+.form {
+	.row {
+		@include fix-after;
+
+		&:nth-of-type(1) ~ .row {
+			margin:{
+				top: $form-padding;
+			};
+		}
+
+		.lab {
+			margin:{
+				bottom: 10px;
+			};
+			display: block;
+		}
+
+		input[readonly] {
+			padding:{
+				right: 0;
+				left: 0;
+			};
+			@include bgn;
+			@include bdr-ctrl(1px, $trans $trans darken($bdr-clr, 10%));
+
+			&:focus {
+				@include bdr-ctrl(1px, $trans $trans darken($bdr-clr, 10%) $imp);
+			}
+		}
+	}
+
+	input[type=text],
+	input[type=password] {
+		padding:{
+			right: .9375rem;
+			left: .9375rem;
+		};
+		@include wh(100%, $form-item-height);
+		line-height: $form-item-height;
+		@include ib-ctrl;
+	}
+
+	input[type=text],
+	input[type=password],
+	textarea {
+		@include bdr(1px, darken($bdr-clr, 3%));
+
+		&:focus {
+			border-color: darken($bdr-clr, 35%) $imp;
+			outline: 0;
+		}
+	}
+
+	&.other-type {
+		label {
+			margin:{
+				bottom: 8px;
+			};
+			font-size: .8125rem;
+			letter-spacing: -.04rem;
+			@include ib-ctrl;
+		}
+
+		.insert-btn {
+			button.btn {
+				height: $form-item-height - 10;
+				line-height: $form-item-height - 10;
+			}
+		}
+
+		input[type=text],
+		input[type=password] {
+			height: $form-item-height - 10;
+			line-height: $form-item-height - 10;
+		}
+
+
+		input[type=text],
+		input[type=password],
+		textarea {
+			@include bgn;
+			@include bdr-ctrl(0 0 1px, darken($bdr-clr, 10%));
+		}
+	}
+
+	textarea {
+		padding: .9375rem;
+		width: 100%;
+		line-height: 1.65;
+	}
+
+	.pw-desc {
+		margin:{
+			top: 10px;
+		};
+		@include font(.75rem, $clr2);
+		@include inline-ctrl(1.45, -.04rem);
+	}
+
+	.insert-btn {
+		label {
+			width: 100%;
+		}
+
+		button.btn {
+			height: $form-item-height;
+			line-height: $form-item-height;
+		}
+
+		input[type=text],
+		input[type=password] {
+			@include calc(width, '100% - 80px');
+		}
+
+		.btn {
+			margin:{
+				left: -4px;
+			};
+			@include wh(80px, $form-item-height);
+			@include font(.8125rem, #fff);
+			line-height: $form-item-height;
+			@include bgc(lighten($bgc, 30%));
+		}
+	}
+
+	.lab {
+		@include font(.75rem, lighten($clr, 20%), 500);
+	}
+
+	.col-2,
+	.col-3,
+	.col-4 {
+		.col {
+			&:nth-of-type(1) ~ .col {
+				margin:{
+					left: 4%;
+				};
+			}
+		}
+	}
+
+	.col-1 {
+		.col {
+			&:nth-of-type(1) ~ .col {
+				margin:{
+					top: 10px;
+				};
+			}
+		}
+	}
+
+	.col-2 {
+		.col {
+			width: 48%;
+			float: left;
+		}
+	}
+
+	.col-3 {
+		.col {
+			width: 30.666%;
+			float: left;
+		}
+	}
+
+	.col-4 {
+		.col {
+			width: 22%;
+			float: left;
+		}
+	}
+
+	.save-id {
+		@include font(.75rem, lighten($clr, 15%));
+		@include inline-ctrl($chkbox-ctrl, -.06rem);
+
+		> a {
+			@include ib-ctrl(top);
+
+			&:nth-of-type(1) ~ a {
+				margin:{
+					left: 10px;
+				};
+			}
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		&.other-type {
+			label {
+				font-size: .75rem;
+			}
+		}
+
+		.insert-btn {
+			input[type=text],
+			input[type=password] {
+				@include calc(width, '100% - 65px');
+			}
+
+			.btn {
+				width: 65px;
+				font-size: .75rem;
+			}
+		}
+
+		.col-2,
+		.col-3,
+		.col-4 {
+			.col {
+				margin:{
+					left: auto $imp;
+				};
+				width: 100% $imp;
+
+				&:nth-of-type(1) ~ .col {
+					margin:{
+						top: 15px;
+					};
+				}
+			}
+		}
+	}//768
+}//form
+
+
+
+/*FILE*/
+.file {
+	padding:{
+		bottom: 1.5625rem;
+	};
+	//border-bottom: $bdr;
+
+	> div {
+		margin:{
+			top: 15px;
+		};
+	}
+
+	.attached-file {
+		> div {
+			&:nth-of-type(1) ~ div {
+				margin:{
+					top: 10px;
+				};
+			}
+		}
+
+		.lab {
+			line-height: 1.5;
+
+			&:nth-last-child(1) {
+				margin:{
+					right: 0;
+				};
+				border-right: 0;
+			}
+		}
+
+		.del {
+			padding: .9375rem 1.25rem 1.125rem;
+			@include bdr(1px, darken($bdr-clr, 3%));
+
+			input {
+				margin:{
+					left: 5px;
+				};
+				@include ib-ctrl;
+			}
+		}
+
+		.file-name {
+			margin:{
+				right: 8px;
+			};
+			font-size: .8125rem;
+
+			&::before {
+				content: "\ea94";
+				margin:{
+					right: 5px;
+				};
+				font-family: xeicon $imp;
+			}
+		}
+
+		small {
+			margin:{
+				left: 5px;
+			};
+			@include font(.625rem, $n, 600);
+		}
+	}
+
+	.browse-for-file {
+		> div {
+			@include ib-ctrl;
+		}
+
+		.pnm {
+			margin:{
+				left: 15px;
+			};
+
+			span {
+				@include same(30px, true);
+				text-align: center;
+				@include ib-ctrl;
+				border: $bdr;
+
+				&:nth-of-type(1) ~ span {
+					margin:{
+						left: -1px;
+					};
+				}
+
+				&:hover,
+				&:focus {
+					color: $clr1;
+				}
+			}
+		}
+	}
+
+	.explain {
+		margin:{
+			top: 10px;
+		};
+
+		p {
+			@include font(.75rem, lighten($clr, 25%), 300);
+			line-height: 1.45;
+		}
+	}
+}//file
+
+
+
+/*AGREE*/
+.agree {
+	font-size: .8125rem;
+	line-height: $agree-chk-height;
+
+	.chk {
+		position: $rel;
+		padding:{
+			top: 0;
+			right: 0;
+			bottom: .5rem;
+			left: $agree-chk-width + 10;
+		};
+		display: $ib;
+		cursor: pointer;
+		@include prefix(user-select, none, webkit moz ms);
+	}
+
+	.chk input {
+		position: $abs;
+		@include opacity(0, 0);
+	}
+
+	.chkbx {
+		@include pos($abs, 0, $n, $n, 0);
+		@include wh($agree-chk-width, $agree-chk-height);
+		@include bgi(img/form, form_check, png);
+	}
+
+	.chk input:checked ~ .chkbx {
+		@include bgi(img/form, form_check_on, png);
+	}
+
+	.content-view {
+		@include pos($rel, $t: 1px);
+		margin:{
+			left: 5px;
+		};
+		display: $ib;
+	}
+
+	.show {
+		cursor: pointer;
+	}
+}//agree
+
+
+
+/*AGREE CONTENT*/
+.agree-content {
+	h3 {
+		margin:{
+			bottom: 25px;
+		};
+		padding:{
+			bottom: .9375rem;
+		};
+		font-size: 1.25rem;
+		letter-spacing: -.08rem;
+		border-bottom: $bdr;
+	}
+
+	dl {
+		margin:{
+			bottom: -20px;
+		};
+		line-height: 1.45;
+	}
+
+	dt {
+		margin:{
+			bottom: 5px;
+		};
+		@include font(.875rem, $n, 500);
+	}
+
+	dd {
+		margin:{
+			bottom: 20px;
+		};
+		@include font(.75rem, $n, 300);
+	}
+
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		h3 {
+			@include font(1rem, $n, 600);
+		}
+	}//768
+}//agree-content
+
+
+
+/*FORM COMMON*/
+.form-common {
+	.form {
+		margin:{
+			top: 35px;
+		};
+	}
+
+	.contents-btm-btn {
+		margin:{
+			top: 30px;
+		};
+	}
+
+	[class*=hvr-] {
+		&::before {
+			@include bgc($clr3);
+		}
+
+		&:hover {
+			color: #fff;
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(960px) {
+		#contents {
+			padding:{
+				right: $space-b1;
+				left: $space-b1;
+			};
+		}
+	}//960
+
+	@include maxw(768px) {
+		#contents {
+			padding:{
+				right: $space-b2;
+				left: $space-b2;
+			};
+		}
+	}//768
+
+	@include maxw(480px) {
+		#contents {
+			padding:{
+				right: $space-b3;
+				left: $space-b3;
+			};
+		}
+	}//480
+}//form-common
+
+
+
+/*lOGIN*/
+.login-form {
+	#contents {
+		width: 40%;
+	}
+
+	.checkbox {
+		&:nth-of-type(1) ~ .checkbox {
+			margin:{
+				left: 10px;
+			};
+		}
+	}
+
+	.form {
+		padding: 5rem 6.25rem;
+		@include bgc(darken($gray, 2%));
+	}
+
+	.form-btm-contents {
+		margin:{
+			top: 50px;
+		};
+		padding:{
+			right: 1.875rem;
+			left: 1.875rem;
+		};
+		@include inline-ctrl(1.45, -.06rem, center);
+		@include fix-after;
+
+		> div {
+			padding:{
+				right: 1.5625rem;
+				left: 1.5625rem;
+			};
+			width: 50%;
+			float: left;
+		}
+
+		h5 {
+			margin:{
+				bottom: 15px;
+			};
+			@include font(.9375rem, $n, 300);
+		}
+	}
+
+	.find-idpw {
+		br {
+			display: none;
+		}
+	}
+
+	.join-member {
+		@include bdr1(left, 1px, $bdr-clr);
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1680px) {
+		.form-btm-contents {
+			padding:{
+				right: 0;
+				left: 0;
+			};
+		}
+	}//1680
+
+	@include maxw(1480px) {
+		#contents {
+			width: 50%;
+		}
+	}//1480
+
+	@include maxw(1280px) {
+		.find-idpw {
+			> div {
+				margin:{
+					right: auto;
+				};
+			}
+
+			br {
+				display: inline;
+			}
+
+			a {
+				&:nth-of-type(1) ~ a {
+					margin:{
+						top: 5px;
+					};
+				}
+			}
+		}
+	}//1280
+
+	@include maxw(960px) {
+		#contents {
+			width: 65%;
+		}
+
+		.form {
+			padding: 3.75rem 4.375rem;
+		}
+	}//960
+
+	@include maxw(768px) {
+		#contents {
+			width: 75%;
+		}
+
+		.form {
+			padding:{
+				right: 3.75rem;
+				left: 3.75rem;
+			};
+		}
+
+		.form-btm-contents {
+			h5 {
+				font-size: .8125rem;
+			}
+		}
+	}//768
+
+
+	@include maxw(640px) {
+		#contents {
+			width: 85%;
+		}
+	}//640
+
+	@include maxw(480px) {
+		#contents {
+			width: 100%;
+		}
+
+		.form {
+			padding: 2.5rem;
+		}
+	}//480
+}//login-form
+
+
+
+/*FIND*/
+.find-form {
+	#contents {
+		width: 27.5%;
+	}
+
+	.form {
+		padding:{
+			top: 2.1875rem;
+			right: 5rem;
+			bottom: 3.125rem;
+			left: 5rem;
+		};
+		@include bdr-ctrl(3px 0 1px, darken($bdr-clr, 65%));
+
+		.row {
+			&:nth-of-type(1) ~ .row {
+				margin:{
+					top: 20px;
+				};
+			}
+		}
+	}
+
+	.find-after {
+		text-align: center;
+
+		li {
+			&:nth-of-type(1) {
+				i {
+					padding: .9375rem;
+					@include font(1.875rem, #fff);
+					display: $ib;
+					@include bgc($clr2);
+					@include radius(50px);
+				}
+			}
+
+			&:nth-of-type(2) {
+				margin:{
+					top: 30px;
+				};
+
+				strong {
+					@include font(1.4375rem, $clr1, 600);
+					letter-spacing: -.06rem;
+				}
+			}
+
+			&:nth-of-type(3) {
+				margin:{
+					top: 20px;
+				};
+				font-size: .8125rem;
+				line-height: 1.65;
+			}
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1680px) {
+		#contents {
+			width: 40%;
+		}
+	}//1680
+
+	@include maxw(1400px) {
+		#contents {
+			width: 55%;
+		}
+	}//1400
+
+	@include maxw(960px) {
+		#contents {
+			width: 70%;
+		}
+
+		.form {
+			padding:{
+				right: 3.75rem;
+				left: 3.75rem;
+			};
+		}
+	}//960
+
+	@include maxw(768px) {
+		#contents {
+			width: 85%;
+		}
+	}//768
+
+	@include maxw(560px) {
+		#contents {
+			width: 90%;
+		}
+
+		.form {
+			padding:{
+				right: 1.875rem;
+				left: 1.875rem;
+			};
+		}
+	}//560
+
+	@include maxw(480px) {
+		#contents {
+			width: 100%;
+		}
+	}//480
+}//find-form
+
+
+
+/*JOIN COMMON*/
+.join-common {
+	#contents {
+		width: 35%;
+	}
+
+	.join-step-list {
+		margin:{
+			top: 30px;
+			bottom: 30px;
+		};
+		width: 100%;
+		display: table;
+		@include bdr2(top, left, 1px, $bdr-clr);
+
+		li {
+			padding:{
+				top: 1.125rem;
+				bottom: 1.125rem;
+			};
+			width: 33.33333%;
+			@include font(1.125rem, $n, 300);
+			@include inline-ctrl($n, -.06rem, center);
+			@include tc-ctrl;
+			@include bdr2(right, bottom, 1px, $bdr-clr);
+		}
+
+		.on {
+			@include font($n, #fff, 500);
+			@include bgc($clr2);
+		}
+	}
+
+	.contents-btm-btn {
+		margin:{
+			top: 50px;
+		};
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1600px) {
+		#contents {
+			width: 50%;
+		}
+	}//1600
+
+	@include maxw(960px) {
+		#contents {
+			width: 65%;
+		}
+	}//960
+
+	@include maxw(768px) {
+		#contents {
+			width: 75%;
+		}
+
+		.join-step-list {
+			li {
+				padding:{
+					top: .9375rem;
+					bottom: .9375rem;
+				};
+				font-size: 1rem;
+			}
+		}
+	}//768
+
+	@include maxw(480px) {
+		#contents {
+			padding: 3.125rem 2.5rem;
+			width: 100%;
+		}
+
+		.join-step-list {
+			li {
+				font-size: .875rem;
+			}
+		}
+	}//480
+
+	@include maxw(360px) {
+		.join-step-list {
+			li {
+				@include font(.75rem, $n, 400);
+			}
+		}
+	}//360
+}//join-common
+
+/*JOIN*/
+.join-step1 {
+	#contents {
+		@include bdr(1px 0 1px, darken($bdr-clr, 30%));
+	}
+
+	.item {
+		margin:{
+			top: 50px;
+		};
+
+		.checkbox {
+			&:nth-of-type(1) ~ .checkbox {
+				margin:{
+					left: 10px;
+				};
+			}
+		}
+	}
+
+	.item-top {
+		margin:{
+			bottom: 15px;
+		};
+		padding:{
+			right: .9375rem;
+			left: .9375rem;
+		};
+		width: 100%;
+		display: table;
+	}
+
+	.item-title,
+	.item-agree {
+		@include tc-ctrl;
+	}
+
+	.item-title {
+		margin:{
+			bottom: 10px;
+		};
+		font-size: .9375rem;
+		@include inline-ctrl(1.45, -.06rem);
+	}
+
+	.item-agree {
+		margin:{
+			top: 20px;
+		};
+		@include inline-ctrl($n, -.04rem, right);
+	}
+
+	.item-content {
+		height: 200px;
+		@include bdr(1px, $bdr-clr);
+		overflow-y: auto;
+
+		p {
+			padding: 1.875rem;
+			@include font(.875rem, lighten($clr, 25%));
+			@include inline-ctrl(1.65, -.04rem, justify, .04rem);
+		}
+	}
+
+	.all-agree {
+		margin:{
+			top: 50px;
+		};
+		@include font(0, $n, 300);
+		@include inline-ctrl($n, -.08rem, center);
+
+		.checkbox {
+			padding:{
+				left: 29px;
+			};
+			font-size: 1.125rem;
+			line-height: $chkbox-ctrl + 4;
+
+			.checkmark {
+				@include same($chkbox-ctrl + 4);
+
+				&::after {
+					left: 6px;
+					top: 3px;
+					@include wh(5px, 9px);
+					border-width: 2px;
+					border-color: #fff;
+				}
+			}
+
+			.checkmark,
+			&:hover input ~ .checkmark {
+				@include bdr(2px, darken($bdr-clr, 50%));
+			}
+
+			input:checked ~ .checkmark {
+				border: 0;
+
+				&::after {
+					top: 5px;
+					left: 8px;
+				}
+			}
+		}//checkbox-container
+	}
+
+
+
+	/*responsive*/
+	@include maxw(960px) {
+		.item-content {
+			height: 150px;
+
+			p {
+				padding: 1.25rem;
+			}
+		}
+	}//960
+
+	@include maxw(768px) {
+		.item-top {
+			padding:{
+				right: 0;
+				left: 0;
+			};
+		}
+
+		.item-title {
+			font-size: .875rem;
+		}
+
+		.item-content {
+			p {
+				font-size: .8125rem;
+			}
+		}
+
+		.all-agree {
+			.checkbox {
+				font-size: .9375rem;
+			}
+		}
+	}//768
+
+	@include maxw(640px) {
+		.item-content {
+			p {
+				padding: 1.25rem;
+			}
+		}
+	}//640
+
+	@include maxw(480px) {
+		.item-title {
+			font-size: .75rem;
+		}
+
+		.item-content {
+			height: 100px;
+
+			p {
+				padding: .75rem .9375rem;
+				font-size: .75rem;
+			}
+		}
+	}//480
+}//join-step1
+
+.join-step2 {
+	.form {
+		margin:{
+			top: 50px;
+		};
+		padding: 3.125rem;
+		@include bgc(lighten($gray, .5%));
+		@include bdr2(top, bottom, 1px, darken($bdr-clr, 35%));
+
+		.row {
+			&:nth-of-type(1) ~ .row {
+				margin:{
+					top: $form-padding + 15;
+				};
+			}
+		}
+
+		&.other-type {
+			label {
+				margin:{
+					bottom: auto;
+				};
+			}
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		.form {
+			padding:{
+				right: 1.875rem;
+				left: 1.875rem;
+			};
+
+			.row {
+				&:nth-of-type(1) ~ .row {
+					margin:{
+						top: $form-padding;
+					};
+				}
+			}
+		}
+	}//768
+
+	@include maxw(480px) {
+		.form {
+			padding:{
+				right: .9375rem;
+				left: .9375rem;
+			};
+		}
+	}//480
+}//join-step2

@@ -1,0 +1,703 @@
+@charset "utf-8";
+@import 'variables';
+
+
+
+/*style1*/
+.form-container {
+	.field-container {
+		.inlineb-vtop {
+			width: 47.5%;
+
+			&:nth-of-type(2) {
+				margin-left: 5%;
+			}
+		}
+	}//field-container
+
+	//**************************************************media
+	.field-container {
+		@media screen and (max-width: 640px) {
+			.inlineb-vtop {
+				width: 100%;
+
+				&:nth-of-type(2) {
+					margin-top: 1rem;
+					margin-left: 0;
+				}
+			}
+		}//640
+	}//field-container
+
+	.field {
+		position: $rel;
+
+		label {
+			@include po($abs, 0, 0);
+			@include wh(100%, 4rem);
+			@include fon(1rem, #fff);
+			text-transform: uppercase;
+			@include let(4rem, -.08rem);
+			background: $sub-clr;
+			@include trst(all, 333ms, ease-in-out);
+		}
+
+		label + span {
+			@include po($abs, 24px, 5%);
+			font-size: 1rem;
+			color: #fff;
+			//text-shadow: 1px 2px 0 $main-clr;
+			display: block;
+			opacity: 0;
+			@include trst(all, 333ms, ease-in-out);
+		}
+
+		&:hover label {
+			width: 18%;
+			color: #fff;
+			background: $sub-clr;
+		}
+
+		input[type="text"],
+		textarea {
+			margin: 0;
+			padding-left: 19.5%;
+			width: 80.5%;
+			@include font($malgun-en, .85rem, $sub-clr);
+			text-transform: uppercase;
+			letter-spacing: .08rem;
+			border: none;
+			@include prefix(box-sizing, content-box, webkit moz);
+		}
+
+		input[type="text"] {
+			height: 4rem $imp;
+			line-height: 4rem;
+		}
+
+		textarea {
+			padding-top: 1.5rem;
+			height: 2.5rem $imp;
+			line-height: 1.5;
+		}
+
+		input[type="text"]#msg,
+		textarea#msg {
+			height: 18px;
+			resize: none;
+			@include trst(all, 333ms, ease-in-out);
+		}
+
+		input[type="text"]:focus,
+		input[type="text"].focused,
+		textarea:focus,
+		textarea.focused {
+			outline: none;
+		}
+
+		input[type="text"]:focus#msg,
+		input[type="text"].focused#msg,
+		textarea:focus#msg,
+		textarea.focused#msg {
+			padding-bottom: 150px;
+		}
+
+		input[type="text"]:focus + label,
+		input[type="text"].focused + label,
+		textarea:focus + label,
+		textarea.focused + label {
+			width: 18%;
+			color: #fff;
+			background: $main-clr;
+		}
+
+		input[type="text"].focused + label,
+		textarea.focused + label {
+			color: $main-clr;
+		}
+	}//field
+
+	//**************************************************media
+	.field {
+		@media screen and (max-width: 1800px) {
+			&:hover label {
+				width: 25%;
+			}
+
+			input[type="text"],
+			textarea {
+				padding-left: 26.5%;
+				width: 73.5%;
+			}
+
+			input[type="text"]:focus + label,
+			input[type="text"].focused + label,
+			textarea:focus + label,
+			textarea.focused + label {
+				width: 25%;
+			}
+		}//1800
+
+		@media screen and (max-width: 1180px) {
+			&:hover label {
+				width: 30%;
+			}
+
+			input[type="text"],
+			textarea {
+				padding-left: 31.5%;
+				width: 68.5%;
+			}
+
+			input[type="text"]:focus + label,
+			input[type="text"].focused + label,
+			textarea:focus + label,
+			textarea.focused + label {
+				width: 30%;
+			}
+		}//1180
+
+		@media screen and (max-width: 992px) {
+			&:hover label {
+				width: 38%;
+			}
+
+			input[type="text"],
+			textarea {
+				padding-left: 40%;
+				width: 60%;
+			}
+
+			input[type="text"]:focus + label,
+			input[type="text"].focused + label,
+			textarea:focus + label,
+			textarea.focused + label {
+				width: 38%;
+			}
+		}//992
+	}//field
+
+
+
+
+	.lab,
+	.content {
+		@include fon(1rem, #fff);
+		text-align: left;
+	}
+
+	.lab {
+		width: 13%;
+
+		span {
+			position: $rel;
+			display: $ib;
+
+			&::after {
+				content: "";
+				@include pos($abs, $top: 8px, $right: -20px);
+				@include wh(10px, 1px);
+				@include bgc(#fff);
+			}
+		}
+	}
+
+	//**************************************************media
+	.lab {
+		@media screen and (max-width: 992px) {
+			width: 20%;
+		}//992
+	}//lab
+
+
+
+
+	.content {
+		width: 87%;
+
+		&:not(.chekbox-container > .content) {
+			min-height: 4rem;
+			line-height: 4rem;
+		}
+	}
+
+	//**************************************************media
+	.content {
+		@media screen and (max-width: 992px) {
+			width: 80%;
+		}//992
+	}//content
+
+
+
+
+	.file-container {
+		.file-field {
+			@include fon(0, #fff);
+
+			.file-name {
+				padding-right: 20px;
+				padding-left: 20px;
+				@include wh(80%, 4rem);
+				@include fon(1rem, rgba(255,255,255,.5));
+				line-height: 4rem;
+				@include dv;
+				@include bgc($sub-clr);
+				border: 0;
+			}
+
+			.btn-file {
+				@include wh(20%, 4rem);
+				font-size: .75rem;
+				@include let(4rem, -.08rem, center);
+				@include dv;
+				@include bgc($main-clr);
+			}
+
+			input[type="file"] {
+				position: $abs;
+				@include mpwh(-1px, 0, 1px, 1px);
+				overflow: hidden;
+				clip: rect(0, 0, 0, 0);
+				border: 0;
+			}
+		}//file-field
+
+		.desc {
+			margin-top: 8px;
+      @include fon(.75rem, rgba(255,255,255,.5));
+      @include let(1.4, -.06rem, left);
+    }
+	}//file-container
+
+	//**************************************************media
+	.file-container {
+		@media screen and (max-width: 992px) {
+			.inlineb-vmid {
+				vertical-align: top $imp;
+
+				&.lab {
+					padding-top: 1.3rem;
+				}
+			}
+		}//992
+
+		@media screen and (max-width: 580px) {
+			.inlineb-vmid {
+				width: 100% $imp;
+
+				&.content {
+					margin-top: 1rem;
+				}
+			}
+		}//580
+	}//file-container
+
+
+
+
+	/*checkbox*/
+	.checkbox-container {
+		padding-top: 1rem;
+		padding-bottom: 1rem;
+
+		.content {
+			line-height: 22px;
+		}
+
+		.checkb {
+			position: $rel;
+			margin-right: 1.25rem;
+			margin-bottom: 8px;
+			padding-left: 2.15rem;
+			min-height: 25px;
+			font-size: .9rem;
+			line-height: 25px;
+			display: $ib;
+			cursor: pointer;
+			@include prefix(user-select, none, webkit moz ms);
+
+			b {
+				@include dv;
+			}
+
+			/* Hide the browser's default checkbox */
+			input {
+				margin: 0;
+				position: $abs;
+				@include wh(0, 0);
+				@include dv;
+				cursor: pointer;
+				opacity: 0;
+			}
+
+			/* Create a custom checkbox */
+			.checkmark {
+				@include po($abs, 0, 0);
+				@include wh(25px, 25px);
+				@include bgc($bg-lig);
+				@include dv;
+
+				/* Create the checkmark/indicator (hidden when not checked) */
+				/* Style the checkmark/indicator */
+				&::after {
+					content: "";
+					@include po($abs, 6px, 9px);
+					@include wh(7px, 11px);
+					@include bdr(0 3px 3px 0, #fff);
+					display: none;
+					@include rotate(45);
+				}
+			}
+
+			/* On mouse-over, add a grey background color */
+			&:hover input ~ .checkmark {
+				@include bgc($bg-lig);
+			}
+
+			/* When the checkbox is checked, add a blue background */
+			input:checked ~ .checkmark {
+				@include bgc($main-clr);
+			}
+
+			/* Show the checkmark when checked */
+			input:checked ~ .checkmark:after {
+				display: block;
+			}
+		}//checkb
+	}//checkbox-container
+
+	//**************************************************media
+	.checkbox-container {
+		@media screen and (max-width: 992px) {
+			.inlineb-vmid {
+				vertical-align: top $imp;
+
+				&.lab {
+					padding-top: 5px;
+				}
+			}
+
+			.content {
+				line-height: 17px;
+			}
+
+			.checkb {
+				min-height: 20px;
+				line-height: 20px;
+
+				.checkmark {
+					@include wh(20px, 20px);
+
+					&::after {
+						top: 3px;
+						left: 6px;
+						border-width: 0 2px 2px 0;
+					}
+				}
+			}//checkb
+		}//992
+
+		@media screen and (max-width: 580px) {
+			.inlineb-vmid {
+				width: 100% $imp;
+
+				&.content {
+					margin-top: 1rem;
+				}
+			}
+		}//580
+	}//checkbox-container
+
+
+
+
+
+	/*radio*/
+  .radio-container {
+		min-height: 65px;
+
+    .rad {
+      @include pos($rel);
+      margin-left: 15px;
+      padding-left: 25px;
+      height: 30px;
+      @incluce dv;
+      cursor: pointer;
+      @include prefix(user-select, none, webkit moz ms);
+
+      &:first-child {
+        margin-left: 0;
+      }
+    }//rad
+
+    .rad input {
+      position: $abs;
+      @include opacity(0, 0);
+    }
+
+    .radchk {
+      @include po($abs, 0, 0);
+      @include wh(19px, 19px);
+      @include bgc($bg-lig);
+      @include radius(50%);
+    }
+
+    .rad:hover input ~ .radchk {
+      @include bgc($bg-lig);
+    }
+
+    .rad input:checked ~ .radchk {
+      @include bgc($bg-dar);
+    }
+
+    .radchk:after {
+      content: "";
+      position: $abs;
+      display: none;
+    }
+
+    .rad input:checked ~ .radchk:after {
+      display: block;
+    }
+
+    .rad .radchk:after {
+      top: 6px;
+      left: 6px;
+      @include wh(7px, 7px);
+      @include bgc(#fff);
+      @include radius(50%);
+    }
+  }//rad-container
+
+	//**************************************************media
+	.radio-container {
+		@media screen and (max-width: 360px) {
+      .rad {
+        margin-left: 0;
+        display: block;
+      }//rad
+  	}//360
+	}//radio-container
+
+
+
+
+
+	.agree-container {
+    margin-top: 25px;
+    padding-top: 25px;
+		text-align: left;
+    @include bdrd(top, 1px, rgba(255,255,255,.1));
+
+    .impact {
+      @include fon(1.15rem, #fff, 300);
+      letter-spacing: -.08rem;
+    }
+
+    .desc {
+			margin-left: 10px;
+      @include fon(13px, rgba(255,255,255,.5));
+      @include let(1.5, -.08rem);
+    }
+
+		//checkbox
+		.agree-chkbox {
+			.chk {
+				position: $rel;
+				padding: 0 0 8px 30px;
+				line-height: 25px;
+				display: block;
+				cursor: pointer;
+				@include prefix(user-select, none, webkit moz ms);
+
+				&:last-child {
+					padding-bottom: 0;
+				}
+				&:first-child ~ .chk {
+					color: $clr-med;
+				}
+			}
+
+			.chk input {
+				position: $abs;
+				@include opacity(0, 0);
+			}
+
+			.boxchk {
+				//@include po($abs, 2px, 0);
+				@include po($abs, 0, 0);
+				//@include wh(19px, 19px);
+				@include wh(26px, 25px);
+				@include bg(img/sub, form_check, png);
+			}
+
+			.chk:hover input ~ .boxchk {
+				//@include bg(img/sub, form_check, png);
+				//@include bgc(#ccc);
+			}
+
+			.chk input:checked ~ .boxchk {
+				@include bg(img/sub, form_check_on, png);
+				//@include bgc(#454545);
+			}
+
+			.boxchk:after {
+				content: "";
+				position: $abs;
+				display: none;
+			}
+
+			.chk input:checked ~ .boxchk:after {
+				display: block;
+			}
+
+			.chk .boxchk:after {
+				top: 0;
+				left: 0;
+				@include wh(26px, 25px);
+				//@include border(0 3px 3px 0, #fff);
+				//@include rotate(45);
+			}
+		}//agree-chkbox
+  }//agree-container
+
+	//**************************************************media
+	.agree-container {
+		@media screen and (max-width: 1024px) {
+			.desc {
+				margin: 5px 0;
+				line-height: 1.4;
+				display: block;
+			}//explain
+		}//1024
+
+		@media screen and (max-width: 768px) {
+			.impact {
+				@include fon(1rem, $n, 400);
+			}
+
+			.desc {
+				display: block;
+			}
+		}//768
+	}//agree-container
+
+
+
+	.privacy-policy {
+    margin-top: 30px;
+		color: #fff;
+
+    .title {
+      padding-bottom: 15px;
+      font-weight: 400;
+      letter-spacing: -.1rem;
+      display: block;
+      @include bdrd(bottom, 1px, rgba(255,255,255,.1));
+
+      &::before {
+        content: "\221F";
+        @include po($rel, -1px);
+				margin-right: 10px;
+        font-size: 1.05rem;
+      }
+    }
+
+    ul {
+      padding: 30px;
+      @include bgc(rgba(255,255,255,.1));
+
+      li {
+        letter-spacing: -.1rem;
+
+        &:first-child ~ li {
+          margin-top: 15px;
+        }
+      }
+
+      strong {
+        padding-left: 10px;
+        @include fon(16px, $n, $weight: 400);
+        display: block;
+
+        &::before {
+          content: url(../img/sub/circle_bullet.png);
+          @include pos($rel, $top: -2px, $right: 8px);
+        }
+      }
+
+      p {
+        margin: 5px 0 0 15px;
+        font-size: .75rem;
+        @include let(1.5, -.02rem);
+      }
+    }
+  }//privacy-policy
+
+	//**************************************************media
+	.privacy-policy {
+		@media screen and (max-width: 1024px) {
+      padding-right: 10px;
+      padding-left: 10px;
+
+      ul {
+        padding: 20px;
+      }
+		}//1024
+	}//privacy-policy
+
+
+	.btn-container {
+    margin-top: 50px;
+    text-align: center;
+		@include blank-none;
+
+    input,
+    button,
+    a {
+      padding: 13px 50px;
+      @include font($titi, 1.25rem, #fff, 300);
+			text-transform: uppercase;
+			letter-spacing: .1rem;
+      display: $ib;
+    }
+
+    input[type="button"] {
+			margin-left: 10px;
+			@include bgc($bg-dar);
+    }
+
+		input[type="submit"] {
+			position: $rel;
+			@include bgc($main-clr);
+			border: none;
+			-webkit-appearance: none;
+			@include trst(all, 333ms, ease-in-out);
+		}
+
+		input[type="submit"]:hover {
+			color: $main-clr;
+			background: $sub-clr;
+		}
+
+		input[type="submit"]:focus {
+			background: $main-clr;
+			outline: none;
+		}
+  }//btn-container
+
+	//**************************************************media
+	.btn-container {
+		@media screen and (max-width: 640px) {
+			input,
+			button,
+			a {
+				padding: 10px 40px 13px;
+				width: auto;
+				font-size: .85rem;
+				display: $ib;
+			}
+		}//640
+	}//btn-container
+}//form-container

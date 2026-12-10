@@ -1,269 +1,415 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-	  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
-  <title>IamEunsil</title>
-  <!--CSS-->
-  <link rel="stylesheet" href="fonts/pretendard.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Barlow:300,400,500,700,900&display=swap">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xeicon@2.3.3/xeicon.min.css">
-  <link rel="stylesheet" href="lib/swiper/swiper-bundle.min.css">
-  <link rel="stylesheet" href="lib/lightgallery/lightgallery.css">
-  <link rel="stylesheet" href="css/style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="title" content="Iam Eunsil" id="IamEunsil" />
+    <meta name="description" content="Iam Eunsil" />
+    <meta name="keywords" content="Iam Eunsil" />
+    <meta property="og:site_name" content="IamEunsil" />
+    <meta property="og:title" content="IamEunsil" />
+    <meta property="og:url" content="http://iammoana.dothome.co.kr" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="IamEunsil" />
+    <meta
+      property="og:image"
+      content="http://iammoana.dothome.co.kr/img/about_cover.webp"
+    />
+    <title>IamEunsil</title>
+    <!--CSS-->
+    <link rel="stylesheet" href="fonts/pretendard.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Shrikhand&display=swap"
+    />
+    <link rel="stylesheet" href="fonts/xeicon.min.css" />
+    <link rel="stylesheet" href="lib/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="lib/lightgallery/lightgallery.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/style.css" />
 
-  <!--SCRIPT-->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="js/bundle.min.js"></script>
-</head>
-<body class="idx">
-	<div id="preloader">
-  <div id="loader"></div>
-</div>
-<header id="header">
-  <h1 class="head-logo">
-  <a href="./"><span>i am<br> Eunsil</span></a>
-</h1>
+    <!--SCRIPT-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/bundle.min.js"></script>
+  </head>
+  <body class="idx">
+    <div id="preloader">
+      <div id="loader"></div>
+    </div>
+    <header id="header">
+      <h1 class="head-logo">
+        <a href="./"
+          ><span
+            >i am<br />
+            Eunsil</span
+          ></a
+        >
+      </h1>
 
+      <section class="nav">
+        <h2 class="hidden">Navigation</h2>
+        <button type="button" class="nav-open-btn">
+          <i class="xi-bars"></i>
+        </button>
+        <nav class="nav-contents">
+          <h3 class="nav-ttl">
+            <a href="./"
+              >i am<br />
+              eunsil</a
+            >
+          </h3>
+          <button type="button" class="nav-close-btn">
+            <i class="xi-close-thin"></i>
+          </button>
+          <ul class="nav-list">
+            <li class="current"><a href="#home" title="Home">Home</a></li>
+            <li><a href="#portfolio" title="Portfolio">Portfolio</a></li>
+            <li><a href="#whatido" title="Skills">What I Do</a></li>
+            <li><a href="#about" title="About">About</a></li>
+            <li><a href="#contact" title="Contact">Contact</a></li>
+          </ul>
+        </nav>
+      </section>
+    </header>
 
-  <section class="nav">
-    <h2 class="hidden">Navigation</h2>
-    <button type="button" class="nav-open-btn"><i class="xi-bars"></i></button>
-    <nav class="nav-contents">
-      <h3 class="nav-ttl"><a href="./">i am<br> eunsil</a></h3>
-      <button type="button" class="nav-close-btn"><i class="xi-close-thin"></i></button>
-      <ul class="nav-list">
-        <li class="current"><a href="#home" title="Home">Home</a></li>
-        <li><a href="#portfolio" title="Portfolio">Portfolio</a></li>
-        <li><a href="#whatido" title="Skills">What I Do</a></li>
-        <li><a href="#about" title="About">About</a></li>
-        <li><a href="#contact" title="Contact">Contact</a></li>
-      </ul>
-    </nav>
-  </section>
-</header>
+    <main>
+      <section id="home" class="section intro">
+        <h3 class="section-head">
+          <span class="ttl">Hello!</span>
+        </h3>
+        <p class="iam">I am Eunsil.</p>
+        <p class="letter">
+          <span>실무경력 <em>18</em>년차, 관심사가 다양한 디자이너</span><br />
+          다양한 것에 호기심이 많아 관찰하고 분석하는 과정을 즐깁니다.<br />
+          어떤 것이든 마음을 빼앗기는 순간, 끝을 볼 때까지 깊이 파고드는
+          편입니다. 탐색의 순간이 가장 즐겁습니다.<br />
+          지금 이 순간에도 변화하고 성장하는 이 일을 사랑합니다.<br />
+          파고들수록 새로운 면모를 드러내며, 질리지 않는
+          <strong>멋진 작업</strong>이라고 생각합니다.
+        </p>
+      </section>
 
-	<main>
-		<section id="home" class="section intro">
-			<h3 class="section-head">
-				<span class="ttl">Hello!</span>
-			</h3>
-			<p class="iam">I am Eunsil.</p>
-			<p class="letter"><span>실무경력 <em>17</em>년차, 욕심많은 디자이너</span><br>
-				무엇이든 한 번 빠져들면 끝을 보곤 합니다. 하지만 시간이 지나면 질리고 말아요. 그래서 또 다른 것을 찾습니다.<br>
-				그런데 아마도 웹은 끝을 볼 수 없을 것 같아요. 지금 이 순간도 웹은 끊임없이 발전하고 있으니까요.<br>
-				그래서 나는 내 직업을 좋아합니다. 질리지가 않는 멋진 일입니다.</p>
-		</section>
+      <section id="portfolio" class="section portfolio">
+        <header class="section-head">
+          <h3 class="ttl">See My Projects.</h3>
+          <h4 class="lead">
+            Photoshop5.5가 알려지기 시작했을때부터 Adobe사의 그래픽툴을
+            사용해왔습니다. 오랜시간 작업하다보니
+            <span class="underline">머리보다 손이 빠르기도</span> 합니다.<br />
+            기업, 쇼핑몰, 공기업, 랜딩페이지, 상품상세페이지, 로고, 명함,
+            포스터, SNS 카드뉴스, 뉴스레터 등 다양한 디자인을 다루며,<br />
+            <strong
+              >행정안전부의 최신 UIUX설계 및 구현 가이드인 KRDS(Korea Design
+              System)를 숙지하여,</strong
+            ><br />
+            <strong
+              >Figma 컴포넌트 기반의 디자인 시스템 구성 및 협업을 고려한 UIUX
+              설계가 가능합니다.</strong
+            ><br />
+            <strong
+              >Adobe(Firefly), ChatGPT, Canva AI 등 생성형 AI를 활용해 기획,
+              시안 제작, 이미지 보정 등 작업 전반의 효율을 높였으며,</strong
+            ><br />
+            오랜 경력만큼 꾸준히 사용할 수 있는 작업물을 다수 보유하고 있습니다.
+          </h4>
+        </header>
 
-		<section id="portfolio" class="section portfolio">
-			<header class="section-head">
-				<h3 class="ttl">See My Projects.</h3>
-				<h4 class="lead">기업, 쇼핑몰, 공기업, 랜딩페이지, 상품상세페이지, 로고, 명함, 포스터 등 다양한 디자인을 다루며,<br>
-					<span class="underline">Preprocessor(SCSS, GULP)</span>를 활용한 효율적인 화면단 코딩이 가능합니다.<br>
-					오랜 경력만큼 꾸준히 사용할 수 있는 작업물을 다수 보유하고 있습니다.</h4>
-			</header>
+        <div class="swiper-container folio-list">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide item">
+              <a href="uiux.html">
+                <figure class="img-item">
+                  <img src="img/cover_uiuxdesign.webp" alt="image" />
+                </figure>
+                <div class="txt-item">
+                  <strong>UI/UX Design</strong>
+                  <span>Web Site, Mobile Web, Dashboard, Landing Page</span>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide item">
+              <a href="maintenance.html">
+                <figure class="img-item">
+                  <img src="img/cover_maintenance.webp" alt="image" />
+                </figure>
+                <div class="txt-item">
+                  <strong>Maintenance</strong>
+                  <span>Poster, Banner, Popup</span>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide item">
+              <a href="skills.html">
+                <figure class="img-item">
+                  <img src="img/cover_skills.webp" alt="image" />
+                </figure>
+                <div class="txt-item">
+                  <strong>Skills</strong>
+                  <span>html Markup, css, scss, jQuery, Various libraries</span>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide item">
+              <a href="edit.html">
+                <figure class="img-item">
+                  <img src="img/cover_edit.webp" alt="image" />
+                </figure>
+                <div class="txt-item">
+                  <strong>Edit</strong>
+                  <span>Poster, Logo, Namecard</span>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide item">
+              <a href="etc.html">
+                <figure class="img-item">
+                  <img src="img/cover_etc.webp" alt="image" />
+                </figure>
+                <div class="txt-item">
+                  <strong>Etc</strong>
+                  <span>Etcetera</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
 
-			<div class="swiper-container folio-list">
-				<div class="swiper-wrapper">
-					<div class="swiper-slide item">
-						<a href="uiuxdesign.html">
-							<figure class="img-item">
-								<img src="img/cover_uiuxdesign.png" alt="image">
-							</figure>
-							<div class="txt-item">
-								<strong>UI/UX Design</strong>
-								<span>Web Site, Mobile Web, Landing Page</span>
-							</div>
-						</a>
-					</div>
-					<div class="swiper-slide item">
-						<a href="maintenance.html">
-							<figure class="img-item">
-								<img src="img/cover_maintenance.png" alt="image">
-							</figure>
-							<div class="txt-item">
-								<strong>Maintenance</strong>
-								<span>Poster, Banner, Popup</span>
-							</div>
-						</a>
-					</div>
-					<div class="swiper-slide item">
-						<a href="skills.html">
-							<figure class="img-item">
-								<img src="img/cover_skills.jpg" alt="image">
-							</figure>
-							<div class="txt-item">
-								<strong>Skills</strong>
-								<span>html5 Markup, css3, scss, jQuery, Various libraries</span>
-							</div>
-						</a>
-					</div>
-					<div class="swiper-slide item">
-						<a href="edit.html">
-							<figure class="img-item">
-								<img src="img/cover_edit.png" alt="image">
-							</figure>
-							<div class="txt-item">
-								<strong>Edit</strong>
-								<span>Poster, Logo, Namecard</span>
-							</div>
-						</a>
-					</div>
-					<div class="swiper-slide item">
-						<a href="etc.html">
-							<figure class="img-item">
-								<img src="img/cover_etc.png" alt="image">
-							</figure>
-							<div class="txt-item">
-								<strong>Etc</strong>
-								<span>Etcetera</span>
-							</div>
-						</a>
-					</div>
-				</div>
-			</div>
-		</section>
+      <section id="whatido" class="section whatido">
+        <header class="section-head">
+          <h3 class="ttl">What I Do</h3>
+          <h4 class="lead">
+            어린 시절 나모웹에디터, 드림위버 등의 위지윅 프로그램을 시작으로,
+            Edit Plus, Brackets, Atom을 거쳐<br />
+            현재는 Visual Studio Code를 사용하여 하드코딩을 하며, 사용해 온
+            프로그램의 변화만큼 꾸준히 공부하고 변화해왔습니다.<br />
+            <span class="underline">SCSS(Preprocessor)</span>와 Visual Studio
+            Code의 스니펫을 활용한 효율적인 마크업을 하고 있습니다.<br />
+            <strong
+              >간단한 인터랙션(modal, trigger button 등)은 직접 구현하며, 복잡한
+              기능은 자료 조사와 협업을 통해 완성합니다.</strong
+            ><br />
+            <strong
+              >React, Vue 등 SPA 프레임워크는 현재 실무 주력 기술이 아니며, UI
+              Publishing과 마크업 중심의 업무에 강점을 두고 있습니다.</strong
+            >
+          </h4>
+        </header>
+        <dl class="list">
+          <dt>Visual Design</dt>
+          <dd class="item">
+            <span><i class="xi-figma"></i>Figma</span>
+          </dd>
+          <dd class="item">
+            <span><i class="xi-photoshop-circle"></i>Photoshop</span>
+          </dd>
+          <dd class="item">
+            <span><i class="xi-illustrator-circle"></i>Illustrator</span>
+          </dd>
+          <dd class="item">
+            <span><i class="xi-office"></i>Power Point</span>
+          </dd>
+        </dl>
+        <dl class="list">
+          <dt>UI Development & Publishing</dt>
+          <dd class="item">
+            <span><i class="xi-browser"></i>HTML</span>
+          </dd>
+          <dd class="item">
+            <span><i class="xi-browser-text"></i>CSS</span>
+          </dd>
+          <dd class="item">
+            <span><i class="xi-code"></i>SCSS</span>
+          </dd>
+          <dd class="item">
+            <span><i class="xi-code"></i>JQuery</span>
+          </dd>
+          <dd class="item">
+            <span><i class="xi-layout-snb"></i>Bootstrap</span>
+          </dd>
+          <dd class="item">
+            <span><i class="xi-border-all"></i>Various Libraries</span>
+          </dd>
+        </dl>
+      </section>
 
-		<section id="whatido" class="section whatido">
-			<header class="section-head">
-				<h3 class="ttl">What I Do</h3>
-				<h4 class="lead">Photoshop5.5가 알려지기 시작했을때부터 Adobe사의 그래픽툴을 사용해왔습니다. 오랜시간 작업하다보니 <span class="underline">머리보다 손이 빠르기도</span> 합니다.<br>
-					어린 시절 나모웹에디터, 드림위버 등의 위지윅 프로그램을 시작으로, Edit Plus, Brackets, Atom을 거쳐<br>
-					현재는 Visual Studio Code를 사용하여 하드코딩을 하며, 사용해 온 프로그램의 변화만큼 꾸준히 공부해왔습니다.<br>
-					Preprocessor(GULP, SCSS)를 활용한 코딩은 일반적인 코딩 보다 작업시간이 단축되고 효과적인 유지보수가 가능하다는 장점이 있습니다.</h4>
-			</header>
-			<dl class="list">
-				<dt>Design</dt>
-				<dd class="item"><span><i class="xi-photoshop-circle"></i>Photoshop</span></dd>
-				<dd class="item"><span><i class="xi-illustrator-circle"></i>Illustrator</span></dd>
-				<dd class="item"><span><i class="xi-office"></i>Power Point</span></dd>
-			</dl>
-			<dl class="list">
-				<dt>Frontend</dt>
-				<dd class="item"><span><i class="xi-browser"></i>HTML</span></dd>
-				<dd class="item"><span><i class="xi-browser-text"></i>CSS</span></dd>
-				<dd class="item"><span><i class="xi-code"></i>JQuery</span></dd>
-				<dd class="item"><span><i class="xi-layout-snb"></i>Bootstrap</span></dd>
-				<dd class="item"><span><i class="xi-border-all"></i>Various Libraries</span></dd>
-			</dl>
-			<dl class="list">
-				<dt>Preprocessor</dt>
-				<dd class="item"><span><i class="xi-code"></i>GULP</span></dd>
-				<dd class="item"><span><i class="xi-code"></i>SCSS</span></dd>
-			</dl>
-		</section>
+      <section id="about" class="section about">
+        <header class="section-head hidden">
+          <h3 class="ttl">Self-Introduction</h3>
+        </header>
+        <div class="contents-top">
+          <h4 class="about-ttl">
+            This is<br />
+            Everything<br />
+            Ab<i class="xi-emoticon-happy"></i>ut Me
+          </h4>
+          <figure class="about-cover">
+            <img src="img/about_cover.webp" alt="image" class="move-down" />
+            <figcaption>it's me!</figcaption>
+          </figure>
+        </div>
+        <ul class="list">
+          <li class="list-item">
+            <div>
+              <span class="lab"
+                >Yeah,<br />
+                That's me!</span
+              >
+              <p class="content">
+                다양한 분야에 관심이 많아 좋아하는 것이 많고, 그만큼 눈썰미도
+                좋습니다. 저만의 방식으로 그것들을 즐기고, 행동하고, 말하는
+                데에도 거리낌이 없습니다.<br />
+                클라이언트의 니즈와 트렌드 디자인을 정확히 파악하고 고려해,
+                클라이언트만의 UI/UX를 구축하고 설계합니다.<br />
+                원활한 소통 능력과 감각을 기반으로 짧은 시간 안에 클라이언트의
+                빠른 컨펌을 이끌어냈습니다.<br />
+                다년간의 경험에서 비롯된 노하우와 스타일에 자부심을 가지고
+                있으며, 회사의 궁극적인 목표와 <strong>함께</strong> 성장하고
+                발전하기를 바랍니다.<br />
+                <span
+                  >세상의 모든 '디자인 다운 디자인'을 사랑하는
+                  <em class="underline">김은실</em>입니다.</span
+                >
+              </p>
+            </div>
+          </li>
+          <li class="list-item">
+            <div>
+              <span class="lab"
+                >Age<br />
+                ain't nothing but a<br />
+                number</span
+              >
+              <p class="content">
+                숫자에 갇혀 살지 않습니다.<br />
+                시시각각 변화하는 디자인 트렌드와 발전하는 코딩 방식을 꾸준히
+                학습하고 연구하며, 매너리즘에서 벗어나 정체되지 않도록 스스로
+                변화를 설계합니다.
+              </p>
+            </div>
+          </li>
+          <li class="list-item">
+            <div>
+              <span class="lab">Favorite things</span>
+              <p class="content">
+                <em
+                  ><strong>I enjoy a wide range of music, including</strong>
+                  ambient, trip-hop, chill-out, lounge, hip-hop, New Jack Swing,
+                  soul, neo-soul, and alternative rock.<br />
+                  <strong>Some of my favorite artists are</strong> Aaliyah,
+                  Jhené Aiko, Niia, Sade, Arctic Monkeys, Nothing But Thieves,
+                  eAeon, Kim Yoon-ah, and Celeste.</em
+                ><br />
+                <em
+                  ><strong>I spend my time</strong>,
+                  <strong>singing, reading, and writing</strong>, and I love
+                  watching <strong>thrillers and mysteries</strong>, especially
+                  anything connected to <strong>British culture</strong>.</em
+                >
+              </p>
+            </div>
+          </li>
+          <li class="list-item">
+            <div>
+              <span class="lab">Outfit</span>
+              <p class="content">
+                루즈핏의 상·하의나 원피스에 헤어밴드, 모자, 스니커즈 또는 로퍼를
+                매칭한 스타일을 좋아합니다.
+              </p>
+              <a href="outfit.html" class="images">
+                <img src="img/outfit1.webp" alt="image" />
+                <img src="img/outfit2.webp" alt="image" />
+                <img src="img/outfit3.webp" alt="image" />
+                <img src="img/outfit4.webp" alt="image" />
+                <span>click!</span>
+              </a>
+            </div>
+          </li>
+        </ul>
+      </section>
 
-		<section id="about" class="section about">
-			<header class="section-head hidden">
-				<h3 class="ttl">Self-Introduction</h3>
-			</header>
-			<div class="contents-top">
-				<h4 class="about-ttl">This is<br> Everything<br> Ab<i class="xi-emoticon-happy"></i>ut Me</h4>
-				<figure class="about-cover">
-					<img src="img/about_cover.jpg" alt="image" class="move-down">
-					<figcaption>it's me!</figcaption>
-				</figure>
-			</div>
-			<ul class="list">
-				<li class="list-item">
-					<div>
-						<span class="lab">Yeah,<br> That's me!</span>
-						<p class="content">다양한 분야에 관심이 많고 좋아하는 것들이 많아 눈썰미가 좋습니다. 그것들을 내 스타일로 즐기고, 행동하고, 말하는 것에 거침이 없습니다.<br>
-							클라이언트의 Needs와 주류 디자인을 파악하고, 고려하여 클라이언트만의 UI/UX를 구축 설계합니다. 
-							원활한 소통능력과 감각으로 단 시간 내에 클라이언트로부터 Confirm을 이끌어 냈습니다.<br>
-							다년간의 경험에 의한 노하우와 스타일을 자부합니다. 
-							회사의 궁극적인 목표와 <strong>함께</strong> 발전하기를 원합니다.<br>
-							<span>웹에 관련한 모든 디자인과 하드코딩을 하는 <em class="underline">김은실</em>입니다.</span></p>
-					</div>
-				</li>
-				<li class="list-item">
-					<div>
-						<span class="lab">Age<br> ain't nothing but a<br> number</span>
-						<p class="content">숫자에 갇혀 살지 않습니다.<br>
-							시시각각 변하는 디자인 트렌드와 발전하고 있는 코딩방식을 꾸준히 습득, 연구하며 매너리즘으로 부터 자유롭습니다.</p>
-					</div>
-				</li>
-				<li class="list-item">
-					<div>
-						<span class="lab">Favorite things</span>
-						<p class="content"><em><strong>Listening to music</strong> Ambient, Triphop, Chill-Out, Lounge, HipHip, New Jackswing, Soul, Neo Soul, Alternative Rock, <strong>Favorite musician</strong> Aaliyah, Jhene Aiko, Niia, Sade, Arctic Monkeys, Nothing But Thieves, eAeon,</em> 김윤아, Celeste <em><strong>Singing</strong>, <strong>Reading, Writing</strong>, <strong>Watching movies</strong> Thriller, Mystery, <strong>기본적으로 영국문화를 즐깁니다.</strong></em></p>
-					</div>
-				</li>
-				<li class="list-item">						
-					<div>
-						<span class="lab">Outfit</span>
-						<p class="content">루즈핏의 상,하의나 원피스에 헤어밴드, 모자, 스니커즈나 로퍼를 매칭한 스타일을 좋아합니다.</p>
-						<a href="outfit.html" class="images">
-							<img src="img/outfit1.png" alt="image">
-							<img src="img/outfit2.png" alt="image">
-							<img src="img/outfit3.png" alt="image">
-							<img src="img/outfit4.png" alt="image">
-							<span>click!</span>
-						</a>
-					</div>
-				</li>
-			</ul>
-		</section>
+      <section id="contact" class="section contact">
+        <header class="section-head">
+          <h3 class="ttl">Feel Free to Contact Me.</h3>
+          <h4 class="lead">
+            고등학생 시절 웹에 흥미를 느낀 이후 독학으로 한 길을 걸어왔습니다.
+            느리더라도 차근차근 나아가는 제 모습을 좋아합니다.<br />
+            심플하지만 의미 있는 디자인을 추구하며, 시멘틱한 코딩을 위해 꾸준히
+            공부하고 있습니다.
+          </h4>
+        </header>
+        <ul class="info">
+          <li>
+            <div>
+              <span class="lab">Information</span>
+              <span class="content">Eunsil Kim</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <span class="lab">Email</span>
+              <span class="content">blankblackblink@gmail.com</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <span class="lab">Phone</span>
+              <span class="content">82-10-9528-5890</span>
+            </div>
+          </li>
+        </ul>
+        <div class="ps">
+          <p>
+            <span class="underline">유능한</span> 회사와 함께 더욱 성장하고
+            싶습니다.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer id="footer">
+      <div class="guide">
+        본 사이트는 ie9를 포함, 하위 버전은 지원하지 않습니다.
+      </div>
+      <div class="copyright">© Copyright iamEunsil 2021.</div>
+    </footer>
 
-		<section id="contact" class="section contact">
-			<header class="section-head">
-				<h3 class="ttl">Feel Free to Contact Me.</h3>
-				<h4 class="lead">웹에 흥미를 느꼈던 고등학생 시절부터 독학하며 한 길만 걸어왔습니다. 느리지만 차근차근 나아가는 자신을 좋아합니다.<br>
-					심플하되 의미를 지닌 디자인을 추구하며 시멘틱한 코딩을 위해 끊임없이 공부하고 있습니다.</h4>
-			</header>
-			<ul class="info">
-				<li><div><span class="lab">Information</span>
-					<span class="content">Eunsil Kim</span></div></li>
-				<li><div><span class="lab">Email</span>
-					<span class="content">blankblackblink@gmail.com</span></div></li>
-				<li><div><span class="lab">Phone</span>
-					<span class="content">82-10-9528-5890</span></div></li>
-			</ul>
-			<div class="ps">
-				<p><span class="underline">유능한</span> 회사를 찾습니다.</p>
-			</div>
-		</section>
-	</main>
-	<footer id="footer">
-  <div class="guide">본 사이트는 ie9를 포함, 하위 버전은 지원하지 않습니다.</div>
-  <div class="copyright">© Copyright iamEunsil 2021.</div>
-</footer>
+    <script src="lib/swiper/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/simple-parallax-js@5.0.2/dist/simpleParallax.min.js"></script>
+    <a href="#top" class="tothe-top">TOP</a>
 
-<script src="lib/swiper/swiper-bundle.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/simple-parallax-js@5.0.2/dist/simpleParallax.min.js"></script>
-	<a href="#top" class="tothe-top">TOP</a>
+    <script>
+      var swiper = new Swiper(".swiper-container", {
+        slidesPerView: 4,
+        spaceBetween: 30,
+        speed: 400,
+        autoplay: {
+          delay: 2000,
+          disableOnInteraction: false,
+        },
+        mousewheel: true,
+        centeredSlides: true,
+        breakpoints: {
+          0: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          961: {
+            slidesPerView: 4,
+          },
+        },
+      });
 
-	<script>
-		var swiper = new Swiper('.swiper-container', {			
-			slidesPerView: 4,
-			spaceBetween: 30,
-			speed: 400,
-			autoplay: {
-				delay: 2000,
-				disableOnInteraction: false,
-			},
-			mousewheel: true,
-			centeredSlides: true,
-			breakpoints: {
-				0: {
-					slidesPerView: 2,
-					spaceBetween: 20,
-				},
-				961: {
-					slidesPerView: 4,
-				}
-			}
-		});
-		
-		var image = document.getElementsByClassName('move-down');
-			new simpleParallax(image, {
-				delay: .6,
-				scale: 1.3,
-				orientation: 'down',
-				transition: 'cubic-bezier(0,0,0,0)'
-		});
-	</script>
-</body>
+      var image = document.getElementsByClassName("move-down");
+      new simpleParallax(image, {
+        delay: 0.6,
+        scale: 1.3,
+        orientation: "down",
+        transition: "cubic-bezier(0,0,0,0)",
+      });
+    </script>
+  </body>
 </html>

@@ -1,0 +1,816 @@
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<title>도휘 에드가
+</title>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="description" content="">
+	<meta name="keywords" content="">
+	<meta name="description" content="">
+	<meta property="og:title" content="">
+	<meta property="og:url" content="">
+	<meta property="og:image" content="">
+	<meta property="og:description" content="">
+	<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+
+	<!--css libraries-->
+	<link href="../shared/noto-sans-kr.css" rel="stylesheet">
+	<link href="../shared/barlow.css" rel="stylesheet">
+	<link rel="stylesheet" href="../../fonts/xeicon.min.css">
+	<link rel="stylesheet" href="plugins/animate/animations.css">
+	<link rel="stylesheet" href="plugins/aos/styles.css">
+	<link rel="stylesheet" href="plugins/aos/aos.css">
+	<link rel="stylesheet" href="plugins/malihu-scrollbar/jquery.mCustomScrollbar.css">
+	<link rel="stylesheet" href="css/resources/materialize.css">
+	<link rel="stylesheet" href="css/resources/hover-min.css">
+	<link rel="stylesheet" href="plugins/swiper/package/css/swiper.min.css">
+
+	<!--bellatrix css libraries-->
+	
+		<link rel="stylesheet" href="css/main.css">
+	
+
+	<link rel="stylesheet" href="css/normalize.css">
+	<link rel="stylesheet" href="css/common.css">
+	<link rel="stylesheet" href="css/form.css">
+	<link rel="stylesheet" href="css/list.css">
+
+	<script src="../style3/js/jquery-1.12.4.min.js"></script>
+	<script src="js/placeholders.jquery.min.js"></script>
+
+	<!--[if lt IE 9]>
+	<script src="//oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+	<script src="//cdnjs.cloudflare.com/ajax/libs/selectivizr/1.0.2/selectivizr-min.js"></script>
+	<script src="//oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+
+	<!--[if lte IE 9]>
+	<link rel="stylesheet" href="plugins/animate/animations-ie-fix.css">
+	<![endif]-->
+    <style>
+        /* Style2 VOD only — keep the existing responsive player dimensions. */
+        .section0 .vod-player { position: relative; width: 100%; height: 100%; background: #111; }
+        .section0 .vod-player iframe { display: block; border: 0; width: 100%; height: 100%; }
+        .section0 .vod-fallback { display: flex; position: absolute; inset: 0; flex-direction: column; align-items: center; justify-content: center; gap: 14px; color: #fff; text-align: center; background: linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)), url('img/thumb06.jpg') center/cover; }
+        .section0 .vod-play-icon { display: flex; align-items: center; justify-content: center; width: 64px; height: 44px; color: #fff; font-size: 22px; background: #f03; border-radius: 10px; }
+        .section0 .vod-player .vod-external { display: none; }
+        .section0 .vod-player.has-embed .vod-fallback { display: none; }
+        .section0 .vod-player.has-embed .vod-external { display: block; position: absolute; top: 8px; right: 8px; z-index: 1; padding: 7px 10px; color: #fff; background: rgba(0,0,0,.75); font-size: 12px; border-radius: 3px; }
+        .section0 .vod-player a:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
+    </style>
+</head>
+
+
+<body class="idx">
+	<header id="header">
+	<div class="head-container">
+		<div class="head-item head-logo">
+	<h1><a href="index.html">도휘 에드가
+</a></h1>
+</div>
+
+		<div class="head-item head-nav">
+	<nav id="nav" class="nav hor-nav">
+		<ul class="depth">
+			<li><a href="intro_sum.html"><span class="depth1">회사소개</span></a><span class="current-bar"></span>
+				<ul class="depth2">
+					<li><a href="intro_sum.html">기업 정보</a></li>
+					<li><a href="intro_history.html">기업 연혁</a></li>
+					<li><a href="intro_greeting.html">인사말</a></li>
+					<li><a href="intro_direction.html?case=1">오시는 길</a></li>
+					<li><a href="intro_cs.html">고객지원</a></li>
+				</ul>
+			</li>
+			<li><a href="business_area1.html"><span class="depth1">사업영역</span></a><span class="current-bar"></span>
+				<ul class="depth2">
+					<li><a href="business_area1.html">청년주택</a></li>
+					<li><a href="business_area2.html">오피스텔</a></li>
+					<li><a href="business_area3.html">상가</a></li>
+					<li><a href="business_area4.html">아파트</a></li>
+					<li><a href="business_area5.html">주상복합</a></li>
+				</ul>
+			</li>
+			<li><a href="contribution1.html"><span class="depth1">사회공헌</span></a><span class="current-bar"></span>
+				<ul class="depth2">
+					<li><a href="contribution1.html">청년지원사업</a></li>
+					<!-- <li><a href="">인재육성</a></li> -->
+				</ul>
+			</li>
+			<li><a href="promo_news.html"><span class="depth1">홍보센터</span></a><span class="current-bar"></span>
+				<ul class="depth2">
+					<li><a href="promo_news.html">NEWS</a></li>
+					<li><a href="promo_data1.html">홍보 자료실</a></li>
+					<li><a href="promo_ci.html?case=1">기업로고</a></li>
+					<li><a href="promo_award.html">수상실적</a></li>
+				</ul>
+			</li>
+			<li><a href="groups1.html"><span class="depth1">그룹사현황</span></a><span class="current-bar"></span>
+				<ul class="depth2">
+					<li><a href="groups1.html">그룹사</a></li>
+				</ul>
+			</li>
+		</ul>
+	</nav>
+
+	
+	
+	
+	<div class="nav ver-nav">
+		<div class="openbtn" onclick="openNav()">
+			<div class="btn-box-open">
+				<div>
+					<span>bar</span>
+					<span>bar</span>
+					<span>bar</span>
+				</div>
+			</div>
+		</div>
+
+		<!--*모바일용*-->
+		<div id="SideNav" class="sidenav">
+			<div class="sidenav-head">
+				 <div class="closebtn" onclick="closeNav()">
+					 <div class="btn-box-open">
+		 				<div>
+		 					<img src="img/close.png" alt="close">
+		 				</div>
+		 			</div>
+				</div>
+			</div>
+
+			<nav class="nav">
+				<div>
+					<h3 class="accor-nav-title depth1-item"><span>회사소개<i class="xi-angle-down-min"></i></span></h3>
+					<div class="accor-nav-content depth2-items">
+						<ul>
+							<li><a href="intro_sum.html">기업 정보</a></li>
+							<li><a href="intro_history.html">기업 연혁</a></li>
+							<li><a href="intro_greeting.html">인사말</a></li>
+							<li><a href="intro_direction.html?case=1">오시는 길</a></li>
+							<li><a href="intro_cs.html">고객지원</a></li>
+						</ul>
+					</div>
+				</div>
+				<div>
+					<h3 class="accor-nav-title depth1-item"><span>사업영역<i class="xi-angle-down-min"></i></span></h3>
+					<div class="accor-nav-content depth2-items">
+						<ul>
+							<li><a href="business_area1.html">청년주택</a></li>
+							<li><a href="business_area2.html">오피스텔</a></li>
+							<li><a href="business_area3.html">상가</a></li>
+							<li><a href="business_area4.html">아파트</a></li>
+							<li><a href="business_area5.html">주상복합</a></li>
+						</ul>
+					</div>
+				</div>
+				<div>
+					<h3 class="accor-nav-title depth1-item"><span>사회공헌<i class="xi-angle-down-min"></i></span></h3>
+					<div class="accor-nav-content depth2-items">
+						<ul>
+							<li><a href="contribution1.html">청년지원사업</a></li>
+							<!-- <li><a href="">인재육성</a></li> -->
+						</ul>
+					</div>
+				</div>
+				<div>
+					<h3 class="accor-nav-title depth1-item"><span>홍보센터<i class="xi-angle-down-min"></i></span></h3>
+					<div class="accor-nav-content depth2-items">
+						<ul>
+							<li><a href="promo_news.html">NEWS</a></li>
+							<li><a href="promo_data1.html">홍보 자료실</a></li>
+							<li><a href="promo_ci.html?case=1">기업로고</a></li>
+							<li><a href="promo_award.html">수상실적</a></li>
+						</ul>
+					</div>
+				</div>
+				<div>
+					<h3 class="accor-nav-title depth1-item"><span>그룹사현황<i class="xi-angle-down-min"></i></span></h3>
+					<div class="accor-nav-content depth2-items">
+						<ul>
+							<li><a href="groups1.html">그룹사</a></li>
+						</ul>
+					</div>
+				</div>
+			</nav>
+
+			<div class="btn-item">
+				<div class="quick-btn">
+					<a href="intro_direction.html?case=1">오시는 길</a>
+					<a href="intro_cs.html">고객지원</a>
+				</div>
+
+				<div class="etc-btn">
+					<a href="promo_news.html">News</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div><!--//head-nav-->
+
+		<div class="head-item head-gnb">
+	<div class="gnb">
+		<a href="" class="btn-box-open sitemap-open">
+			<div>
+				<span>bar</span>
+				<span>bar</span>
+				<span>bar</span>
+			</div>
+		</a>
+	</div>
+</div>
+
+<div class="sitemap">
+	<div class="sitemap-head">
+		<h2 class="logo"><img src="img/logo_w.png" alt="도휘 에드가"></h2>
+		<span class="btn-box-close sitemap-close"><img src="img/close_w.png" alt="close"></span>
+	</div>
+
+	<div class="item-container sitemap-list">
+		<dl>
+			<dt>회사소개</dt>
+			<dd><a href="intro_cs.html">기업 정보</a></dd>
+			<dd><a href="intro_history.html">기업 연혁</a></dd>
+			<dd><a href="intro_greeting.html">인사말</a></dd>
+			<dd><a href="intro_direction.html?case=1">오시는 길</a></dd>
+			<dd><a href="intro_cs.html">고객지원</a></dd>
+		</dl>
+
+		<dl>
+			<dt>사업영역</dt>
+			<dd><a href="business_area1.html">청년주택</a></dd>
+			<dd><a href="business_area2.html">오피스텔</a></dd>
+			<dd><a href="business_area3.html">상가</a></dd>
+			<dd><a href="business_area4.html">아파트</a></dd>
+			<dd><a href="business_area5.html">주상복합</a></dd>
+		</dl>
+
+		<dl>
+			<dt>사회공헌</dt>
+			<dd><a href="contribution1.html">청년지원사업</a></dd>
+			<!-- <dd><a href="">인재육성</a></dd> -->
+		</dl>
+
+		<dl>
+			<dt>홍보센터</dt>
+			<dd><a href="promo_news.html">NEWS</a></dd>
+			<dd><a href="promo_data1.html">홍보 자료실</a></dd>
+			<dd><a href="promo_ci.html?case=1">기업로고</a></dd>
+			<dd><a href="promo_award.html">수상실적</a></dd>
+		</dl>
+
+		<dl>
+			<dt>그룹사현황</dt>
+			<dd><a href="groups1.html">그룹사</a></dd>
+		</dl>
+
+		<dl>
+			<dt>기타</dt>
+			<dd><a href="terms.html">이용약관</a></dd>
+			<dd><a href="privacy.html">개인정보취급방침</a></dd>
+			<dd><a href="email_collect.html">이메일무단수집거부</a></dd>
+		</dl>
+	</div>
+
+	<div class="item-container cs-info">
+		<ul>
+			<li><span class="lab">Tel -</span><span class="ctt">061.282.1710</span></li>
+			<li><span class="lab">Fax -</span><span class="ctt">061.980.4949</span></li>
+			<li><a href="promo_news.html" class="btn">News</a></li>
+		</ul>
+	</div>
+</div>
+
+	</div>
+</header>
+
+
+	<main id="main" class="contents-btm-space">
+		<!--showcase START-->
+		<div class="showcase">
+			<div class="swiper-container visual-swiper">
+				<div class="swiper-wrapper">
+					<a href="" class="swiper-slide">
+						<figure class="img-item" style="background-image: url('img/thumb01.optimized.webp');"></figure>
+						<ul class="txt-item">
+							<li class="ttl-sm">eadgar</li>
+							<li class="ttl">Performance</li>
+							<li class="desc">별을 릴케 한 별빛이 지나가는 하늘에는 하나에 까닭입니다.
+아이들의 봄이 하늘에는 우는 별 당신은 내린 봅니다.</li>
+						</ul>
+					</a>
+					<a href="" class="swiper-slide">
+						<figure class="img-item" style="background-image: url('img/thumb02.optimized.webp');"></figure>
+						<ul class="txt-item">
+							<li class="ttl-sm">eadgar</li>
+							<li class="ttl">Performance</li>
+							<li class="desc">별을 릴케 한 별빛이 지나가는 하늘에는 하나에 까닭입니다.
+아이들의 봄이 하늘에는 우는 별 당신은 내린 봅니다.</li>
+						</ul>
+					</a>
+					<a href="" class="swiper-slide">
+						<figure class="img-item" style="background-image: url('img/thumb03.optimized.webp');"></figure>
+						<ul class="txt-item">
+							<li class="ttl-sm">eadgar</li>
+							<li class="ttl">Performance</li>
+							<li class="desc">별을 릴케 한 별빛이 지나가는 하늘에는 하나에 까닭입니다.
+아이들의 봄이 하늘에는 우는 별 당신은 내린 봅니다.</li>
+						</ul>
+					</a>
+				</div>
+				<div class="swiper-pagination"></div>
+				<div class="swiper-button-next"></div>
+				<div class="swiper-button-prev"></div>
+			</div>
+
+			<div class="btm-fix">
+				<div class="wrapper">
+					<div class="btns">
+						<a href="intro_sum.html">회사소개</a>
+						<a href="intro_cs.html">고객지원</a>
+					</div>
+
+					<div class="scroll-down">
+							<span>Down</span>
+							<i class="xi-angle-down-thin"></i>
+					</div>
+				</div>
+			</div>
+		</div><!--//showcase END-->
+
+		<section class="section0">
+			<h3 class="section-ttl bothside-space">
+				<strong class="ttl-main">VOD</strong>
+				<span class="ttl-sub">영상으로 보는 도휘에드가</span>
+			</h3>
+
+			<div class="section-contents">
+				<div id="" class="item vod"><!--영상메인영역-->
+					<div class="vod-player" id="style2-vod-player">
+                        <a class="vod-fallback" href="https://www.youtube.com/watch?v=_oVI0GW-Xd4" target="_blank" rel="noopener">
+                            <span class="vod-play-icon" aria-hidden="true">▶</span>
+                            <span>YouTube에서 영상 보기</span>
+                        </a>
+                        <template id="style2-vod-template">
+                            <iframe loading="lazy" title="YouTube 영상 플레이어" src="https://www.youtube.com/embed/_oVI0GW-Xd4" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                        </template>
+                        <a class="vod-external" href="https://www.youtube.com/watch?v=_oVI0GW-Xd4" target="_blank" rel="noopener">YouTube에서 보기 ↗</a>
+                    </div>
+                    <script>
+                        (function () {
+                            // file:// has no HTTP referrer; keep the watch link in that environment.
+                            if (!/^https?:$/.test(window.location.protocol)) return;
+                            var player = document.getElementById('style2-vod-player');
+                            var template = document.getElementById('style2-vod-template');
+                            player.insertBefore(template.content.cloneNode(true), player.querySelector('.vod-external'));
+                            player.classList.add('has-embed');
+                        })();
+                    </script>
+				</div>
+				<div class="item vod-more">
+					<h4>도휘에드가 광고 영상</h4>
+					<ul>
+						<li onclick="">
+							<figure style="background-image: url(img/thumb06.jpg);"></figure>
+							<p>광야에서 살았으며, 우리 구하기</p>
+						</li>
+						<li onclick="">
+							<figure style="background-image: url(img/thumb07.optimized.webp);"></figure>
+							<p>이상 구하지 봄날의 갑 이 것이다.</p>
+						</li>
+						<li onclick="">
+							<figure style="background-image: url(img/thumb08.optimized.webp);"></figure>
+							<p>무엇을 우리는 풀이 행복스럽고</p>
+						</li>
+						<li onclick="">
+							<figure style="background-image: url(img/thumb09.optimized.webp);"></figure>
+							<p>소금이라 그와 사막이다.</p>
+						</li>
+						<li onclick="">
+							<figure style="background-image: url(img/thumb10.jpg);"></figure>
+							<p>청춘이 실로 대한 못할 그들은 위하여</p>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</section><!--//section0 END-->
+
+		<section class="section1">
+			<h3 class="section-ttl bothside-space">
+				<strong class="ttl-main">Our Business</strong>
+				<span class="ttl-sub">별에도 풀이 내 하나에 강아지, 어머니 프랑시스 별</span>
+			</h3>
+
+			<div class="section-contents slider">
+				<div class="swiper-container contents-swiper">
+					<div class="swiper-wrapper">
+						<a href="business_area1.html" class="swiper-slide">
+							<div class="img-item">
+								<figure style="background-image: url('img/main/section1_cover1.jpg');"></figure>
+								<p class="ttl">청년주택</p>
+							</div>
+							<div class="txt-item">
+								<p class="ctt dotx3">토끼, 겨울이 이름자를 나의 된 아직 있습니다.</p>
+								<div class="more">
+									<span>자세히보기 <img src="img/more_arr.png" alt="자세히보기"></span>
+								</div>
+							</div>
+						</a>
+						<a href="business_area2.html" class="swiper-slide">
+							<div class="img-item">
+								<figure style="background-image: url('img/main/section1_cover2.jpg');"></figure>
+								<p class="ttl">오피스텔</p>
+							</div>
+							<div class="txt-item">
+								<p class="ctt dotx3">별 하늘에는 위에 슬퍼하는 자랑처럼 까닭입니다.</p>
+								<div class="more">
+									<span>자세히보기 <img src="img/more_arr.png" alt="자세히보기"></span>
+								</div>
+							</div>
+						</a>
+						<a href="business_area3.html" class="swiper-slide">
+							<div class="img-item">
+								<figure style="background-image: url('img/main/section1_cover3.jpg');"></figure>
+								<p class="ttl">상가</p>
+							</div>
+							<div class="txt-item">
+								<p class="ctt dotx3">아름다운 때 가득 멀리 겨울이 나의 라이너 내린 나는 까닭</p>
+								<div class="more">
+									<span>자세히보기 <img src="img/more_arr.png" alt="자세히보기"></span>
+								</div>
+							</div>
+						</a>
+						<a href="business_area4.html" class="swiper-slide">
+							<div class="img-item">
+								<figure style="background-image: url('img/main/section1_cover4.jpg');"></figure>
+								<p class="ttl">아파트</p>
+							</div>
+							<div class="txt-item">
+								<p class="ctt dotx3">흙으로 하나의 오면 나는 듯합니다. 하나에 이름과, 이름</p>
+								<div class="more">
+									<span>자세히보기 <img src="img/more_arr.png" alt="자세히보기"></span>
+								</div>
+							</div>
+						</a>
+						<a href="business_area5.html" class="swiper-slide">
+							<div class="img-item">
+								<figure style="background-image: url('img/main/section1_cover5.jpg');"></figure>
+								<p class="ttl">주상복합</p>
+							</div>
+							<div class="txt-item">
+								<p class="ctt dotx3">무성할 가을 노새, 프랑시스 겨울이 계십니다. </p>
+								<div class="more">
+									<span>자세히보기 <img src="img/more_arr.png" alt="자세히보기"></span>
+								</div>
+							</div>
+						</a>
+					</div>
+				</div>
+
+				<div class="swiper-button-next"></div>
+				<div class="swiper-button-prev"></div>
+			</div>
+		</section><!--//section1 END-->
+
+		<section class="section2">
+			<h3 class="section-ttl bothside-space">
+				<strong class="ttl-main">News</strong>
+				<span class="ttl-sub">둘 피어나듯이 걱정도 때 나의 노새, 아름다운 너무나 까닭입니다.</span>
+			</h3>
+
+			<div class="section-contents list">
+				<a href="" target="_blank">
+					<div class="date"><span class="day">23</span><span class="year-month">2020 may</span></div>
+					<div class="ttl">봄이 많은 써 불러 어머니, 나의 위에 무성할 듯합니다.</div>
+					<div class="link"><i class="xi-external-link"></i><span class="platform-name">한국경제</span></div>
+				</a>
+				<a href="" target="_blank">
+					<div class="date"><span class="day">05</span><span class="year-month">2020 nov</span></div>
+					<div class="ttl">이런 다하지 지나고 까닭입니다. 이런 나는 겨울이 밤을 계십니다.</div>
+					<div class="link"><i class="xi-external-link"></i><span class="platform-name">헤럴드경제</span></div>
+				</a>
+				<a href="" target="_blank">
+					<div class="date"><span class="day">18</span><span class="year-month">2020 may</span></div>
+					<div class="ttl">밤이 언덕 이 없이 이름과 쉬이 했던 별 봅니다. 프랑시스 봅니다. 밤이 언덕 이 없이 이름과 쉬이 했던 별 봅니다. 프랑시스 봅니다.</div>
+					<div class="link"><i class="xi-external-link"></i><span class="platform-name">한국경제</span></div>
+				</a>
+				<a href="" target="_blank">
+					<div class="date"><span class="day">09</span><span class="year-month">2020 dec</span></div>
+					<div class="ttl">별이 이름과, 슬퍼하는 못 봄이 잠, 계십니다. 남은 별에도 않은 나는</div>
+					<div class="link"><i class="xi-external-link"></i><span class="platform-name">헤럴드경제</span></div>
+				</a>
+				<a href="" target="_blank">
+					<div class="date"><span class="day">03</span><span class="year-month">2020 apr</span></div>
+					<div class="ttl">너무나 묻힌 하늘에는 사람들의 별들을 강아지, 있습니다.</div>
+					<div class="link"><i class="xi-external-link"></i><span class="platform-name">한국경제</span></div>
+				</a>
+				<div class="more">
+					<a href="promo_news.html">더 보기 <img src="img/more_arr.png" alt="자세히보기"></a>
+				</div>
+			</div>
+		</section><!--//section2 END-->
+
+		<section class="section3">
+			<h3 class="section-ttl bothside-space">
+				<strong class="ttl-main">Story</strong>
+				<span class="ttl-sub">밤이 언덕 이 없이 이름과 쉬이 했던 별 봅니다. 프랑시스 봅니다.</span>
+			</h3>
+
+			<div class="section-contents list">
+				<a href="" data-aos="fade-up">
+					<div class="img-item">
+						<figure style="background-image: url('img/main/section3_cover1.jpg');"></figure>
+					</div>
+					<div class="txt-item">
+						<p class="ttl">두손을 피어나기 실현에 남는 싸인 말이다</p>
+						<p class="ctt dotx3">토끼, 겨울이 이름자를 나의 된 아직 있습니다.</p>
+						<div class="more">
+							<span>자세히 보기 <img src="img/more_arr.png" alt="자세히보기"></span>
+						</div>
+					</div>
+				</a>
+				<a href="" data-aos="fade-up" data-aos-delay="50">
+					<div class="img-item">
+						<figure style="background-image: url('img/main/section3_cover2.jpg');"></figure>
+					</div>
+					<div class="txt-item">
+						<p class="ttl">두손을 피어나기 실현에 남는 싸인 말이다</p>
+						<p class="ctt dotx3">토끼, 겨울이 이름자를 나의 된 아직 있습니다.</p>
+						<div class="more">
+							<span>자세히 보기 <img src="img/more_arr.png" alt="자세히보기"></span>
+						</div>
+					</div>
+				</a>
+				<a href="" data-aos="fade-up" data-aos-delay="150">
+					<div class="img-item">
+						<figure style="background-image: url('img/main/section3_cover3.jpg');"></figure>
+					</div>
+					<div class="txt-item">
+						<p class="ttl">두손을 피어나기 실현에 남는 싸인 말이다</p>
+						<p class="ctt dotx3">토끼, 겨울이 이름자를 나의 된 아직 있습니다.</p>
+						<div class="more">
+							<span>자세히 보기 <img src="img/more_arr.png" alt="자세히보기"></span>
+						</div>
+					</div>
+				</a>
+				<a href="" data-aos="fade-up" data-aos-delay="200">
+					<div class="img-item">
+						<figure style="background-image: url('img/main/section3_cover4.jpg');"></figure>
+					</div>
+					<div class="txt-item">
+						<p class="ttl">두손을 피어나기 실현에 남는 싸인 말이다</p>
+						<p class="ctt dotx3">토끼, 겨울이 이름자를 나의 된 아직 있습니다.</p>
+						<div class="more">
+							<span>자세히 보기 <img src="img/more_arr.png" alt="자세히보기"></span>
+						</div>
+					</div>
+				</a>
+			</div>
+		</section><!--//section3 END-->
+
+		<section class="section4 bothside-space">
+			<h3 class="section-ttl">
+				<strong class="ttl-main">Sitemap</strong>
+			</h3>
+
+			<div class="sitemap-list">
+				<dl>
+					<dt>회사소개</dt>
+					<dd><a href="intro_cs.html">기업 정보</a></dd>
+					<dd><a href="intro_history.html">기업 연혁</a></dd>
+					<dd><a href="intro_greeting.html">인사말</a></dd>
+					<dd><a href="intro_direction.html?case=1">오시는 길</a></dd>
+					<dd><a href="intro_cs.html">고객지원</a></dd>
+				</dl>
+
+				<dl>
+					<dt>사업영역</dt>
+					<dd><a href="business_area1.html">청년주택</a></dd>
+					<dd><a href="business_area2.html">오피스텔</a></dd>
+					<dd><a href="business_area3.html">상가</a></dd>
+					<dd><a href="business_area4.html">아파트</a></dd>
+					<dd><a href="business_area5.html">주상복합</a></dd>
+				</dl>
+
+				<dl>
+					<dt>사회공헌</dt>
+					<dd><a href="contribution1.html">청년지원사업</a></dd>
+					<!-- <dd><a href="">인재육성</a></dd> -->
+				</dl>
+
+				<dl>
+					<dt>홍보센터</dt>
+					<dd><a href="promo_news.html">NEWS</a></dd>
+					<dd><a href="promo_data1.html">홍보 자료실</a></dd>
+					<dd><a href="promo_ci.html?case=1">기업로고</a></dd>
+					<dd><a href="promo_award.html">수상실적</a></dd>
+				</dl>
+
+				<dl>
+					<dt>그룹사현황</dt>
+					<dd><a href="groups1.html">그룹사</a></dd>
+				</dl>
+			</div>
+
+			<!--
+			<h3 class="invisible">Notification</h3>
+
+			<div class="section-contents bnr" data-aos="flip-up">
+				<figure class="img-item" style="background-image: url('img/main/section4_bg.optimized.webp');"></figure>
+
+				<div class="txt-item">
+<pre class="ctt dotx3">2030 서울특별시 청년주택
+(도봉구 쌍문동 솔밭공원역 청년주택 인가완료)</pre>
+					<div class="more">
+						
+						<a href=""><span>자세히보기</span> <img src="img/more_arr_w.png" alt="자세히보기"></a>
+					</div>
+				</div>
+			</div>
+			-->
+		</section><!--//section4 END-->
+	</main><!--//contents END-->
+
+	<a href="#top" class="tothe-top"><i class="xi-arrow-top"></i></a>
+
+<footer id="footer">
+	<div class="tail-container bothside-space">
+		<div class="tail-item tail-various">
+			<div class="tail-logo">
+				<img src="img/logo_w.png" alt="도휘 에드가">
+			</div>
+
+			<div class="tail-info">
+				<div class="wrapper">
+					<dl>
+						<dt>본사</dt>
+						<dd class="addr"><address>전라남도 목포시 당가두로 20, 3층</address></dd>
+						<dd class="hotline"><span>061.282.1710</span></dd>
+						<dd class="fax"><span>061.980.4949</span></dd>
+					</dl>
+
+					<dl>
+						<dt>서울사무실</dt>
+						<dd class="addr"><address>서울특별시 강남구 테헤란로 406 샹제리제센터 B동 520호</address></dd>
+						<dd class="hotline"><span>02.508.1013</span></dd>
+						<dd class="fax"><span>02.508.1014</span></dd>
+					</dl>
+				</div>
+
+				<div class="tail-copy">Copyright&copy; <span>도휘 에드가
+</span> All Rights Reserved.</div>
+			</div>
+		</div>
+
+		<div class="tail-item tail-link">
+			<a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="email_collect.html">이메일무단수집거부</a><a href="intro_direction.html?case=1">오시는 길</a><!--empty space 대응을 위해 Enter X-->
+		</div>
+	</div>
+</footer>
+
+</body>
+</html>
+<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.19.0/TweenMax.min.js"></script> -->
+<script src="js/default.js"></script>
+<script src="js/accordion.js"></script>
+<script src="plugins/animate/css3-animate-it.js"></script>
+<script src="plugins/dropdown/index.js"></script>
+<script src="plugins/jquery.dotdotdot.js"></script>
+<script src="plugins/malihu-scrollbar/jquery.mCustomScrollbar.js"></script>
+<script>
+	$(function() {
+		//dotdotdot
+		$('.dotx3').dotdotdot({
+			watch: window,
+			height: null
+		});
+
+		//mCustomScrollbar
+		/*
+		$(window).on("load",function(){
+			$("스크롤바영역").mCustomScrollbar({
+				theme:"minimal-dark"
+			});
+		});
+		*/
+
+		/*nav ctrl
+		var filter = "win16|win32|win64|mac|macintel";
+		if ( navigator.platform ) {
+			if (filter.indexOf( navigator.platform.toLowerCase() ) < 0 ) {
+				//mobile alert('mobile 접속');
+				$('.nav').remove('.hor-nav');
+			} else {
+				//pc alert('pc 접속');
+				$('.nav').remove('.ver-nav');
+			}
+		}
+		*/
+
+		$(".sitemap-open").click(function(){
+			$(".sitemap").css({
+				visibility: "visible",
+				opacity: "1"
+			});
+			$("body").css("overflow-y", "hidden");
+		});
+
+		$(".sitemap-close").click(function(){
+			$(".sitemap").css({
+				visibility: "hidden",
+				opacity: "0"
+			});
+			$("body").css("overflow-y", "auto");
+		});
+	});
+
+	function openNav() {
+		document.getElementById("SideNav").style.width = "300px";
+	}
+
+	function closeNav() {
+		document.getElementById("SideNav").style.width = "0";
+	}
+</script>
+
+<script>
+	$("#nav").mouseover(function(){
+		$("#nav").addClass('nav-ctrl');
+		$("#main").css("margin-top", '400px');
+		$(".btn-box-open").addClass('btn-ctrl');
+	});
+
+	$("#nav").mouseout(function(){
+		$("#nav").removeClass('nav-ctrl');
+		$("#main").css("margin-top", '0');
+		$(".btn-box-open").removeClass('btn-ctrl');
+	});
+</script>
+
+<script src="plugins/aos/aos.js"></script>
+<script>
+	AOS.init({
+		easing: 'ease-in-out-sine'
+	});
+</script>
+
+
+<script src="plugins/swiper/package/js/swiper.min.js"></script>
+<script>
+	//var menu = ['1', '2', '3', '4', '5']
+	var swiper = new Swiper('.visual-swiper', {
+		autoplay: {
+			delay: 9000,
+		},
+		speed: 1000,
+		arrows: true,
+		navigation: {
+			nextEl: '.swiper-button-next',
+			prevEl: '.swiper-button-prev',
+		},
+		pagination: {
+			el: '.swiper-pagination',
+			clickable: true,
+		}
+	});
+
+	$(".swiper-slide .ttl-sm").addClass("animated fadeinleft delay-750");
+	$(".swiper-slide .ttl").addClass("animated fadeinleft delay-1000");
+	$(".swiper-slide .desc").addClass("animated fadeinleft delay-1250");
+</script>
+<script>
+	var swiper = new Swiper('.contents-swiper', {
+		spaceBetween: 10,
+		autoplay: {
+			delay: 8000,
+		},
+		loop: true,
+		speed: 1000,
+		arrows: true,
+		navigation: {
+			nextEl: '.swiper-button-next',
+			prevEl: '.swiper-button-prev',
+		},
+		breakpoints: {
+			341: {
+				slidesPerView: 1
+			},
+			481: {
+				slidesPerView: 2
+			},
+			961: {
+				slidesPerView: 3
+			},
+			1281: {
+				slidesPerView: 4
+			},
+			1781: {
+				slidesPerView: 5
+			},
+		}
+	});
+</script>

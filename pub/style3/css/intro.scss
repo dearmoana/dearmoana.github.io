@@ -1,0 +1,1222 @@
+@charset "utf-8";
+@import 'variables';
+
+
+
+/*visual*/
+.visual {
+	min-height: 100vh;
+
+	ul {
+		position: $rel;
+		min-height: 100vh;
+		overflow: hidden;
+	}
+
+	li {
+		position: $abs;
+		@include wh(100%, 100vh);
+		@include bgp(50% 50% $imp);
+		@include bgs(cover $imp);
+
+		/*
+		&:nth-child(1) {
+			@include bg(img/intro, portfolio5, jpg);
+		}
+
+		&:nth-child(2) {
+			@include bg(img/intro, portfolio4, jpg);
+		}
+
+		&:nth-child(3) {
+			@include bg(img/intro, portfolio3, jpg);
+		}
+
+		&:nth-child(4) {
+			@include bg(img/intro, portfolio2, jpg);
+		}
+
+		&:nth-child(5) {
+			@include bg(img/intro, portfolio1, jpg);
+		}
+		*/
+	}
+
+	img{
+		//position: $abs;
+		//width: 100%;
+	}
+}//visual
+
+
+
+
+.skip {
+	@include wh(100vw, 100vh);
+	color: #fff;
+	@include bg(img/intro, skip_bg, jpg, $no 50% 50%);
+	@include bgs(cover);
+
+	.skip-wrapper{
+		position: $rel;
+		@include wh(100vw, 100vh);
+	}//skip-wrapper
+
+	.inr-wrap {
+		@include po($abs, 50%, 50%, 3);
+		@include wh(65%, 50%);
+		text-align: center;
+		@include translate(-50%, -50%);
+	}
+
+	.large-txt {
+		@include font($barlow, 2.5rem, $n, 200);
+		display: block;
+	}
+
+	.small-txt {
+		margin-top: 1.5rem;
+		@include fon(.9rem, $n, 200);
+		@include let(1.5, -.06rem);
+		display: block;
+	}
+
+	.skip-btn {
+		margin-top: 2rem;
+
+		a {
+			padding: 10px 25px 10px 35px;
+			text-transform: uppercase;
+			display: $ib;
+			@include bgc(rgba(255,255,255,.15));
+
+			&:hover {
+				@include bgc($sub-clr);
+				@include trst(background-color, .3s, ease-in-out);
+			}
+		}
+	}
+}//skip
+
+
+
+
+.intro-effect {
+	position: relative;
+	margin-bottom: 35px;
+	height: 130px;
+
+	.effect {
+		margin: 0;
+		padding: 0;
+		font-family: $roboto;
+		font-size: 6.8vw;
+		color: #fff;
+		font-weight: 800;
+		text-transform: uppercase;
+		white-space: nowrap;
+		letter-spacing: 0;
+
+		@media screen and (-webkit-min-device-pixel-ratio:0) {
+			color: $trans;
+		}
+	}
+
+	.effect:hover {
+		text-decoration: none;
+	}
+
+	.effect:hover > span i {
+		-webkit-text-stroke: 1px rgba(255, 255, 255, .08);
+	}
+
+	.effect {
+		& > span {
+			position: relative;
+		}
+
+		span i {
+			position: absolute;
+			left: 0;
+			top: 15px;
+			z-index: 1;
+			font-style: normal;
+			color: transparent;
+			-webkit-text-stroke: 1px rgba(14, 24, 50, .12);
+			transition: 200ms -webkit-text-stroke linear;
+			will-change: -webkit-text-stroke, transform;
+			-webkit-animation: 3s infinite alternate shift ease-in-out;
+			animation: 3s infinite alternate shift ease-in-out;
+			will-change: transform;
+		}
+
+		span:nth-child(1) {
+			z-index: 9;
+		}
+
+		span:nth-child(1) i:nth-child(1) {
+			transition-delay: calc(70ms + 10ms);
+			-webkit-animation-delay: calc(170ms + 100ms);
+			animation-delay: calc(170ms + 100ms);
+		}
+
+		span:nth-child(1) i:nth-child(2) {
+			transition-delay: calc(70ms + 20ms);
+			-webkit-animation-delay: calc(170ms + 200ms);
+			animation-delay: calc(170ms + 200ms);
+		}
+
+		span:nth-child(1) i:nth-child(3) {
+			transition-delay: calc(70ms + 30ms);
+			-webkit-animation-delay: calc(170ms + 300ms);
+			animation-delay: calc(170ms + 300ms);
+		}
+
+		span:nth-child(1) i:nth-child(4) {
+			transition-delay: calc(70ms + 40ms);
+			-webkit-animation-delay: calc(170ms + 400ms);
+			animation-delay: calc(170ms + 400ms);
+		}
+
+		span:nth-child(1) i:nth-child(5) {
+			transition-delay: calc(70ms + 50ms);
+			-webkit-animation-delay: calc(170ms + 500ms);
+			animation-delay: calc(170ms + 500ms);
+		}
+
+		span:nth-child(1) i:nth-child(6) {
+			transition-delay: calc(70ms + 60ms);
+			-webkit-animation-delay: calc(170ms + 600ms);
+			animation-delay: calc(170ms + 600ms);
+		}
+
+		span:nth-child(1) i:nth-child(7) {
+			transition-delay: calc(70ms + 70ms);
+			-webkit-animation-delay: calc(170ms + 700ms);
+			animation-delay: calc(170ms + 700ms);
+		}
+
+		span:nth-child(1) i:nth-child(8) {
+			transition-delay: calc(70ms + 80ms);
+			-webkit-animation-delay: calc(170ms + 800ms);
+			animation-delay: calc(170ms + 800ms);
+		}
+
+		span:nth-child(1) i:nth-child(9) {
+			transition-delay: calc(70ms + 90ms);
+			-webkit-animation-delay: calc(170ms + 900ms);
+			animation-delay: calc(170ms + 900ms);
+		}
+
+		span:nth-child(1) i:nth-child(10) {
+			transition-delay: calc(70ms + 100ms);
+			-webkit-animation-delay: calc(170ms + 1000ms);
+			animation-delay: calc(170ms + 1000ms);
+		}
+
+		span:nth-child(2) {
+			z-index: 8;
+		}
+
+		span:nth-child(2) i:nth-child(1) {
+			transition-delay: calc(140ms + 10ms);
+			-webkit-animation-delay: calc(340ms + 100ms);
+			animation-delay: calc(340ms + 100ms);
+		}
+
+		span:nth-child(2) i:nth-child(2) {
+			transition-delay: calc(140ms + 20ms);
+			-webkit-animation-delay: calc(340ms + 200ms);
+			animation-delay: calc(340ms + 200ms);
+		}
+
+		span:nth-child(2) i:nth-child(3) {
+			transition-delay: calc(140ms + 30ms);
+			-webkit-animation-delay: calc(340ms + 300ms);
+			animation-delay: calc(340ms + 300ms);
+		}
+
+		span:nth-child(2) i:nth-child(4) {
+			transition-delay: calc(140ms + 40ms);
+			-webkit-animation-delay: calc(340ms + 400ms);
+			animation-delay: calc(340ms + 400ms);
+		}
+
+		span:nth-child(2) i:nth-child(5) {
+			transition-delay: calc(140ms + 50ms);
+			-webkit-animation-delay: calc(340ms + 500ms);
+			animation-delay: calc(340ms + 500ms);
+		}
+
+		span:nth-child(2) i:nth-child(6) {
+			transition-delay: calc(140ms + 60ms);
+			-webkit-animation-delay: calc(340ms + 600ms);
+			animation-delay: calc(340ms + 600ms);
+		}
+
+		span:nth-child(2) i:nth-child(7) {
+			transition-delay: calc(140ms + 70ms);
+			-webkit-animation-delay: calc(340ms + 700ms);
+			animation-delay: calc(340ms + 700ms);
+		}
+
+		span:nth-child(2) i:nth-child(8) {
+			transition-delay: calc(140ms + 80ms);
+			-webkit-animation-delay: calc(340ms + 800ms);
+			animation-delay: calc(340ms + 800ms);
+		}
+
+		span:nth-child(2) i:nth-child(9) {
+			transition-delay: calc(140ms + 90ms);
+			-webkit-animation-delay: calc(340ms + 900ms);
+			animation-delay: calc(340ms + 900ms);
+		}
+
+		span:nth-child(2) i:nth-child(10) {
+			transition-delay: calc(140ms + 100ms);
+			-webkit-animation-delay: calc(340ms + 1000ms);
+			animation-delay: calc(340ms + 1000ms);
+		}
+
+		span:nth-child(3) {
+			z-index: 7;
+		}
+
+		span:nth-child(3) i:nth-child(1) {
+			transition-delay: calc(210ms + 10ms);
+			-webkit-animation-delay: calc(510ms + 100ms);
+			animation-delay: calc(510ms + 100ms);
+		}
+
+		span:nth-child(3) i:nth-child(2) {
+			transition-delay: calc(210ms + 20ms);
+			-webkit-animation-delay: calc(510ms + 200ms);
+			animation-delay: calc(510ms + 200ms);
+		}
+
+		span:nth-child(3) i:nth-child(3) {
+			transition-delay: calc(210ms + 30ms);
+			-webkit-animation-delay: calc(510ms + 300ms);
+			animation-delay: calc(510ms + 300ms);
+		}
+
+		span:nth-child(3) i:nth-child(4) {
+			transition-delay: calc(210ms + 40ms);
+			-webkit-animation-delay: calc(510ms + 400ms);
+			animation-delay: calc(510ms + 400ms);
+		}
+
+		span:nth-child(3) i:nth-child(5) {
+			transition-delay: calc(210ms + 50ms);
+			-webkit-animation-delay: calc(510ms + 500ms);
+			animation-delay: calc(510ms + 500ms);
+		}
+
+		span:nth-child(3) i:nth-child(6) {
+			transition-delay: calc(210ms + 60ms);
+			-webkit-animation-delay: calc(510ms + 600ms);
+			animation-delay: calc(510ms + 600ms);
+		}
+
+		span:nth-child(3) i:nth-child(7) {
+			transition-delay: calc(210ms + 70ms);
+			-webkit-animation-delay: calc(510ms + 700ms);
+			animation-delay: calc(510ms + 700ms);
+		}
+
+		span:nth-child(3) i:nth-child(8) {
+			transition-delay: calc(210ms + 80ms);
+			-webkit-animation-delay: calc(510ms + 800ms);
+			animation-delay: calc(510ms + 800ms);
+		}
+
+		span:nth-child(3) i:nth-child(9) {
+			transition-delay: calc(210ms + 90ms);
+			-webkit-animation-delay: calc(510ms + 900ms);
+			animation-delay: calc(510ms + 900ms);
+		}
+
+		span:nth-child(3) i:nth-child(10) {
+			transition-delay: calc(210ms + 100ms);
+			-webkit-animation-delay: calc(510ms + 1000ms);
+			animation-delay: calc(510ms + 1000ms);
+		}
+
+		span:nth-child(4) {
+			z-index: 6;
+		}
+
+		span:nth-child(4) i:nth-child(1) {
+			transition-delay: calc(280ms + 10ms);
+			-webkit-animation-delay: calc(680ms + 100ms);
+			animation-delay: calc(680ms + 100ms);
+		}
+
+		span:nth-child(4) i:nth-child(2) {
+			transition-delay: calc(280ms + 20ms);
+			-webkit-animation-delay: calc(680ms + 200ms);
+			animation-delay: calc(680ms + 200ms);
+		}
+
+		span:nth-child(4) i:nth-child(3) {
+			transition-delay: calc(280ms + 30ms);
+			-webkit-animation-delay: calc(680ms + 300ms);
+			animation-delay: calc(680ms + 300ms);
+		}
+
+		span:nth-child(4) i:nth-child(4) {
+			transition-delay: calc(280ms + 40ms);
+			-webkit-animation-delay: calc(680ms + 400ms);
+			animation-delay: calc(680ms + 400ms);
+		}
+
+		span:nth-child(4) i:nth-child(5) {
+			transition-delay: calc(280ms + 50ms);
+			-webkit-animation-delay: calc(680ms + 500ms);
+			animation-delay: calc(680ms + 500ms);
+		}
+
+		span:nth-child(4) i:nth-child(6) {
+			transition-delay: calc(280ms + 60ms);
+			-webkit-animation-delay: calc(680ms + 600ms);
+			animation-delay: calc(680ms + 600ms);
+		}
+
+		span:nth-child(4) i:nth-child(7) {
+			transition-delay: calc(280ms + 70ms);
+			-webkit-animation-delay: calc(680ms + 700ms);
+			animation-delay: calc(680ms + 700ms);
+		}
+
+		span:nth-child(4) i:nth-child(8) {
+			transition-delay: calc(280ms + 80ms);
+			-webkit-animation-delay: calc(680ms + 800ms);
+			animation-delay: calc(680ms + 800ms);
+		}
+
+		span:nth-child(4) i:nth-child(9) {
+			transition-delay: calc(280ms + 90ms);
+			-webkit-animation-delay: calc(680ms + 900ms);
+			animation-delay: calc(680ms + 900ms);
+		}
+
+		span:nth-child(4) i:nth-child(10) {
+			transition-delay: calc(280ms + 100ms);
+			-webkit-animation-delay: calc(680ms + 1000ms);
+			animation-delay: calc(680ms + 1000ms);
+		}
+
+		span:nth-child(5) {
+			z-index: 5;
+		}
+
+		span:nth-child(5) i:nth-child(1) {
+			transition-delay: calc(350ms + 10ms);
+			-webkit-animation-delay: calc(850ms + 100ms);
+			animation-delay: calc(850ms + 100ms);
+		}
+
+		span:nth-child(5) i:nth-child(2) {
+			transition-delay: calc(350ms + 20ms);
+			-webkit-animation-delay: calc(850ms + 200ms);
+			animation-delay: calc(850ms + 200ms);
+		}
+
+		span:nth-child(5) i:nth-child(3) {
+			transition-delay: calc(350ms + 30ms);
+			-webkit-animation-delay: calc(850ms + 300ms);
+			animation-delay: calc(850ms + 300ms);
+		}
+
+		span:nth-child(5) i:nth-child(4) {
+			transition-delay: calc(350ms + 40ms);
+			-webkit-animation-delay: calc(850ms + 400ms);
+			animation-delay: calc(850ms + 400ms);
+		}
+
+		span:nth-child(5) i:nth-child(5) {
+			transition-delay: calc(350ms + 50ms);
+			-webkit-animation-delay: calc(850ms + 500ms);
+			animation-delay: calc(850ms + 500ms);
+		}
+
+		span:nth-child(5) i:nth-child(6) {
+			transition-delay: calc(350ms + 60ms);
+			-webkit-animation-delay: calc(850ms + 600ms);
+			animation-delay: calc(850ms + 600ms);
+		}
+
+		span:nth-child(5) i:nth-child(7) {
+			transition-delay: calc(350ms + 70ms);
+			-webkit-animation-delay: calc(850ms + 700ms);
+			animation-delay: calc(850ms + 700ms);
+		}
+
+		span:nth-child(5) i:nth-child(8) {
+			transition-delay: calc(350ms + 80ms);
+			-webkit-animation-delay: calc(850ms + 800ms);
+			animation-delay: calc(850ms + 800ms);
+		}
+
+		span:nth-child(5) i:nth-child(9) {
+			transition-delay: calc(350ms + 90ms);
+			-webkit-animation-delay: calc(850ms + 900ms);
+			animation-delay: calc(850ms + 900ms);
+		}
+
+		span:nth-child(5) i:nth-child(10) {
+			transition-delay: calc(350ms + 100ms);
+			-webkit-animation-delay: calc(850ms + 1000ms);
+			animation-delay: calc(850ms + 1000ms);
+		}
+
+		span:nth-child(6) {
+			z-index: 4;
+		}
+
+		span:nth-child(6) i:nth-child(1) {
+			transition-delay: calc(420ms + 10ms);
+			-webkit-animation-delay: calc(1020ms + 100ms);
+			animation-delay: calc(1020ms + 100ms);
+		}
+
+		span:nth-child(6) i:nth-child(2) {
+			transition-delay: calc(420ms + 20ms);
+			-webkit-animation-delay: calc(1020ms + 200ms);
+			animation-delay: calc(1020ms + 200ms);
+		}
+
+		span:nth-child(6) i:nth-child(3) {
+			transition-delay: calc(420ms + 30ms);
+			-webkit-animation-delay: calc(1020ms + 300ms);
+			animation-delay: calc(1020ms + 300ms);
+		}
+
+		span:nth-child(6) i:nth-child(4) {
+			transition-delay: calc(420ms + 40ms);
+			-webkit-animation-delay: calc(1020ms + 400ms);
+			animation-delay: calc(1020ms + 400ms);
+		}
+
+		span:nth-child(6) i:nth-child(5) {
+			transition-delay: calc(420ms + 50ms);
+			-webkit-animation-delay: calc(1020ms + 500ms);
+			animation-delay: calc(1020ms + 500ms);
+		}
+
+		span:nth-child(6) i:nth-child(6) {
+			transition-delay: calc(420ms + 60ms);
+			-webkit-animation-delay: calc(1020ms + 600ms);
+			animation-delay: calc(1020ms + 600ms);
+		}
+
+		span:nth-child(6) i:nth-child(7) {
+			transition-delay: calc(420ms + 70ms);
+			-webkit-animation-delay: calc(1020ms + 700ms);
+			animation-delay: calc(1020ms + 700ms);
+		}
+
+		span:nth-child(6) i:nth-child(8) {
+			transition-delay: calc(420ms + 80ms);
+			-webkit-animation-delay: calc(1020ms + 800ms);
+			animation-delay: calc(1020ms + 800ms);
+		}
+
+		span:nth-child(6) i:nth-child(9) {
+			transition-delay: calc(420ms + 90ms);
+			-webkit-animation-delay: calc(1020ms + 900ms);
+			animation-delay: calc(1020ms + 900ms);
+		}
+
+		span:nth-child(6) i:nth-child(10) {
+			transition-delay: calc(420ms + 100ms);
+			-webkit-animation-delay: calc(1020ms + 1000ms);
+			animation-delay: calc(1020ms + 1000ms);
+		}
+
+		span:nth-child(7) {
+			z-index: 3;
+		}
+
+		span:nth-child(7) i:nth-child(1) {
+			transition-delay: calc(490ms + 10ms);
+			-webkit-animation-delay: calc(1190ms + 100ms);
+			animation-delay: calc(1190ms + 100ms);
+		}
+
+		span:nth-child(7) i:nth-child(2) {
+			transition-delay: calc(490ms + 20ms);
+			-webkit-animation-delay: calc(1190ms + 200ms);
+			animation-delay: calc(1190ms + 200ms);
+		}
+
+		span:nth-child(7) i:nth-child(3) {
+			transition-delay: calc(490ms + 30ms);
+			-webkit-animation-delay: calc(1190ms + 300ms);
+			animation-delay: calc(1190ms + 300ms);
+		}
+
+		span:nth-child(7) i:nth-child(4) {
+			transition-delay: calc(490ms + 40ms);
+			-webkit-animation-delay: calc(1190ms + 400ms);
+			animation-delay: calc(1190ms + 400ms);
+		}
+
+		span:nth-child(7) i:nth-child(5) {
+			transition-delay: calc(490ms + 50ms);
+			-webkit-animation-delay: calc(1190ms + 500ms);
+			animation-delay: calc(1190ms + 500ms);
+		}
+
+		span:nth-child(7) i:nth-child(6) {
+			transition-delay: calc(490ms + 60ms);
+			-webkit-animation-delay: calc(1190ms + 600ms);
+			animation-delay: calc(1190ms + 600ms);
+		}
+
+		span:nth-child(7) i:nth-child(7) {
+			transition-delay: calc(490ms + 70ms);
+			-webkit-animation-delay: calc(1190ms + 700ms);
+			animation-delay: calc(1190ms + 700ms);
+		}
+
+		span:nth-child(7) i:nth-child(8) {
+			transition-delay: calc(490ms + 80ms);
+			-webkit-animation-delay: calc(1190ms + 800ms);
+			animation-delay: calc(1190ms + 800ms);
+		}
+
+		span:nth-child(7) i:nth-child(9) {
+			transition-delay: calc(490ms + 90ms);
+			-webkit-animation-delay: calc(1190ms + 900ms);
+			animation-delay: calc(1190ms + 900ms);
+		}
+
+		span:nth-child(7) i:nth-child(10) {
+			transition-delay: calc(490ms + 100ms);
+			-webkit-animation-delay: calc(1190ms + 1000ms);
+			animation-delay: calc(1190ms + 1000ms);
+		}
+
+		span:nth-child(8) {
+			z-index: 2;
+		}
+
+		span:nth-child(8) i:nth-child(1) {
+			transition-delay: calc(560ms + 10ms);
+			-webkit-animation-delay: calc(1360ms + 100ms);
+			animation-delay: calc(1360ms + 100ms);
+		}
+
+		span:nth-child(8) i:nth-child(2) {
+			transition-delay: calc(560ms + 20ms);
+			-webkit-animation-delay: calc(1360ms + 200ms);
+			animation-delay: calc(1360ms + 200ms);
+		}
+
+		span:nth-child(8) i:nth-child(3) {
+			transition-delay: calc(560ms + 30ms);
+			-webkit-animation-delay: calc(1360ms + 300ms);
+			animation-delay: calc(1360ms + 300ms);
+		}
+
+		span:nth-child(8) i:nth-child(4) {
+			transition-delay: calc(560ms + 40ms);
+			-webkit-animation-delay: calc(1360ms + 400ms);
+			animation-delay: calc(1360ms + 400ms);
+		}
+
+		span:nth-child(8) i:nth-child(5) {
+			transition-delay: calc(560ms + 50ms);
+			-webkit-animation-delay: calc(1360ms + 500ms);
+			animation-delay: calc(1360ms + 500ms);
+		}
+
+		span:nth-child(8) i:nth-child(6) {
+			transition-delay: calc(560ms + 60ms);
+			-webkit-animation-delay: calc(1360ms + 600ms);
+			animation-delay: calc(1360ms + 600ms);
+		}
+
+		span:nth-child(8) i:nth-child(7) {
+			transition-delay: calc(560ms + 70ms);
+			-webkit-animation-delay: calc(1360ms + 700ms);
+			animation-delay: calc(1360ms + 700ms);
+		}
+
+		span:nth-child(8) i:nth-child(8) {
+			transition-delay: calc(560ms + 80ms);
+			-webkit-animation-delay: calc(1360ms + 800ms);
+			animation-delay: calc(1360ms + 800ms);
+		}
+
+		span:nth-child(8) i:nth-child(9) {
+			transition-delay: calc(560ms + 90ms);
+			-webkit-animation-delay: calc(1360ms + 900ms);
+			animation-delay: calc(1360ms + 900ms);
+		}
+
+		span:nth-child(8) i:nth-child(10) {
+			transition-delay: calc(560ms + 100ms);
+			-webkit-animation-delay: calc(1360ms + 1000ms);
+			animation-delay: calc(1360ms + 1000ms);
+		}
+
+		span:nth-child(9) {
+			z-index: 1;
+		}
+
+		span:nth-child(9) i:nth-child(1) {
+			transition-delay: calc(630ms + 10ms);
+			-webkit-animation-delay: calc(1530ms + 100ms);
+			animation-delay: calc(1530ms + 100ms);
+		}
+
+		span:nth-child(9) i:nth-child(2) {
+			transition-delay: calc(630ms + 20ms);
+			-webkit-animation-delay: calc(1530ms + 200ms);
+			animation-delay: calc(1530ms + 200ms);
+		}
+
+		span:nth-child(9) i:nth-child(3) {
+			transition-delay: calc(630ms + 30ms);
+			-webkit-animation-delay: calc(1530ms + 300ms);
+			animation-delay: calc(1530ms + 300ms);
+		}
+
+		span:nth-child(9) i:nth-child(4) {
+			transition-delay: calc(630ms + 40ms);
+			-webkit-animation-delay: calc(1530ms + 400ms);
+			animation-delay: calc(1530ms + 400ms);
+		}
+
+		span:nth-child(9) i:nth-child(5) {
+			transition-delay: calc(630ms + 50ms);
+			-webkit-animation-delay: calc(1530ms + 500ms);
+			animation-delay: calc(1530ms + 500ms);
+		}
+
+		span:nth-child(9) i:nth-child(6) {
+			transition-delay: calc(630ms + 60ms);
+			-webkit-animation-delay: calc(1530ms + 600ms);
+			animation-delay: calc(1530ms + 600ms);
+		}
+
+		span:nth-child(9) i:nth-child(7) {
+			transition-delay: calc(630ms + 70ms);
+			-webkit-animation-delay: calc(1530ms + 700ms);
+			animation-delay: calc(1530ms + 700ms);
+		}
+
+		span:nth-child(9) i:nth-child(8) {
+			transition-delay: calc(630ms + 80ms);
+			-webkit-animation-delay: calc(1530ms + 800ms);
+			animation-delay: calc(1530ms + 800ms);
+		}
+
+		span:nth-child(9) i:nth-child(9) {
+			transition-delay: calc(630ms + 90ms);
+			-webkit-animation-delay: calc(1530ms + 900ms);
+			animation-delay: calc(1530ms + 900ms);
+		}
+
+		span:nth-child(9) i:nth-child(10) {
+			transition-delay: calc(630ms + 100ms);
+			-webkit-animation-delay: calc(1530ms + 1000ms);
+			animation-delay: calc(1530ms + 1000ms);
+		}
+
+		span:nth-child(10) {
+			z-index: 0;
+		}
+
+		span:nth-child(10) i:nth-child(1) {
+			transition-delay: calc(700ms + 10ms);
+			-webkit-animation-delay: calc(1700ms + 100ms);
+			animation-delay: calc(1700ms + 100ms);
+		}
+
+		span:nth-child(10) i:nth-child(2) {
+			transition-delay: calc(700ms + 20ms);
+			-webkit-animation-delay: calc(1700ms + 200ms);
+			animation-delay: calc(1700ms + 200ms);
+		}
+
+		span:nth-child(10) i:nth-child(3) {
+			transition-delay: calc(700ms + 30ms);
+			-webkit-animation-delay: calc(1700ms + 300ms);
+			animation-delay: calc(1700ms + 300ms);
+		}
+
+		span:nth-child(10) i:nth-child(4) {
+			transition-delay: calc(700ms + 40ms);
+			-webkit-animation-delay: calc(1700ms + 400ms);
+			animation-delay: calc(1700ms + 400ms);
+		}
+
+		span:nth-child(10) i:nth-child(5) {
+			transition-delay: calc(700ms + 50ms);
+			-webkit-animation-delay: calc(1700ms + 500ms);
+			animation-delay: calc(1700ms + 500ms);
+		}
+
+		span:nth-child(10) i:nth-child(6) {
+			transition-delay: calc(700ms + 60ms);
+			-webkit-animation-delay: calc(1700ms + 600ms);
+			animation-delay: calc(1700ms + 600ms);
+		}
+
+		span:nth-child(10) i:nth-child(7) {
+			transition-delay: calc(700ms + 70ms);
+			-webkit-animation-delay: calc(1700ms + 700ms);
+			animation-delay: calc(1700ms + 700ms);
+		}
+
+		span:nth-child(10) i:nth-child(8) {
+			transition-delay: calc(700ms + 80ms);
+			-webkit-animation-delay: calc(1700ms + 800ms);
+			animation-delay: calc(1700ms + 800ms);
+		}
+
+		span:nth-child(10) i:nth-child(9) {
+			transition-delay: calc(700ms + 90ms);
+			-webkit-animation-delay: calc(1700ms + 900ms);
+			animation-delay: calc(1700ms + 900ms);
+		}
+
+		span:nth-child(10) i:nth-child(10) {
+			transition-delay: calc(700ms + 100ms);
+			-webkit-animation-delay: calc(1700ms + 1000ms);
+			animation-delay: calc(1700ms + 1000ms);
+		}
+
+		span:nth-child(11) {
+			z-index: 0;
+		}
+
+		span:nth-child(11) i:nth-child(1) {
+			transition-delay: calc(700ms + 10ms);
+			-webkit-animation-delay: calc(1700ms + 100ms);
+			animation-delay: calc(1700ms + 100ms);
+		}
+
+		span:nth-child(11) i:nth-child(2) {
+			transition-delay: calc(700ms + 20ms);
+			-webkit-animation-delay: calc(1700ms + 200ms);
+			animation-delay: calc(1700ms + 200ms);
+		}
+
+		span:nth-child(11) i:nth-child(3) {
+			transition-delay: calc(700ms + 30ms);
+			-webkit-animation-delay: calc(1700ms + 300ms);
+			animation-delay: calc(1700ms + 300ms);
+		}
+
+		span:nth-child(11) i:nth-child(4) {
+			transition-delay: calc(700ms + 40ms);
+			-webkit-animation-delay: calc(1700ms + 400ms);
+			animation-delay: calc(1700ms + 400ms);
+		}
+
+		span:nth-child(11) i:nth-child(5) {
+			transition-delay: calc(700ms + 50ms);
+			-webkit-animation-delay: calc(1700ms + 500ms);
+			animation-delay: calc(1700ms + 500ms);
+		}
+
+		span:nth-child(11) i:nth-child(6) {
+			transition-delay: calc(700ms + 60ms);
+			-webkit-animation-delay: calc(1700ms + 600ms);
+			animation-delay: calc(1700ms + 600ms);
+		}
+
+		span:nth-child(11) i:nth-child(7) {
+			transition-delay: calc(700ms + 70ms);
+			-webkit-animation-delay: calc(1700ms + 700ms);
+			animation-delay: calc(1700ms + 700ms);
+		}
+
+		span:nth-child(11) i:nth-child(8) {
+			transition-delay: calc(700ms + 80ms);
+			-webkit-animation-delay: calc(1700ms + 800ms);
+			animation-delay: calc(1700ms + 800ms);
+		}
+
+		span:nth-child(11) i:nth-child(9) {
+			transition-delay: calc(700ms + 90ms);
+			-webkit-animation-delay: calc(1700ms + 900ms);
+			animation-delay: calc(1700ms + 900ms);
+		}
+
+		span:nth-child(11) i:nth-child(10) {
+			transition-delay: calc(700ms + 100ms);
+			-webkit-animation-delay: calc(1700ms + 1000ms);
+			animation-delay: calc(1700ms + 1000ms);
+		}
+	}//effect
+}//intro-effect
+
+@-webkit-keyframes shift {
+	0% {
+		-webkit-transform: translate(-0.25em, 0);
+		transform: translate(-0.25em, 0);
+	}
+	50% {
+		-webkit-transform: translate(0.25em, 0);
+		transform: translate(0.25em, 0);
+	}
+}
+
+@keyframes shift {
+	0% {
+		-webkit-transform: translate(-0.25em, 0);
+		transform: translate(-0.25em, 0);
+	}
+	50% {
+		-webkit-transform: translate(0.25em, 0);
+		transform: translate(0.25em, 0);
+	}
+}
+
+
+
+
+
+
+.console-container {
+	display: block;
+
+	.hidden {
+		opacity: 0;
+	}
+
+	.console-underscore {
+		position: relative;
+		top: -0.14em;
+		left: 10px;
+		display: inline-block;
+	}
+}//console-container
+
+
+
+
+
+
+.intro {
+	overflow: hidden;
+	backface-visibility: hidden;
+
+	.intro-parallax {
+		position: relative;
+		z-index: 2;
+		margin-top: -100vh;
+		width: 100%;
+		height: 100vh;
+		overflow: hidden;
+	}
+
+	#overlay {
+		background-color: #000;
+		position: fixed;
+		width: 100%;
+		height: 100%;
+		z-index: 99;
+		opacity: 0.08;
+	}
+
+	#scene {
+		padding: 0;
+		margin: 0;
+		width: 115%;
+		height: 120vh;
+		overflow: hidden;
+		top: -5%;
+		left: -5%;
+		transform: translate(-50%, -50%);
+		-webkit-transform: translate(-50%, -50%);
+	}
+
+	.wrapper {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		z-index: 101;
+		transform: translate(-50%, -50%);
+		-webkit-transform: translate(-50%, -50%);
+		text-align: center;
+	}
+
+	.wrapper img {
+		width: 350px;
+		height: auto;
+	}
+
+	.layer {
+		width: 110%;
+		height: 120vh;
+		overflow: hidden;
+	}
+
+	.layer2 {
+		background-image: url(../img/intro/bottom.png);
+		background-size: cover;
+		background-position: center;
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		left: -5%;
+		top: -5%;
+	}
+
+	.layer1 {
+		background-image: url(../img/intro/top.png);
+		background-position: center;
+		background-size: cover;
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		left: -5%;
+		top: -5%;
+	}
+}//intro
+
+//**************************************************media
+.intro {
+	@media (max-width: 1200px) and (min-width: 700px) {
+		.wrapper img {
+			width: 220px;
+			height: auto;
+		}
+	}
+
+	@media (max-width: 700px) {
+		.layer2 {
+			background-size: cover;
+			background-position: center;
+			width: 167%;
+			height: 77vh;
+			left: -69%;
+			top: 27%;
+		}
+
+		.layer1 {
+			background-position: center;
+			background-size: cover;
+			width: 100%;
+			height: 115%;
+			left: -5%;
+			top: -1%;
+		}
+
+		.wrapper img {
+			width: 180px;
+			height: auto;
+		}
+	}
+}//intro
+
+
+
+
+
+
+.skip.another {
+	@include bg(img/intro, skip_bg2, jpg, $no 50% 50%);
+
+	.inr-wrap {
+		text-align: right;
+	}
+
+	.small-txt {
+		br {
+			display: none;
+		}
+	}
+
+	#wrapper {
+		height: 100vh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+
+	.cssans__word {
+		position: $rel;
+	}
+
+	.cssans {
+		font-size: 1.35rem;
+		--cssans-primary: 14, 24, 50;
+		--cssans-secondary: 218, 99, 91;
+		--cssans-accent1: 33, 180, 198;
+		--cssans-accent2: 255, 92, 92;
+		--cssans-accent3: 255, 184, 29;
+		--cssans-letter-spacing: 0.1em;
+		--cssans-word-spacing: 1em;
+		--cssans-line-height: 1.1em;
+		overflow: hidden;
+	}
+
+	.cssans-accessible {
+		@include po($abs, 50%, 50%);
+		@include font($barlow, 8rem, $n, 800);
+		text-transform: uppercase;
+		@include translate(-50%, -50%);
+
+		@media screen and (-webkit-min-device-pixel-ratio:0) {
+			display: none;
+		}
+	}
+}//skip.another
+
+//**************************************************media
+.skip.another {
+	@media screen and (max-width: 640px) {
+		.cssans {
+			font-size: 1rem;
+		}
+	}//640
+
+	@media screen and (max-width: 580px) {
+		.inr-wrap {
+			top: 25%;
+			@include translate(-50%, -25%);
+		}
+
+		.small-txt {
+			br {
+				display: inline;
+			}
+		}
+	}//580
+
+	@media screen and (max-width: 480px) {
+		.cssans__word {
+			display: block;
+
+			&:last-child {
+				margin-top: 1rem;
+			}
+		}
+	}//480
+}//skip.another
+
+
+
+
+.skip.another-another {
+	height: 100vh;
+	@include bg(img/intro, skip_bg3, gif, $no 50% 50%);
+	@include bgs(cover);
+
+	.intro-sequence {
+		@include po($abs, 0);
+		@include wh(100%, 100%);
+		animation: move 1s linear forwards;
+
+		.line {
+			@include pos($abs, $top: 50%, $right: 0);
+			width: 100%;
+			height: 1px;
+			background: #fff;
+			animation: line-length 1s linear .5s forwards;
+		}
+
+		.inner {
+			@include pos($abs, $top: 50%, $right: 80px);
+			width: 100%;
+			text-align: right;
+			@include translateY(-50%);
+		}
+
+		h1 {
+			@include font($barlow, 7rem, $n, 200);
+			line-height: 1;
+
+			em {
+				font-weight: 800;
+			}
+		}
+
+		#i1 {
+			opacity: 0;
+			animation: show_text 1s linear 1s forwards;
+		}
+
+		#i2 {
+			opacity: 0;
+			animation: show_text 1s linear 3s forwards;
+
+			span {
+				display: $ib;
+				transform: scale(-1, 1);
+				animation: spin 0.1s linear 5s forwards;
+			}
+		}
+
+		#i3 {
+			opacity: 0;
+			animation: show_text 1s linear 2s forwards;
+		}
+
+		#i4 {
+			opacity: 0;
+			animation: show_text 1s linear 4s forwards;
+		}
+
+		#i5 {
+			opacity: 0;
+			animation: show_text 1s linear 5.5s forwards;
+		}
+
+		@keyframes move {
+			from {
+				left: -100%;
+			}
+			to {
+				left: 0;
+			}
+		}
+
+		@keyframes spin {
+			from {
+				transform: scale(-1, 1);
+			}
+			to {
+				transform: scale(1, 1);
+			}
+		}
+
+		@keyframes line-length {
+			from {
+				width: 200%;
+			}
+			to {
+				width: 0;
+			}
+		}
+
+		@keyframes show_text {
+			from {
+				z-index: -9999;
+				opacity: 0;
+			}
+			to {
+				z-index: 1;
+				opacity: 1;
+			}
+		}
+	}
+}//.skip.another-another
+
+//**************************************************media
+.skip.another-another {
+	@media screen and (max-width: 768px) {
+		.intro-sequence {
+			h1 {
+				font-size: 10vw;
+			}
+		}//intro-sequence
+	}//768
+}//skip.another-another

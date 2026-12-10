@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="title" content="Iam Eunsil" id="IamEunsil" />
+    <meta name="description" content="Iam Eunsil" />
+    <meta name="keywords" content="Iam Eunsil" />
+    <meta property="og:site_name" content="IamEunsil" />
+    <meta property="og:title" content="IamEunsil" />
+    <meta property="og:url" content="http://iammoana.dothome.co.kr" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="IamEunsil" />
+    <meta
+      property="og:image"
+      content="http://iammoana.dothome.co.kr/img/about_cover.webp"
+    />
+    <title>IamEunsil</title>
+    <!--CSS-->
+    <link rel="stylesheet" href="fonts/pretendard.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Shrikhand&display=swap"
+    />
+    <link rel="stylesheet" href="fonts/xeicon.min.css" />
+    <link rel="stylesheet" href="lib/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="lib/lightgallery/lightgallery.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/content.css" />
+
+    <!--SCRIPT-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/bundle.min.js"></script>
+  </head>
+
+  <body class="pub">
+    <div id="preloader">
+      <div id="loader"></div>
+    </div>
+    <header id="header">
+      <h1 class="head-logo">
+        <a href="./"
+          ><span
+            >i am<br />
+            Eunsil</span
+          ></a
+        >
+      </h1>
+
+      <section class="nav">
+        <h2 class="hidden">Navigation</h2>
+        <button type="button" class="nav-open-btn">
+          <i class="xi-bars"></i>
+        </button>
+        <nav class="nav-contents">
+          <h3 class="nav-ttl">
+            <a href="./"
+              >i am<br />
+              eunsil</a
+            >
+          </h3>
+          <button type="button" class="nav-close-btn">
+            <i class="xi-close-thin"></i>
+          </button>
+          <ul class="nav-list">
+            <li class="current">
+              <a href="uiux.html" title="Home">UI/UX Design</a>
+            </li>
+            <li>
+              <a href="maintenance.html" title="Portfolio">Maintenance</a>
+            </li>
+            <li><a href="skills.html" title="Skills">Look at my skills</a></li>
+            <li><a href="edit.html" title="About">EDIT</a></li>
+            <li><a href="etc.html" title="Contact">ETC</a></li>
+          </ul>
+        </nav>
+      </section>
+    </header>
+
+    <!--*portfolio START*-->
+    <main>
+      <section class="contents-head">
+        <div>
+          <h3 class="ttl">UI/UX Design</h3>
+          <p class="lead">
+            Designing user-centered UI/UX for public organizations and brands,
+            across dashboards and landing pages.
+          </p>
+        </div>
+      </section>
+
+      <div class="swiper-container folio-list">
+        <div id="lightgallery" class="swiper-wrapper">
+          <script src="data/uiuxdesign.js"></script>
+          <script src="js/portfolio-gallery.js"></script>
+        </div>
+        <div class="swiper-scrollbar"></div>
+      </div>
+
+      <div class="ps">
+        애정을 담은<br />
+        작업물만 모았어요 :&#41;
+      </div>
+    </main>
+    <!--//portfolio END-->
+    <footer id="footer">
+      <div class="guide">
+        본 사이트는 ie9를 포함, 하위 버전은 지원하지 않습니다.
+      </div>
+      <div class="copyright">© Copyright iamEunsil 2021.</div>
+    </footer>
+
+    <script src="lib/swiper/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/simple-parallax-js@5.0.2/dist/simpleParallax.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/picturefill/2.3.1/picturefill.min.js"></script>
+    <script src="lib/lightgallery/lightgallery-all.min.js"></script>
+    <script src="lib/lightgallery/jquery.mousewheel.min.js"></script>
+    <script>
+      var swiper = new Swiper(".swiper-container", {
+        slidesPerView: 5,
+        spaceBetween: 30,
+        speed: 400,
+        autoplay: {
+          delay: 2000,
+          disableOnInteraction: false,
+        },
+        //mousewheel: true,
+        centeredSlides: true,
+        scrollbar: {
+          el: ".swiper-scrollbar",
+          draggable: true,
+        },
+        breakpoints: {
+          0: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          961: {
+            slidesPerView: 4,
+          },
+        },
+      });
+
+      $(document).ready(function () {
+        $("#lightgallery").lightGallery({
+          download: false,
+          fullScreen: false,
+          share: false,
+          flipHorizontal: false,
+          flipVertical: false,
+          rotate: false,
+          thumbnail: false,
+        });
+      });
+    </script>
+  </body>
+</html>

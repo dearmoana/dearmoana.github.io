@@ -1,0 +1,663 @@
+@charset "utf-8";
+/*by. threeBLAB*/
+
+
+//******************************modify
+//default
+//*********************wrap-width
+$dft-wid: 1400px;
+
+//*********************color
+//setting
+$green: #06422f;
+$blue: #5f5fff;
+$magenta: #58258c;
+$purple: #b4a8cc;
+$orange: #ca7856;
+$beige: #c1baaa;
+$red: #cd3b4c;
+
+$main-clr: #da635b;
+$sub-clr: #0e1832;
+
+
+//text
+//*********************color
+$clr-dft: #454545;
+$clr-lig: #999;
+$clr-med: #777;
+$clr-dar: #333;
+
+
+//btn color
+$btn-clr-dft: $green;
+$btn-clr-lig: #f3f3f3;
+$btn-clr-dar: #454545;
+//$btn-dark: darken($btn-clr, 10%);
+//$btn-darker: darken($btn-dark, 10%);
+
+
+//background color
+$bg-dft: #666;
+$bg-lig: #f8f8f8;
+$bg-med: #ddd;
+$bg-dar: #454545;
+$bg-dark: darken($bg-lig, 3%);
+$bg-darker: darken($bg-lig, 7%);
+$bg-light: lighten($bg-lig, 10%);
+$bg-lightly: lighten($bg-lig, 30%);
+
+
+
+
+
+
+
+
+
+
+
+//**************************don't modify it
+//*********************various
+$imp: !important;
+$trans: transparent;
+$no: no-repeat;
+$rx: repeat-x;
+$ry: repeat-y;
+$ib: inline-block;
+$za: 0 auto;
+$n: null;
+$san: 'san-serif';
+
+
+
+//*********************direction
+@mixin direc($property, $t: null, $r: null, $b: null, $l: null) {
+	#{$property}-top: $t;
+	#{$property}-right: $r;
+	#{$property}-bottom: $b;
+	#{$property}-left: $l;
+}
+
+
+//*********************margin padding width height
+@mixin mpwh($m, $p, $w, $h: null) {
+	@include mp($m, $p);
+	@include wh($w, $h);
+}
+
+@mixin mp($m: 0, $p: 0) {
+	margin: $m;
+	padding: $p;
+}
+
+@mixin space($m: null, $mt: null, $mr: null, $mb: null, $ml: null, $p: null, $pt: null, $pr: null, $pb: null, $pl: null, $w: null, $h: null, $mnw: null, $mnh: null, $mxw: null, $mxh: null) {
+  margin: $m;
+  margin: {
+    top: $mt;
+    right: $mr;
+    bottom: $mb;
+    left: $ml;
+  }
+
+	padding: $p;
+    padding: {
+    top: $pt;
+    right: $pr;
+    bottom: $pb;
+    left: $pl;
+  }
+
+	width: $w;
+  height: $h;
+
+  min-width: $mnw;
+  min-height: $mnh;
+  max-width: $mxw;
+  max-height: $mxh;
+}
+
+@mixin mw($m: $za, $w: $dft-wid) {
+	margin: $m;
+	width: $w;
+}
+
+@mixin pw($p, $w) {
+	padding: $p;
+	width: $w;
+}
+
+@mixin wh($w, $h: null, $mnw: null, $mnh: null, $mxw: null, $mxh: null) {
+	width: $w;
+	height: $h;
+  min-width: $mnw;
+  min-height: $mnh;
+  max-width: $mxw;
+  max-height: $mxh;
+}
+
+
+@mixin same-value($property1, $property2, $value) {
+	#{$property1}: $value;
+	#{$property2}: $value;
+}
+
+
+
+//*********************property-max-min
+@mixin max-min($property, $value, $max-value, $min-value) {
+	#{$property}: $value;
+  max-#{$property}: $max-value;
+  min-#{$property}: $min-value;
+}
+
+@mixin min-auto($property, $value) {
+	min-#{$property}: $value;
+	#{$property}: auto $imp;
+	#{$property}: $value;
+}
+
+
+//*********************calc
+@mixin calc($property, $expression) {
+	#{$property}: -moz-calc(#{$expression});
+	#{$property}: -o-calc(#{$expression});
+	#{$property}: -webkit-calc(#{$expression});
+	#{$property}: calc(#{$expression});
+}
+
+
+
+//*********************position
+$rel: relative;
+$abs: absolute;
+$fix: fixed;
+$sta: static;
+
+@mixin po($position, $top: null, $left: null, $z: null) {
+	position: $position;
+  top: $top;
+  left: $left;
+  z-index: $z;
+}
+
+@mixin pos($position, $top: null, $right: null, $btm: null, $left: null, $z: null) {
+	position: $position;
+  top: $top;
+  right: $right;
+  bottom: $btm;
+  left: $left;
+  z-index: $z;
+}
+
+@mixin all-center($position, $p, $w, $h, $z: null) {
+  position: $position;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: $z;
+  margin: auto;
+
+	@include mpwh(null, $p, $w, $h);
+}
+
+@mixin translate-center($position) {
+  position: $position;
+  top: 50%;
+  left: 50%;
+
+  @include wh(auto, auto);
+  @include translate(-50%, -50%);
+}
+
+
+
+//*********************fix
+@mixin fix-after {
+	&:after {
+		content: "";
+		clear: both;
+		display: block;
+	}
+}
+
+//*********************vender prefix
+@mixin prefix($property, $value, $prefixes: ()) {
+	@each $prefix in $prefixes {
+		#{'-' + $prefix + '-' + $property}: $value;
+	}
+
+	#{$property}: $value;
+}
+
+@mixin v-prefix($property, $value) {
+	-webkit-#{$property}: #{$value};
+	-khtml-#{$property}: #{$value};
+	-moz-#{$property}: #{$value};
+	-ms-#{$property}: #{$value};
+	-o-#{$property}: #{$value};
+  #{$property}: #{$value};
+}
+
+
+
+//*********************opacity
+@mixin opacity($value1, $value2) {
+	filter: alpha(opacity=$value1); opacity: $value2;
+}
+
+
+@mixin dv($display: inline-block, $vertical: middle) {
+	display: $display;
+	vertical-align: $vertical;
+}
+
+
+//*********************border
+//color
+$bdr-dft: #ddd;
+$bdr-lig: #f1f2f3;
+$bdr-med: #eee;
+$bdr-dar: #454545;
+$bdr-dark: darken($bdr-dft, 5%);
+$bdr-darker: darken($bdr-dark, 10%);
+$bdr: 1px solid $bdr-dft;
+
+
+//short
+@mixin bd($width: 1px, $color: $bdr-dft) {
+	border: $width solid $color;
+}
+
+//all
+@mixin bdr($width, $color) {
+  border: {
+    width: $width;
+    style: solid;
+    color: $color;
+  }
+}
+
+//direction
+@mixin bdrd($direction, $width: 1px, $color: $bdr-dft) {
+	border-#{$direction}: $width solid $color;
+}
+
+
+//border-radius
+@mixin radius($value) {
+	-weckit-border-radius: $value;
+	-moz-border-radius: $value;
+	border-radius: $value;
+}
+
+//radius-separate
+@mixin radius-separate($topLeftRadius: 5px, $topRightRadius: 5px, $bottomLeftRadius: 5px, $bottomRightRadius: 5px) {
+	-webkit-border-topleft-radius: $topLeftRadius;
+	-webkit-border-topright-radius: $topRightRadius;
+	-webkit-border-bottomright-radius: $bottomRightRadius;
+	-webkit-border-bottomleft-radius: $bottomLeftRadius;
+
+	-moz-border-radius-topleft: $topLeftRadius;
+	-moz-border-radius-topright: $topRightRadius;
+	-moz-border-radius-bottomright: $bottomRightRadius;
+	-moz-border-radius-bottomleft: $bottomLeftRadius;
+
+	border-topleft-radius: $topLeftRadius;
+	border-topright-radius: $topRightRadius;
+	border-bottomright-radius: $bottomRightRadius;
+	border-bottomleft-radius: $bottomLeftRadius;
+}
+
+
+
+//*********************font
+//font-face
+$eng: 'Titillium Web';
+//'Apple Gothic', sans-serif
+
+$NotoS: 'NotoSans', 'Malgun Gothic', '맑은 고딕', sans-serif;
+$NotoS-en: '#{$eng}', 'NotoSans', 'Malgun Gothic', '맑은 고딕', sans-serif;
+$SCD: 'SCD', 'Malgun Gothic', '맑은 고딕', sans-serif;
+$SCD-en: '#{$eng}', 'SCD', 'Malgun Gothic', '맑은 고딕', sans-serif;
+//$noto: 'Notokr', 'Malgun Gothic', '맑은 고딕', sans-serif;
+//$noto-en: '#{$eng}', 'Notokr', 'Malgun Gothic', '맑은 고딕', sans-serif;
+//$Nanum: 'Nanum Gothic', 'Malgun Gothic', '맑은 고딕', sans-serif;
+//$Nanum-en: '#{$eng}', 'Nanum Gothic', 'Malgun Gothic', '맑은 고딕', sans-serif;
+$NanumS: 'NanumSquare', 'Malgun Gothic', '맑은 고딕', sans-serif;
+$NanumS-en: '#{$eng}', 'NanumSquare', 'Malgun Gothic', '맑은 고딕', sans-serif;
+//$nanumc: 'Nanum Gothic Coding', 'NanumGothicCoding', 'NanumGothic', '나눔고딕', 'Malgun Gothic', '맑은 고딕', monospace, sans-serif;
+$malgun: 'Malgun Gothic', '맑은 고딕', sans-serif;
+$malgun-en: '#{$eng}', 'Malgun Gothic', '맑은 고딕', sans-serif;
+$titi: 'Titillium Web', sans-serif;
+$barlow: 'Barlow', sans-serif;
+//$poppi: 'Poppins', sans-serif;
+//$dosis: 'Dosis', sans-serif;
+//$open: 'Open Sans', sans-serif;
+$nunito: 'Nunito', sans-serif;
+$roboto: 'Roboto', sans-serif;
+//$robotoc: 'Roboto Condensed', sans-serif;
+
+
+@mixin fon($size: null, $color: null, $weight: null) {
+  font-size: $size;
+  color: $color;
+  font-weight: $weight;
+}
+
+@mixin font($family: null, $size: null, $color: null, $weight: null) {
+  font-family: $family;
+  font-size: $size;
+  color: $color;
+  font-weight: $weight;
+}
+
+@mixin let($line: null, $letter: null, $align: null) {
+  line-height: $line;
+  letter-spacing: $letter;
+  text-align: $align;
+}
+
+
+//cut
+@mixin word-cut {
+	text-overflow: ellipsis;
+	overflow: hidden;
+	white-space: nowrap;
+}
+
+@mixin post-cut {
+  //max-height: 75px;
+  vertical-align: top;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-box-orient: vertical;
+  //-webkit-line-clamp: 3;
+}
+
+//break
+@mixin word-break {
+	white-space: pre-wrap; // CSS3
+  white-space: -moz-pre-wrap; // Mozilla, since 1999
+  white-space: -pre-wrap; // Opera 4-6
+  white-space: -o-pre-wrap; // Opera 7
+  word-wrap: break-all; // Internet Explorer 5.5+
+}
+
+//none
+@mixin blank-none {
+	font-size: 0;
+	line-height: 0;
+}
+
+
+//box-sizing
+@mixin bs {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+
+
+//*********************css3 move
+//transition
+@mixin trst($property, $duration, $direction: null, $delay: null) {
+	-moz-transition: $property $duration $direction $delay;
+	-o-transition: $property $duration $direction $delay;
+	-webkit-transition: $property $duration $direction $delay;
+	transition: $property $duration $direction $delay;
+}
+
+@mixin transition($transition) {
+	-moz-transition: $transition;
+	-o-transition: $transition;
+	-webkit-transition: $transition;
+	transition: $transition;
+}
+
+@mixin transition-property($property) {
+	-moz-transition-property: $property;
+	-o-transition-property: $property;
+	-webkit-transition-property: $property;
+	transition-property: $property;
+}
+
+@mixin transition-duration($duration) {
+	-moz-transition-duration: $duration;
+	-o-transition-duration: $duration;
+	-webkit-transition-duration: $duration;
+	transition-duration: $duration;
+}
+
+@mixin transition-timing-function($timing) {
+	-moz-transition-timing-function: $timing;
+	-o-transition-timing-function: $timing;
+	-webkit-transition-timing-function: $timing;
+	transition-timing-function: $timing;
+}
+
+@mixin transition-delay($delay) {
+	-moz-transition-delay: $delay;
+	-o-transition-delay: $delay;
+	-webkit-transition-delay: $delay;
+	transition-delay: $delay;
+}
+
+
+//transform
+@mixin transform($transforms) {
+	-moz-transform: $transforms;
+	-o-transform: $transforms;
+	-ms-transform: $transforms;
+	-webkit-transform: $transforms;
+	transform: $transforms;
+}
+
+//rotate
+@mixin rotate($deg) {
+	@include transform(rotate(#{$deg}deg));
+}
+
+//scale
+@mixin scale($scale) {
+	 @include transform(scale($scale));
+}
+
+//translate
+@mixin translate($x, $y) {
+	@include transform(translate($x, $y));
+}
+
+//translateX
+@mixin translateX($x) {
+	@include transform(translateX($x));
+}
+
+//translateY
+@mixin translateY($y) {
+	@include transform(translateY($y));
+}
+
+//skew
+@mixin skew($x, $y) {
+	@include transform(skew(#{$x}deg, #{$y}deg));
+}
+
+//transform origin
+@mixin transform-origin($origin) {
+	moz-transform-origin: $origin;
+	-o-transform-origin: $origin;
+	-ms-transform-origin: $origin;
+	-webkit-transform-origin: $origin;
+	transform-origin: $origin;
+}
+
+
+//animation
+@mixin anmt($name, $duration, $count: null, $direction: null) {
+	-moz-animation: $name $duration $count $direction;
+	-o-animation: $name $duration $count $direction;
+	-webkit-animation: $name $duration $count $direction;
+	animation: $name $duration $count $direction;
+}
+
+@mixin keyframes($name) {
+	@-o-keyframes #{$name} { @content };
+	@-moz-keyframes #{$name} { @content };
+	@-webkit-keyframes #{$name} { @content };
+	@keyframes #{$name} { @content };
+}
+
+@mixin animation-name($name...) {
+	-o-animation-name: #{$name};
+	-moz-animation-name: #{$name};
+	-webkit-animation-name: #{$name};
+	animation-name: #{$name};
+}
+
+@mixin animation-duration($duration...) {
+	-o-animation-duration: $duration;
+	-moz-animation-duration: $duration;
+	-webkit-animation-duration: $duration;
+	animation-duration: $duration;
+}
+
+@mixin animation-delay($delay...) {
+	-o-animation-delay: #{$delay};
+	-moz-animation-delay: #{$delay};
+	-webkit-animation-delay: #{$delay};
+	animation-delay: #{$delay};
+}
+
+@mixin animation-timing-function($timing...) {
+	-o-animation-timing-function: $timing;
+	-moz-animation-timing-function: $timing;
+	-webkit-animation-timing-function: $timing;
+	animation-timing-function: $timing;
+}
+
+@mixin animation-iteration-count($count...) {
+	-o-animation-iteration-count: $count;
+	-moz-animation-iteration-count: $count;
+	-webkit-animation-iteration-count: $count;
+	animation-iteration-count: $count;
+}
+
+@mixin animation-direction($direction...) {
+	-o-animation-direction: $direction;
+	-moz-animation-direction: $direction;
+	-webkit-animation-direction: $direction;
+	animation-direction: $direction;
+}
+
+@mixin animation-fill-mode($fill...) {
+	-o-animation-fill-mode: $fill;
+	-moz-animation-fill-mode: $fill;
+	-webkit-animation-fill-mode: $fill;
+	animation-fill-mode: $fill;
+}
+
+@mixin animation-play-state($state...) {
+	-o-animation-play-state: $state;
+	-moz-animation-play-state: $state;
+	-webkit-animation-play-state: $state;
+	animation-play-state: $state;
+}
+
+@mixin animation($animation...) {
+	-o-animation: $animation;
+	-moz-animation: $animation;
+	-webkit-animation: $animation;
+	animation: $animation;
+}
+
+
+
+
+//*********************background mixin
+@mixin bg($folder, $img: file, $type: jpg, $option: no-repeat, $size: null) {
+	background: url(../#{$folder}/#{$img}.#{$type}) $option;
+	background-size: $size;
+}
+
+@mixin bgc($color) {
+	background-color: $color;
+}
+
+@mixin bgp($pos) {
+	background-position: $pos;
+}
+
+@mixin bgs($size) {
+	background-size: $size;
+}
+
+@mixin bgn {
+  background: none;
+}
+
+
+
+//*********************table
+@mixin table {
+	border-spacing: 0;
+	border-collapse: collapse;
+	table-layout: fixed;
+	empty-cells: show;
+}
+
+
+//********************media query
+@mixin media($queryString) {
+	@media #{$queryString} {
+		@content;
+	}
+}
+
+
+
+//*********************gradient
+@mixin gradient($start-color, $end-color, $orientation) {
+	background: $start-color;
+	$filter0: progid:DXImageTransform.Microsoft.gradient( startColorstr='$start-color', endColorstr='$end-color',GradientType=0 );
+	$filter1: progid:DXImageTransform.Microsoft.gradient( startColorstr='$start-color', endColorstr='$end-color',GradientType=1 );
+
+	@if $orientation == vertical {
+		// vertical
+		background: -moz-linear-gradient(top,  $start-color 0%, $end-color 100%);
+		background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,$start-color), color-stop(100%,$end-color));
+		background: -webkit-linear-gradient(top,  $start-color 0%,$end-color 100%);
+		background: -o-linear-gradient(top,  $start-color 0%,$end-color 100%);
+		background: -ms-linear-gradient(top,  $start-color 0%,$end-color 100%);
+		background: linear-gradient(to bottom,  $start-color 0%,$end-color 100%);
+		filter: $filter0;
+	}
+
+	@else if $orientation == horizontal {
+		// horizontal
+		background: -moz-linear-gradient(left,  $start-color 0%, $end-color 100%);
+		background: -webkit-gradient(linear, left top, right top, color-stop(0%,$start-color), color-stop(100%,$end-color));
+		background: -webkit-linear-gradient(left,  $start-color 0%,$end-color 100%);
+		background: -o-linear-gradient(left,  $start-color 0%,$end-color 100%);
+		background: -ms-linear-gradient(left,  $start-color 0%,$end-color 100%);
+		background: linear-gradient(to right,  $start-color 0%,$end-color 100%);
+		filter: $filter1;
+	}
+	@else {
+		// radial
+		background: -moz-radial-gradient(center, ellipse cover,  $start-color 0%, $end-color 100%);
+		background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%,$start-color), color-stop(100%,$end-color));
+		background: -webkit-radial-gradient(center, ellipse cover,  $start-color 0%,$end-color 100%);
+		background: -o-radial-gradient(center, ellipse cover,  $start-color 0%,$end-color 100%);
+		background: -ms-radial-gradient(center, ellipse cover,  $start-color 0%,$end-color 100%);
+		background: radial-gradient(ellipse at center,  $start-color 0%,$end-color 100%);
+		filter: $filter1;
+	}
+}
+//div {@include gradient(#ff00ff, #ff00cc, vertical);}

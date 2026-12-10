@@ -1,0 +1,536 @@
+@charset "utf-8";
+/*by. threeBLAB*/
+
+
+
+
+/*********************font*/
+$eng: 'Nunito';
+$type: '#{$eng}', 'Noto Sans KR', 'Malgun Gothic', '맑은 고딕', 'AppleGothic', sans-serif;
+//$sub-type: '#{$eng}', 'Noto Sans KR', 'Malgun Gothic', '맑은 고딕', 'AppleGothic', sans-serif;
+//$nsr: '#{$eng}', 'NanumSquareRound', 'Noto Sans KR', 'Malgun Gothic', '맑은 고딕', 'AppleGothic', sans-serif;
+//$notos: '#{$eng}', 'Noto Sans KR', 'Malgun Gothic', '맑은 고딕', 'AppleGothic', sans-serif;
+//$noto: '#{$eng}', 'Notokr', 'AppleGothic', sans-serif;
+//$scd: '#{$eng}', 'SCD', 'AppleGothic', sans-serif;
+//$ns: '#{$eng}', 'NanumSquare', 'AppleGothic', sans-serif;
+//$malgun: 'Malgun Gothic', '맑은 고딕', 'NanumSquareRound', 'Noto Sans KR', 'AppleGothic', sans-serif;
+//$barlow: 'Barlow', sans-serif;
+//$paytone: 'Paytone One', sans-serif;
+//$work: 'Work Sans', sans-serif;
+//$poppi: 'Poppins', sans-serif;
+$open: 'Open Sans', sans-serif;
+$nunito: 'Nunito', sans-serif;
+//$abril: 'Abril Fatface', sans-serif;
+
+
+/******************************modify*/
+$width: 1400px;
+
+/*********************responsive*/
+$space: 4.0625rem;
+$space-b1: 1.875rem;
+$space-b2: 1.25rem;
+$space-b3: .9675rem;
+
+
+
+$header-height: 70px;
+$top-space: 70px;
+$btm-space: 120px;
+
+
+/*********************color setting*/
+$clr: #454545;
+
+$main-clr: #1f2a83;
+$sub-clr: #0146ad;
+$bluegreen: #1b998b;
+$blue: #29339b;
+$magenta: #a1019d;
+$yellow: #f5bb00;
+$gray-light: #ddd;
+$gray-dark: #454545;
+$bdr-clr: #e8e8e8;/*border*/
+$bgc-light: #f7f8f9;/*background*/
+$bgc-dark: #222;/*background*/
+
+
+/**********************border color*/
+$bdr: 1px solid $bdr-clr;
+
+
+
+
+
+
+
+/**************************variable*/
+$rel: relative;
+$abs: absolute;
+$fix: fixed;
+$sta: static;
+$mar: margin;
+$pad: padding;
+$imp: !important;
+$trans: transparent;
+$no: no-repeat;
+$rx: repeat-x;
+$ry: repeat-y;
+$ib: inline-block;
+$n: null;
+$s: solid;
+$san: 'san-serif';
+$minw: min-width;
+$maxw: max-width;
+$minh: min-height;
+$maxh: max-height;
+
+
+
+/**************************mixin*/
+
+/**************************layout*/
+@mixin del-space {
+	margin: 0;
+	padding: 0;
+}
+
+@mixin auto {
+	margin:{
+		right: auto;
+		left: auto;
+	};
+}
+
+@mixin center($w: $width) {
+	margin:{
+		right: auto;
+		left: auto;
+	};
+	width: $w;
+}
+
+@mixin pro($p, $t: null, $r: null, $b: null, $l: null) {
+	#{$p}: {
+		top: $t;
+		right: $r;
+		bottom: $b;
+		left: $l;
+	};
+}
+
+@mixin full {
+	width: 100%;
+	height: 100%;
+}
+
+@mixin wh($w, $h) {
+	width: $w;
+	height: $h;
+}
+
+@mixin same($value, $lh: false) {
+	width: $value;
+	height: $value;
+
+	@if $lh {
+		line-height: $value;
+	}
+}
+
+@mixin calc($property, $expression) {
+	#{$property}: -moz-calc(#{$expression});
+	#{$property}: -o-calc(#{$expression});
+	#{$property}: -webkit-calc(#{$expression});
+	#{$property}: calc(#{$expression});
+}
+
+@mixin fix-after {
+	&:after {
+		content: "";
+		clear: both;
+		display: block;
+	}
+}
+
+/**************************position*/
+@mixin pos($position, $t: null, $r: null, $b: null, $l: null, $z: null) {
+	position: $position;
+	top: $t;
+	right: $r;
+	bottom: $b;
+	left: $l;
+	z-index: $z;
+}
+
+@mixin p-center($pst, $t: null, $l: null, $z: null) {
+	position: $pst;
+	top: $t;
+	left: $l;
+	z-index: $z;
+	white-space: nowrap;
+
+	@if $l == 50% and $t == 50%{
+		@include translate(-50%, -50%);
+	}@else if $l == 50%{
+		@include translateX(-50%);
+	}@else if $t == 50%{
+		@include translateY(-50%);
+	}
+}
+
+/*********************vender prefix*/
+@mixin prefix($property, $value, $prefixes: ()) {
+	@each $prefix in $prefixes {
+		#{'-' + $prefix + '-' + $property}: $value;
+	}
+
+	#{$property}: $value;
+}
+
+@mixin v-prefix($property, $value) {
+	-webkit-#{$property}: #{$value};
+	-khtml-#{$property}: #{$value};
+	-moz-#{$property}: #{$value};
+	-ms-#{$property}: #{$value};
+	-o-#{$property}: #{$value};
+	#{$property}: #{$value};
+}
+
+/*********************display*/
+@mixin ib-ctrl($value: middle) {
+	display: inline-block;
+	vertical-align: $value;
+}
+
+@mixin tc-ctrl($value: middle) {
+	display: table-cell;
+	vertical-align: $value;
+}
+
+/*********************border*/
+@mixin bdr($w: 1px, $c: $bdr-clr) {
+	border: $w solid $c;
+}
+
+@mixin bdr-ctrl($w: 1px, $c: $bdr-clr) {
+	border:{
+		width: $w;
+		style: solid;
+		color: $c;
+	};
+}
+
+@mixin bdr1($d, $w: 1px, $c: $bdr-clr) {
+	border-#{$d}: $w solid $c;
+}
+
+@mixin bdr2($d1, $d2, $w: 1px, $c: $bdr-clr) {
+	border-#{$d1}: $w solid $c;
+	border-#{$d2}: $w solid $c;
+}
+
+@mixin bdr3($d1, $d2, $d3, $w: 1px, $c: $bdr-clr) {
+	border-#{$d1}: $w solid $c;
+	border-#{$d2}: $w solid $c;
+	border-#{$d3}: $w solid $c;
+}
+
+/*********************border-radius*/
+@mixin radius($value) {
+	-weckit-border-radius: $value;
+	-moz-border-radius: $value;
+	border-radius: $value;
+}
+
+/*********************text*/
+@mixin font($s: null, $c: null, $w: null) {
+	font-size: $s;
+	color: $c;
+	font-weight: $w;
+}
+
+@mixin inline-ctrl($line: null, $letter: null, $align: null, $word: null) {
+	line-height: $line;
+	letter-spacing: $letter;
+	text-align: $align;
+	word-spacing: $word;
+}
+
+@mixin word-cut {
+	text-overflow: ellipsis;
+	overflow: hidden;
+	white-space: nowrap;
+}
+
+@mixin post-cut($mxh, $line) {
+	max-height: $mxh;
+	vertical-align: top;
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: box;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	word-break: keep-all;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: $line;
+}
+
+@mixin word-break {
+	white-space: pre-wrap; // CSS3
+	white-space: -moz-pre-wrap; // Mozilla, since 1999
+	white-space: -pre-wrap; // Opera 4-6
+	white-space: -o-pre-wrap; // Opera 7
+	word-wrap: break-all; // Internet Explorer 5.5+
+}
+
+/*shadow*/
+@mixin txt-sdw($value1: 1px, $value2: 1px, $value3: 2px, $alpha: .35) {
+	text-shadow: $value1 $value2 $value3 rgba(0,0,0,$alpha);
+}
+
+@mixin box-sdw($value1: 5px, $value2: 5px, $value3: 15px, $alpha: .1) {
+	box-shadow: $value1 $value2 $value3 rgba(0,0,0,$alpha);
+}
+
+/*********************background*/
+@mixin bgi($folder, $img: file, $type: jpg, $re: no-repeat) {
+	background: url(../#{$folder}/#{$img}.#{$type}) $re;
+}
+
+@mixin bgc($c) {
+	background-color: $c;
+}
+
+@mixin bgp($p) {
+	background-position: $p;
+}
+
+@mixin bgs($s) {
+	background-size: $s;
+}
+
+@mixin bgn {
+	background: none;
+}
+
+@mixin bgr {
+	background-repeat: $no;
+}
+
+/*********************table*/
+@mixin table {
+	border-spacing: 0;
+	border-collapse: collapse;
+	table-layout: fixed;
+	empty-cells: show;
+}
+
+/*********************opacity*/
+@mixin opacity($value1, $value2) {
+	filter: alpha(opacity=$value1); opacity: $value2;
+}
+
+
+/*********************media query*/
+@mixin maxw($value, $query: screen) {
+	@media #{$query} and (max-width: #{$value}) {
+		@content;
+	}
+}
+
+@mixin maxh($value, $query: screen) {
+	@media #{$query} and (max-height: #{$value}) {
+		@content;
+	}
+}
+
+@mixin minw($value, $query: screen) {
+	@media #{$query} and (min-width: #{$value}) {
+		@content;
+	}
+}
+
+@mixin minh($value, $query: screen) {
+	@media #{$query} and (min-height: #{$value}) {
+		@content;
+	}
+}
+
+
+
+
+
+
+
+/*********************css3 move*/
+/*transition*/
+@mixin tra($property, $duration, $timing, $delay: null) {
+	-moz-transition: $property $duration $timing $delay;
+	-o-transition: $property $duration $timing $delay;
+	-webkit-transition: $property $duration $timing $delay;
+	transition: $property $duration $timing $delay;
+}
+
+@mixin transition-property($property) {
+	-moz-transition-property: $property;
+	-o-transition-property: $property;
+	-webkit-transition-property: $property;
+	transition-property: $property;
+}
+
+@mixin transition-duration($duration) {
+	-moz-transition-duration: $duration;
+	-o-transition-duration: $duration;
+	-webkit-transition-duration: $duration;
+	transition-duration: $duration;
+}
+
+@mixin transition-timing-function($timing) {
+	-moz-transition-timing-function: $timing;
+	-o-transition-timing-function: $timing;
+	-webkit-transition-timing-function: $timing;
+	transition-timing-function: $timing;
+}
+
+@mixin transition-delay($delay) {
+	-moz-transition-delay: $delay;
+	-o-transition-delay: $delay;
+	-webkit-transition-delay: $delay;
+	transition-delay: $delay;
+}
+
+@mixin transition($transition) {
+	-moz-transition: $transition;
+	-o-transition: $transition;
+	-webkit-transition: $transition;
+	transition: $transition;
+}
+
+
+/*transform*/
+@mixin transform($transforms) {
+	-moz-transform: $transforms;
+	-o-transform: $transforms;
+	-ms-transform: $transforms;
+	-webkit-transform: $transforms;
+	transform: $transforms;
+}
+
+/*rotate*/
+@mixin rotate($deg) {
+	@include transform(rotate(#{$deg}deg));
+}
+
+/*scale*/
+@mixin scale($scale) {
+	 @include transform(scale($scale));
+}
+
+/*translate*/
+@mixin translate($x, $y) {
+	@include transform(translate($x, $y));
+}
+
+/*translateX*/
+@mixin translateX($x) {
+	@include transform(translateX($x));
+}
+
+/*translateY*/
+@mixin translateY($y) {
+	@include transform(translateY($y));
+}
+
+/*skew*/
+@mixin skew($x, $y) {
+	@include transform(skew(#{$x}deg, #{$y}deg));
+}
+
+/*transform origin*/
+@mixin transform-origin($origin) {
+	moz-transform-origin: $origin;
+	-o-transform-origin: $origin;
+	-ms-transform-origin: $origin;
+	-webkit-transform-origin: $origin;
+	transform-origin: $origin;
+}
+
+
+/*animation*/
+@mixin ani($name, $duration, $timing, $delay: null, $count: null, $direction: null) {
+	-moz-animation: $name $duration $timing $delay $count $direction;
+	-o-animation: $name $duration $timing $delay $count $direction;
+	-webkit-animation: $name $duration $timing $delay $count $direction;
+	animation: $name $duration $timing $delay $count $direction;
+}
+
+@mixin keyframes($name) {
+	@-o-keyframes #{$name} { @content };
+	@-moz-keyframes #{$name} { @content };
+	@-webkit-keyframes #{$name} { @content };
+	@keyframes #{$name} { @content };
+}
+
+@mixin animation-name($name...) {
+	-o-animation-name: #{$name};
+	-moz-animation-name: #{$name};
+	-webkit-animation-name: #{$name};
+	animation-name: #{$name};
+}
+
+@mixin animation-duration($duration...) {
+	-o-animation-duration: $duration;
+	-moz-animation-duration: $duration;
+	-webkit-animation-duration: $duration;
+	animation-duration: $duration;
+}
+
+@mixin animation-timing-function($timing...) {
+	-o-animation-timing-function: $timing;
+	-moz-animation-timing-function: $timing;
+	-webkit-animation-timing-function: $timing;
+	animation-timing-function: $timing;
+}
+
+@mixin animation-delay($delay...) {
+	-o-animation-delay: #{$delay};
+	-moz-animation-delay: #{$delay};
+	-webkit-animation-delay: #{$delay};
+	animation-delay: #{$delay};
+}
+
+@mixin animation-iteration-count($count...) {
+	-o-animation-iteration-count: $count;
+	-moz-animation-iteration-count: $count;
+	-webkit-animation-iteration-count: $count;
+	animation-iteration-count: $count;
+}
+
+@mixin animation-direction($direction...) {
+	-o-animation-direction: $direction;
+	-moz-animation-direction: $direction;
+	-webkit-animation-direction: $direction;
+	animation-direction: $direction;
+}
+
+@mixin animation-fill-mode($fill...) {
+	-o-animation-fill-mode: $fill;
+	-moz-animation-fill-mode: $fill;
+	-webkit-animation-fill-mode: $fill;
+	animation-fill-mode: $fill;
+}
+
+@mixin animation-play-state($state...) {
+	-o-animation-play-state: $state;
+	-moz-animation-play-state: $state;
+	-webkit-animation-play-state: $state;
+	animation-play-state: $state;
+}
+
+@mixin animation($animation...) {
+	-o-animation: $animation;
+	-moz-animation: $animation;
+	-webkit-animation: $animation;
+	animation: $animation;
+}

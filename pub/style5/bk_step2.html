@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<title>Slow Stay DA</title>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="description" content="">
+	<meta name="keywords" content="">
+	<meta name="description" content="">
+	<meta property="og:title" content="">
+	<meta property="og:url" content="">
+	<meta property="og:image" content="">
+	<meta property="og:description" content="">
+	<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+
+	<!--css libraries-->
+	<link rel="stylesheet" href="../../fonts/xeicon.min.css">
+	<link rel="stylesheet" href="css/fonts/type.css">
+	<link rel="stylesheet" href="plugins/animate/animations.css">
+	<link rel="stylesheet" href="plugins/push/style.css">
+	<link rel="stylesheet" href="plugins/customscrollbar/css/jquery.mCustomScrollbar.css">
+	<link rel="stylesheet" href="plugins/masonry/masonry-style.css" media="screen">
+	<link rel="stylesheet" href="plugins/owlcarousel/owl.carousel.min.css">
+
+	
+		<link rel="stylesheet" href="plugins/swiper/swiper.min.css">
+		<link rel="stylesheet" href="plugins/datepicker/css/jquery-ui.css">
+		<link rel="stylesheet" href="css/contents.css">
+	
+
+	<!--bellatrix css libraries-->
+	<link rel="stylesheet" href="css/normalize.css">
+	<link rel="stylesheet" href="css/common.css">
+	<link rel="stylesheet" href="css/form.css">
+	<link rel="stylesheet" href="css/list.css">
+	<link rel="stylesheet" href="css/resources/hover-min.css">
+	<link rel="stylesheet" href="css/resources/materialize.css">
+
+	<script src="../style3/js/jquery-1.12.4.min.js"></script>
+	<script src="plugins/datepicker/js/jquery-ui.min.js"></script>
+	<script src="js/placeholders.jquery.min.js"></script>
+
+	<!--[if lte IE 9]>
+	<link rel="stylesheet" href="plugins/animate/animations-ie-fix.css">
+	<link rel="stylesheet" href="css/ie9.css">
+	<![endif]-->
+
+
+	<!--[if lt IE 9
+	<script src="//oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+	<script src="//cdnjs.cloudflare.com/ajax/libs/selectivizr/1.0.2/selectivizr-min.js"></script>
+	<script src="//oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+</head>
+
+
+<body class="general bk-common bk-step2">
+	<header id="header">
+	<div class="head-container">
+		<div class="head-logo">
+	<h1><a href="index.html">Slow Stay DA</a></h1>
+</div>
+
+		<div class="head-gnb">
+	<div>
+		<a href="login.html" class="login">login</a>
+		<!-- <a href="" class="logout">logout</a>
+		<a href="" class="mypage">mypage</a> -->
+		<a href="rooms.html" class="reservation">reservations</a>
+		<a href="" class="lang">en</a>
+	</div>
+</div>
+
+	</div>
+</header>
+
+	<nav id="nav" class="nav">
+	<span class="nav-visible" onclick="myFunction()">menu</span>
+
+	<ul class="nav-items">
+		<li class="nav-item-depth1 home">
+			<a href="index.html">Home</a>
+		</li>
+		<li class="nav-item-depth1 room">
+			<a href="rooms.html">Rooms</a>
+		</li>
+		<li class="nav-item-depth1">
+			<a href="fnd.html">Foods & Beverages</a>
+		</li>
+		<li class="nav-item-depth1">
+			<a href="facilities.html">Facilities</a>
+		</li>
+		<li class="nav-item-depth1">
+			<a href="specialoffers_event.html">Special offers</a>
+			<div class="nav-item-depth2">
+				<a href="specialoffers_event.html">event</a>
+				<a href="specialoffers_notice.html">notice</a>
+				<a href="specialoffers_request.html">request</a>
+			</div>
+		</li>
+		<li class="nav-item-depth1">
+			<a href="about.html">About us</a>
+		</li>
+	</ul>
+</nav><!--//nav END-->
+
+
+	<div id="container">
+		<!--contents START-->
+		<div id="contents" class="contents-insert-space">
+			<div class="contents-head">
+				<h3 class="head-title"><strong>실시간 예약</strong></h3>
+			</div>
+
+			<div class="content-container">
+				<!--룸 날짜 인원 체크 START-->
+				<div class="wrapper bk-head">
+	<section class="bk-ib-item bk-date">
+		<h4 class="item-title">체크인/체크아웃</h4>
+		<div id="date_picker">
+			<input type="text" placeholder="체크인/체크아웃 날짜를 선택하세요" class="bdr-clr" readonly>
+			<div></div>
+		</div>
+	</section>
+
+	<section class="bk-ib-item bk-rm-num">
+		<h4 class="item-title">객실</h4>
+		<div>
+			<dl class="select-dropdown">
+				<dt class="select-dropdown-current bdr-clr"><a href="">1</a></dt>
+				<dd class="select-dropdown-wrapper">
+					<ul class="select-dropdown-items">
+						<li><a href="">1</a></li>
+						<li><a href="">2</a></li>
+						<li><a href="">3</a></li>
+					</ul>
+				</dd>
+			</dl>
+		</div>
+	</section>
+
+	<section class="bk-ib-item bk-people">
+		<h4 class="item-title">게스트</h4>
+		<div class="wrapper bdr-clr">
+			<div class="personnel-chk">
+				<h5>성인</h5>
+				<dl class="select-dropdown">
+					<dt class="select-dropdown-current"><a href="">1</a></dt>
+					<dd class="select-dropdown-wrapper">
+						<ul class="select-dropdown-items">
+							<li><a href="">1</a></li>
+							<li><a href="">2</a></li>
+							<li><a href="">3</a></li>
+						</ul>
+					</dd>
+				</dl>
+			</div>
+			<!--
+			<div class="personnel-chk">
+				<h5>유아</h5>
+				<dl class="select-dropdown">
+					<dt class="select-dropdown-current"><a href="">0</a></dt>
+					<dd class="select-dropdown-wrapper">
+						<ul class="select-dropdown-items">
+							<li><a href="">0</a></li>
+							<li><a href="">1</a></li>
+						</ul>
+					</dd>
+				</dl>
+			</div>
+			-->
+		</div>
+	</section>
+</div>
+
+				<!--룸 날짜 인원 체크 END-->
+
+				<!--회원일때만 노출 START-->
+				<section class="bk-opt">
+					<h4 class="item-title"><strong>Promotion</strong></h4>
+					<div class="wrapper opt-box">
+						<!-- <figure class="bk-opt-img" style="background-image:url('img/room/room2.optimized.webp');"></figure> -->
+
+						<div class="bk-opt-txt">
+							<p class="opt-desc">간단한 프로모션 설명</p>
+							<p class="opt-num"><small>할인율</small><strong class="num">30%</strong></p>
+						</div>
+
+						<div class="bk-opt-btn">
+							<input type="button" value="선택" class="opt-select-btn">
+						</div>
+					</div>
+				</section>
+				<!--회원일때만 노출 END-->
+
+				<section class="bk-opt">
+					<h4 class="item-title"><strong>Option</strong></h4>
+					<div class="wrapper opt-box">
+						<!-- <figure class="bk-opt-img" style="background-image:url('img/room/room1.optimized.webp');"></figure> -->
+
+						<div class="bk-opt-txt">
+							<p class="opt-desc dotx3">간단한 옵션 설명 간단한 옵션 설명 간단한 옵션 설명 간단한 옵션 설명 간단한 옵션 설명 간단한 옵션 설명 간단한 옵션 설명 간단한 옵션 설명 간단한 옵션 설명</p>
+							<p class="opt-num"><strong class="num price">70,000</strong></p>
+						</div>
+
+						<div class="bk-opt-btn">
+							<input type="button" name="opt-select[]" value="선택" class="opt-select-btn">
+						</div>
+					</div>
+
+					<div class="wrapper opt-box">
+						<!-- <figure class="bk-opt-img" style="background-image:url('img/room/room3.optimized.webp');"></figure> -->
+
+						<div class="bk-opt-txt">
+							<p class="opt-desc">간단한 옵션 설명</p>
+							<p class="opt-num"><strong class="num price">70,000</strong></p>
+						</div>
+
+						<div class="bk-opt-btn">
+							<input type="button" name="opt-select[]" value="선택" class="opt-select-btn">
+						</div>
+					</div>
+				</section>
+
+				<div class="contents-btm-btn">
+					<a href="" class="next">다음 <i class="xi-long-arrow-right"></i></a>
+				</div>
+			</div><!--//content-container END-->
+		</div><!--//contents END-->
+	</div>
+
+	<div class="push-tint push-show push-type"></div>
+<footer id="footer" class="push-items push-type">
+	<div id="push-show" class="push-show">information</div>
+
+	<div class="tale-container">
+		<ul class="tale-info">
+			<li class="company-name"><strong>Slow Stay DA</strong></li>
+			<li class="address">서울 종로구 성균관로5길 55-3</li>
+			<li class="hotline">0000-0000</li>
+			<li class="business-num">000-00-00000</li>
+			<li class="sales-num">제2019-서울종로-0000호</li>
+			<li class="manage">임명희</li>
+			<li class="mail">jimmy_89@hanmail.net</li>
+		</ul>
+
+		<div class="copyright">copyright © 2019 <strong>Slow Stay DA</strong> All Rights Reserved.</div>
+	</div>
+</footer>
+
+
+<a href="#scroll-top" class="scroll-top">Top</a>
+
+</body>
+</html>
+<script src="js/default.js"></script>
+<script src="js/accordion.js"></script>
+<script src="plugins/animate/css3-animate-it.js"></script>
+<script src="plugins/jquery.dotdotdot.js"></script>
+<script>
+	//dotdotdot
+	$(function() {
+		$('.dotx3').dotdotdot({
+			watch: window,
+			height: null
+		});
+	});
+
+	//nav
+	function myFunction() {
+		var element = document.getElementById("nav");
+
+		if (element.classList) {
+			element.classList.toggle("nav-slide");
+		} else {
+		var classes = element.className.split(" ");
+		var i = classes.indexOf("nav-slide");
+
+		if (i >= 0)
+			classes.splice(i, 1);
+			else
+			classes.push("nav-slide");
+			element.className = classes.join(" ");
+		}
+	}
+
+	$('.nav-visible').click(function() {
+		var body_data = $("body").attr("data");
+		if (body_data != "1") {
+			$("body").css("overflow", "hidden");
+			$("body").attr("data","1");
+		}else{
+			$("body").css("overflow", "auto");
+			$("body").attr("data","");
+		}
+			//$("body").css("overflow", "hidden");
+	});
+
+	$(document).click(function(e){
+		if (!$(e.target).is('.nav-visible')) {
+			$(".nav").removeClass("nav-slide");
+			$("body").css("overflow", "auto");
+			$("body").attr("data","");
+		}
+	});
+
+	$(function() {
+		//if($('body').hasClass('general') === true) {
+		if($('body').is('.general, .ordinary, .unique.rm-each') === true) {
+			$('#footer').removeClass('push-items push-type');
+			$('div').remove('#push-show').remove('.push-tint');
+		}
+	});
+</script>
+
+
+
+
+<script>
+	window.jQuery || document.write('<script src="plugins/customscrollbar/minified/jquery-1.11.0.min.js"><\/script>')
+</script>
+<script src="plugins/customscrollbar/jquery.mCustomScrollbar.concat.min.js"></script>
+<script>
+	(function ($) {
+		$(window).on("load", function () {
+			if (/iPhone|iPod|Android|Blackberry|Opera Mini|Windows ce|Nokia|sony/i.test(navigator.userAgent)) return;
+				$.mCustomScrollbar.defaults.theme = "light-2"; //set "light-2" as the default theme
+				$(".scroll-y").mCustomScrollbar();
+				$(".scroll-x").mCustomScrollbar({
+				axis: "x",
+				advanced: {
+					autoExpandHorizontalScroll: true
+				}
+			});
+			$(".scroll-yx").mCustomScrollbar({
+				axis: "yx"
+			});
+			$(".scrollTo a").click(function (e) {
+				e.preventDefault();
+				var $this = $(this),
+					rel = $this.attr("rel"),
+					el = rel === "content-y" ? ".scroll-y" : rel === "content-x" ? ".scroll-x" : ".scroll-yx",
+					data = $this.data("scroll-to"),
+					href = $this.attr("href").split(/#(.+)/)[1],
+					to = data ? $(el).find(".mCSB_container").find(data) : el === ".scroll-yx" ? eval("(" + href + ")") : href,
+					output = $("#info > p code"),
+					outputTXTdata = el === ".scroll-yx" ? data : "'" + data + "'",
+					outputTXThref = el === ".scroll-yx" ? href : "'" + href + "'",
+					outputTXT = data ? "$('" + el + "').find('.mCSB_container').find(" + outputTXTdata + ")" : outputTXThref;
+				$(el).mCustomScrollbar("scrollTo", to);
+				output.text("$('" + el + "').mCustomScrollbar('scrollTo'," + outputTXT + ");");
+			});
+		});
+	})(jQuery);
+</script>
+
+
+
+	<script type="text/javascript">
+		$(window).scroll(function() {
+			var scroll = $(window).scrollTop();
+			if (scroll >= 1) {
+				$("#header").addClass("header");
+			} else {
+				$("#header").removeClass("header");
+			}
+		});
+	</script>
+
+
+
+
+
+<script src="plugins/dropdown/index.js"></script>
+<script>
+	$('.bk-head').addClass('bk-complete');
+	$(".opt-select-btn").click(function(){
+		$('.opt-box').toggleClass('opt-selected');
+	});
+</script>

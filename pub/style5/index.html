@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<title>Slow Stay DA</title>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="description" content="">
+	<meta name="keywords" content="">
+	<meta name="description" content="">
+	<meta property="og:title" content="">
+	<meta property="og:url" content="">
+	<meta property="og:image" content="">
+	<meta property="og:description" content="">
+	<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+
+	<!--css libraries-->
+	<link rel="stylesheet" href="../../fonts/xeicon.min.css">
+	<link rel="stylesheet" href="css/fonts/type.css">
+	<link rel="stylesheet" href="plugins/push/style.css">
+		<link rel="stylesheet" href="css/main.css">
+	
+
+	<!--bellatrix css libraries-->
+	<link rel="stylesheet" href="css/normalize.css">
+	<link rel="stylesheet" href="css/common.css">
+	<style>
+		/* Main only: fixed viewport geometry; first slide visible without JS. */
+		body.main #container {
+			height: 100vh;
+			min-height: 0;
+		}
+		body.main #container #contents.visual {
+			height: 100% !important;
+		}
+		.visual .slider { position: relative; width: 100%; height: 100%; }
+		.visual .slider > div {
+			position: absolute;
+			inset: 0;
+			background-size: cover;
+			background-position: center;
+			opacity: 0;
+			transition: opacity 1s linear;
+		}
+		.visual .slider > div.is-active { opacity: 1; }
+		.push-tint { top: 0; pointer-events: none; }
+		.push-tint.open { pointer-events: auto; }
+		@media (prefers-reduced-motion: reduce) {
+			.visual .slider > div { transition: none; }
+		}
+	</style>
+</head>
+
+
+<body class="main unique">
+	<header id="header">
+	<div class="head-container">
+		<div class="head-logo">
+	<h1><a href="index.html">Slow Stay DA</a></h1>
+</div>
+
+		<div class="head-gnb">
+	<div>
+		<a href="login.html" class="login">login</a>
+		<!-- <a href="" class="logout">logout</a>
+		<a href="" class="mypage">mypage</a> -->
+		<a href="rooms.html" class="reservation">reservations</a>
+		<a href="" class="lang">en</a>
+	</div>
+</div>
+
+	</div>
+</header>
+
+
+	<main id="container">
+		<nav id="nav" class="nav">
+	<span class="nav-visible">menu</span>
+
+	<ul class="nav-items">
+		<li class="nav-item-depth1 home">
+			<a href="index.html">Home</a>
+		</li>
+		<li class="nav-item-depth1 room">
+			<a href="rooms.html">Rooms</a>
+		</li>
+		<li class="nav-item-depth1">
+			<a href="fnd.html">Foods & Beverages</a>
+		</li>
+		<li class="nav-item-depth1">
+			<a href="facilities.html">Facilities</a>
+		</li>
+		<li class="nav-item-depth1">
+			<a href="specialoffers_event.html">Special offers</a>
+			<div class="nav-item-depth2">
+				<a href="specialoffers_event.html">event</a>
+				<a href="specialoffers_notice.html">notice</a>
+				<a href="specialoffers_request.html">request</a>
+			</div>
+		</li>
+		<li class="nav-item-depth1">
+			<a href="about.html">About us</a>
+		</li>
+	</ul>
+</nav><!--//nav END-->
+
+
+		<!--visual START-->
+		<div id="contents" class="visual">
+			<div class="slider">
+				<div class="is-active" style="background-image: url('img/main/visual1.jpg');"></div>
+				<div style="background-image: url('img/main/visual2.jpg');"></div>
+				<div style="background-image: url('img/main/visual3.jpg');"></div>
+			</div>
+		</div>
+		<!--//visual END-->
+	</main>
+
+	<div class="push-tint push-show push-type"></div>
+<footer id="footer" class="push-items push-type">
+	<div id="push-show" class="push-show" role="button" tabindex="0" aria-expanded="false">information</div>
+
+	<div class="tale-container">
+		<ul class="tale-info">
+			<li class="company-name"><strong>Slow Stay DA</strong></li>
+			<li class="address">서울 종로구 성균관로5길 55-3</li>
+			<li class="hotline">0000-0000</li>
+			<li class="business-num">000-00-00000</li>
+			<li class="sales-num">제2019-서울종로-0000호</li>
+			<li class="manage">임명희</li>
+			<li class="mail">jimmy_89@hanmail.net</li>
+		</ul>
+
+		<div class="copyright">copyright © 2019 <strong>Slow Stay DA</strong> All Rights Reserved.</div>
+	</div>
+</footer>
+
+
+<script>
+(function () {
+    var slider = document.querySelector('.visual .slider');
+    var slides = Array.from(slider.children);
+    var index = 0;
+    var timer;
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function next() {
+        slides[index].classList.remove('is-active');
+        index = (index + 1) % slides.length;
+        slides[index].classList.add('is-active');
+    }
+    function stop() { clearInterval(timer); }
+    function start() {
+        stop();
+        if (!reduced && !document.hidden) timer = setInterval(next, 3000);
+    }
+    slider.addEventListener('click', next);
+    slider.addEventListener('mouseenter', stop);
+    slider.addEventListener('mouseleave', start);
+    document.addEventListener('visibilitychange', start);
+    window.addEventListener('pagehide', stop);
+    window.addEventListener('pageshow', start);
+    start();
+
+    var trigger = document.getElementById('push-show');
+    var panel = document.getElementById('footer');
+    var tint = document.querySelector('.push-tint');
+    var container = document.getElementById('container');
+    function toggleInfo() {
+        var open = !panel.classList.contains('open');
+        panel.classList.toggle('open', open);
+        tint.classList.toggle('open', open);
+        container.classList.toggle('push', open);
+        trigger.classList.toggle('clicked', open);
+        trigger.setAttribute('aria-expanded', String(open));
+    }
+    trigger.addEventListener('click', toggleInfo);
+    trigger.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleInfo(); }
+    });
+    tint.addEventListener('click', toggleInfo);
+    document.querySelectorAll('a[href=""]').forEach(function (link) {
+        link.addEventListener('click', function (e) { e.preventDefault(); });
+    });
+})();
+</script>
+</body>
+</html>

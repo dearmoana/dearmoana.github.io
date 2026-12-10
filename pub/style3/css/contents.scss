@@ -1,0 +1,1354 @@
+@charset "utf-8";
+@import 'variables';
+@import 'about.css';
+
+
+
+/*marketing*/
+.marketing {	
+	.bunt-video {
+		@include po($abs, 0, 0, 2);
+		@include wh(100%, 100%);
+		@include bgc(rgba(0,0,0,.75));
+	}
+	
+	#buntVideo {
+		z-index: 1;
+	}
+	
+	section {
+		position: $rel;
+		z-index: 3;
+		min-height: 100vh;
+	}
+	
+	.current-page {
+		display: block;
+	}
+	
+	.section-title {
+		@include pos($abs, $top: 45px, $right: 30px, $z: 15);
+		width: 100%;
+		color: #fff;
+		text-align: right;
+		overflow: hidden;
+		
+		.title-txt {
+			@include fon(6.5rem, $n, 800);
+			text-transform: uppercase;
+			@include let(5.5rem, 1rem);
+			display: block;
+		}
+		
+		.title-desc {
+			margin-top: 1.5rem;
+			margin-right: 1.25rem;
+			font-size: 1rem;
+			@include let(1.5, -.08rem);
+			display: block;
+			
+			em {
+				color: $main-clr;
+			}
+		}
+	}
+	
+	.marketing-list {
+		@include fix-after;
+		
+		> li {
+			width: 25%;
+			min-height: 100vh;
+			float: left;
+			
+			&:first-child ~ li {
+				@include bdrd(left, 1px, rgba(255,255,255,.05));
+			}
+		}
+		
+		.inr-wrap {
+			padding-top: 21rem;
+			padding-right: 50px;
+			padding-left: 50px;
+			width: 100%;
+			min-height: 100vh;
+			
+			&:hover {
+				@include bgc(rgba(14,24,50,.8));
+				@include trst(background, .3s, ease-in-out);
+				
+				.list-title {
+					opacity: 1;
+					@include anmt(updown, .3s, ease-in-out);
+					@include trst(opacity, .3s, ease-in-out);
+				}
+				
+				.btn {
+					a {
+						color: rgba(255,255,255,1);
+						@include trst(all, .3s, ease-in-out);
+
+						&::before {
+							width: 150px;
+							@include trst(all, .5s, ease-in-out);
+						}
+					}
+				}
+			}
+		}
+		
+		.list-title {
+			@include po($rel, 0, 0);
+			@include fon(2.5rem, $main-clr, 600);
+			text-transform: uppercase;
+		}
+		
+		.list-content {
+			margin-top: 1rem;
+			@include font($NotoS-en, 1rem, rgba(255,255,255,.8));
+			@include let(1.7, $n, justify);
+		}
+		
+		.main-obj {
+			margin-top: 2rem;
+			
+			> span {
+				position: $rel;
+				margin-right: -1px;
+				margin-bottom: -1px;
+				@include wh(25%, 60px);
+				text-align: center;
+				@include dv($ib, top);
+				@include bd(1px, rgba(255,255,255,.08));
+				
+				> em {
+					@include po($abs, 50%, 0);
+					padding-right: 8px;
+					padding-left: 8px;
+					width: 100%;
+					@include fon(.85rem, rgba(255,255,255,.65));
+					line-height: 1.25;
+					@include translateY(-50%);
+				}
+			}
+		}
+		
+		.btn {
+			margin-top: 1.5rem;
+			text-align: right;
+			
+			a {
+				padding: 10px 0 10px 35px;
+				@include fon(.9rem, rgba(255,255,255,.5));
+				letter-spacing: -.08rem;
+				display: $ib;
+				
+				&::before {
+					content: "";
+					margin-right: 10px;
+					@include wh(15px, 1px);
+					@include dv;
+					@include bgc(rgba(255,255,255,.5));
+				}
+			}
+		}
+	}//marketing-list
+	
+	& + #footer {
+		@include pos($abs, $btm: 0, $z: 3);
+	}
+}//marketing
+
+//**************************************************media
+.marketing {
+	@media screen and (max-width: 1800px) {
+		.marketing-list {
+			.main-obj {			
+				> span {
+					> em {
+						font-size: .75rem;
+					}
+				}
+			}
+		}
+	}//1800
+	
+	@media screen and (max-width: 1480px) {
+		.section-title {
+			.title-txt {
+				font-size: 5.5rem;
+				line-height: 4.5rem;
+			}
+		}
+		
+		.marketing-list {
+			.inr-wrap {
+				padding-top: 17rem;
+				padding-right: 40px;
+				padding-left: 40px;
+
+				&:hover {
+					.btn {
+						a {
+							&::before {
+								width: 80px;
+							}
+						}
+					}
+				}
+			}
+			
+			.list-title {
+				font-size: 2.2rem;
+			}
+			
+			.main-obj {			
+				> span {
+					width: 33.333333%;
+				}
+			}
+		}
+	}//1480
+	
+	@media screen and (max-width: 1200px) {
+		.section-title {			
+			.title-txt {
+				font-size: 4.5rem;
+				line-height: 3.5rem;
+			}
+		}
+		
+		.marketing-list {
+			.list-title {
+				font-size: 2rem;
+			}
+			
+			.main-obj {			
+				> span {
+					@include wh(50%, 45px);
+				}
+			}
+			
+			.btn {
+				margin-top: 1rem;
+			}
+		}
+	}//1200
+	
+	@media screen and (max-width: 992px) {
+		.section-title {
+			top: 95px;
+			
+			.title-txt {
+				font-size: 3.5rem;
+				line-height: 2.8rem;
+			}
+		}
+		
+		.marketing-list {
+			.inr-wrap {
+				padding-top: 20rem;
+				padding-right: 25px;
+				padding-left: 25px;
+				
+				&:hover {
+					.btn {
+						a {
+							&::before {
+								width: 35px;
+							}
+						}
+					}
+				}
+			}
+				
+			.list-title {
+				font-size: 1.5rem;
+			}
+			
+			.main-obj {			
+				> span {
+					@include wh(50%, 45px);
+				}
+			}
+			
+			.btn {
+				margin-top: 1rem;
+			}
+		}
+
+    .bunt-video-wrapper {
+      .cover {
+        @include bg(vod, workspace, jpg);
+      }
+    }
+  }//992
+
+	
+	@media screen and (max-width: 768px) {
+		padding-bottom: 200px;
+		
+		.section-title {
+			margin-top: 2.5rem;
+			
+			.title-txt {
+				font-size: 2.5rem;
+				@include let(2.3rem, .5rem);
+			}
+		}
+		
+		.marketing-list {
+			padding-top: 18rem;
+			
+			> li {
+				width: 100%;
+				min-height: 0;
+				float: none;
+
+				&:first-child ~ li {
+					@include bdrd(left, 0, rgba(255,255,255,.05));
+				}
+			}
+
+			.inr-wrap {
+				padding-top: 3rem;
+				padding-bottom: 3rem;
+				min-height: 0;
+				
+				&:hover {
+					.btn {
+						a {
+							&::before {
+								width: 65px;
+							}
+						}
+					}
+				}
+			}
+			
+			.main-obj {
+				> span {
+					width: 20%;
+				}
+			}
+		}
+		
+		& + #footer {
+			position: $rel;
+			top: -200px;
+			text-align: right;
+		}
+	}//768
+	
+	@media screen and (max-width: 480px) {
+		.marketing-list {
+			.main-obj {
+				> span {
+					width: 25%;
+				}
+			}
+		}
+	}//480
+}//marketing
+
+
+
+
+
+
+
+/*filming*/
+.filming {
+	padding-bottom: 200px;
+	
+	#contents {
+		min-height: 100vh;
+	}
+	
+	section {
+		position: $rel;
+		padding: 50px 50px 100px;
+	}
+	
+	.current-page {
+		text-align: center;
+	}
+	
+	.section-title {
+		width: 100%;
+		color: #fff;
+		text-align: center;
+		overflow: hidden;
+		
+		.title-txt {
+			@include font($SCD, 5rem, $n, 700);
+			text-transform: uppercase;
+			@include let(1.15, -.45rem);
+			display: block;
+		}
+		
+		.title-desc {
+			margin-top: 1.5rem;
+			font-size: .85rem;
+			line-height: 1;
+			display: block;
+			
+			em {
+				margin-top: 1rem;
+				@include fon(1.15rem, $main-clr);
+				display: block;
+			}
+		}
+	}
+	
+	.contents_wrap {
+		margin: 5rem auto 0;
+		width: 1400px;
+		color: #fff;
+	}//contents_wrap
+	
+	
+	.introduction {		
+		.divide {			
+			&:nth-of-type(1) ~ .divide {
+				margin-top: 1.25rem;
+				padding-top: 1.25rem;
+				border-top: 1px dashed rgba(255,255,255,.2);
+			}
+			
+			p {
+				line-height: 1.35;
+				
+				&:nth-of-type(1) ~ p {
+					margin-top: 1.25rem;
+				}	
+			}
+		}
+		
+		.quote {
+			@include font($NanumS-en, 2rem, $main-clr, 600);
+				
+			&::before,
+			&::after {
+				@include po($rel, -3px);
+				@include dv;
+			}
+			
+			&::before {
+				content: "\275D";
+				margin-right: 3px;
+			}
+			
+			&::after {
+				content: "\275E";
+				margin-left: 3px;
+			}
+			
+			br {
+				display: none;
+			}
+		}
+		
+		.analysis {
+			@include font($barlow, 2rem, $main-clr);
+		}
+		
+		.keyword {
+			font-family: $barlow;
+			
+			.keyword-lab {
+				margin-right: 1rem;
+				padding: .75rem 1.15rem;
+				@include fon(1.5rem, $sub-clr);
+				text-transform: uppercase;
+				@include dv;
+				@include bgc($main-clr);
+			}
+			
+			.keyword-content {
+				&::before {
+						content: "";
+						margin-right: 1rem;
+						@include wh(30px, 1px);
+						@include dv;
+						@include bgc(rgba(255,255,255,.5));
+					}
+				}				
+			
+				em {
+					font-size: 1.15rem;
+					@include dv;
+
+					&:nth-of-type(1) {
+
+
+					&:nth-of-type(1) ~ em {
+						margin-left: .5rem;
+
+						&::before {
+							content: "\2022";
+							margin-right: .5rem;
+							@include dv
+						}
+					}
+				}
+			}
+		}
+		
+		.alignright {
+			padding-top: 1rem;
+			float: right;
+
+			&::before {
+				content: "";
+				margin-right: 1rem;
+				@include wh(50px, 1px);
+				@include dv;
+				@include bgc(rgba(255,255,255,.5));
+			}
+		}
+	}//introduction
+	
+	.do {		
+		.content {
+			@include fix-after;
+		}
+		
+		dl {
+			width: 50%;
+			float: left;	
+		}
+		
+		dt {
+			margin-bottom: 1.5rem;
+			@include font($barlow, 3rem, $main-clr);
+			@include let(1, 0);
+		}
+		
+		dd {			
+			&::before {
+				content: "";
+				margin-right: 8px;
+				@include wh(5px, 1px);
+				@include dv;
+				@include bgc(rgba(255,255,255,.5));
+			}
+			
+			&:nth-of-type(1) ~ dd {
+				margin-top: .75rem;
+			}
+			
+			span {
+				letter-spacing: 0;				
+			}
+
+			em {
+				margin-left: .5rem;
+				
+				&::before {
+					content: "\2044";
+					margin-right: .5rem;
+					@include dv;
+				}
+			}
+		}
+	}//do
+	
+	.philosophy {
+		.content {
+			@include font($SCD, 2.5rem, $n, 300);
+			@include let(1.2 $imp, -.2rem);
+			
+			p {
+				&::before,
+				&::after {
+					@include po($rel, -10px);
+					@include dv;
+				}
+
+				&::before {
+					content: "\275D";
+					margin-left: -22px;
+					margin-right: 3px;
+				}
+
+				&::after {
+					content: "\275E";
+					margin-left: 3px;
+				}
+			}
+		}
+	}
+	
+	.process {
+		font-size: 0;
+		
+		li {
+			width: 20%;
+			@include font($NotoS-en, 1.5rem);
+			@include dv($ib, top);
+			text-align: left;
+			
+			&:first-child ~ li {
+				margin-left: 50px;
+				@include calc(width, '20% - 50px');
+			}
+		}
+
+		.list-title {
+			@include font($barlow, 1.4rem, $main-clr, 400);
+			letter-spacing: 0;
+			
+			span {
+				margin-left: .5rem;
+				@include font($NotoS-en, .9rem);
+				letter-spacing: -.08rem;
+				
+				&::before {
+					content: "\2044";
+					margin-right: .5rem;
+					@include dv;
+				}
+			}
+		}
+
+		.subtitle {
+			margin-top: 1rem;
+			@include fon(1rem, rgba(218,99,91,.85), 700);
+			letter-spacing: -.06rem;
+		}
+
+		.list-content {
+			margin-top: 1rem;
+			@include fon(1rem, rgba(255,255,255,.8));
+			@include let(1.8, -.06rem, justify);
+		}
+	}//process
+	
+	.work {
+		.lab {
+			font-weight: 600 $imp;
+			text-transform: uppercase;
+			text-align: center;
+			
+			&::before {
+				content: "";
+				margin: 0 auto 20px;
+				@include wh(1px, 50px);
+				text-align: center;
+				display: block;
+				@include bgc(#fff);
+			}
+		}
+		
+		.portfolio {
+			margin-top: 3rem;
+			font-size: 0;
+			
+			> li {
+				width: 20%;
+				@include dv($ib, top);
+				
+				&.vod {
+					> a {
+						&:hover {							
+							&::after {
+								@include bg(img/sub, playbtn, png, $no 50% 50%);
+								@include trst(opacity, .3s, ease-in-out);								
+							}
+						}
+					}
+				}
+				
+				> a {
+					position: $rel;
+					@include wh(100%, 280px);
+					display: block;
+					overflow: hidden;
+					
+					&:hover {						
+						&::after {
+							content: "";
+							@include po($abs, 0, 0, 10);
+							@include wh(100%, 100%);
+							display: block;
+							@include bgc(rgba(0,0,0,.65) $imp);
+						}						
+					}
+					
+					img {
+						@include po($abs, 50%, 50%);
+						width: 450px;
+						@include translate(-50%, -50%);
+					}
+				}
+			}
+		}//portfolio
+	}//work
+	
+	.introduction,
+	.do,
+	.philosophy,
+	.process,
+	.work {
+		.lab {
+			@include fon(2rem, $n, 200);
+		}
+	}
+		
+	.introduction,
+	.do,
+	.philosophy,
+	.process {
+		@include fix-after;
+		
+		.lab {
+			position: $rel;
+			width: 15%;
+			float: left;
+			
+			&::after {
+				content: "";
+				@include pos($abs, $top: 5px, $right: 0);
+				@include wh(1px, 30px);
+				@include dv;
+				@include bgc(rgba(255,255,255,.3));
+			}
+		}
+		
+		.content {
+			padding-left: 3.5%;
+			width: 85%;
+			float: left;
+		}
+	}
+	
+	.do,
+	.philosophy,
+	.process,
+	.work {
+		margin-top: 8rem;
+	}
+	
+		
+	/*modal*/
+	.show {}
+	
+	.show:hover {
+		@include bgc(#c0392b);
+	}
+	
+	.show:active {
+		position: $rel;
+		z-index: 50;
+		transform: scale(1.2);
+		@include trst(all, .3s, ease-in-out);
+	}
+	
+	.close {
+		@include pos($abs, $top: 0, $right: 0, $z: 10);
+		@include wh(50px, 50px);
+		@include fon(1.75rem, #fff);
+		@include bgc(#000);		
+		cursor: pointer;
+		border: 0;
+	}
+	
+	.mask {
+		@include po($fix, 0, 0, 50);
+		@include wh(100%, 100%);
+		@include bgc(rgba(0,0,0,.8));
+		visibility: hidden;
+		opacity: 0;
+		-webkit-transition: .7s;
+		transition: .7s;
+	}	
+	
+	.modal {
+		@include po($fix, 50%, 50%, 100);
+		@include wh(70%, 70%);
+		@include bgc(rgba(0,0,0,.65));
+		visibility: hidden;
+		overflow: hidden;
+		opacity: 0;
+		@include trst(all, .5s, ease-out);
+		@include translate(-50%, -50%);
+		
+		.modal-content {
+			position: $rel;
+			@include wh(100%, 100%);
+			
+			.caption {
+				@include pos($abs, $btm: 0, $left: 0, $z: 5);
+				margin-bottom: -1px;
+				padding: 1.5rem;
+				width: 100%;
+				@include fon(.85rem, rgba(255,255,255,.65));
+				@include let(1.3, 0);
+				@include word-cut;
+				@include bgc(rgba(0,0,0,.85));
+			}
+		}
+	}
+	
+	.active {
+		visibility: visible;
+		opacity: 1;
+	}
+	
+	.active + .modal {
+		visibility: visible;
+		opacity: 1;
+	}
+
+		
+	.inr-wrapper {
+		@include wh(100%, 100%);
+		text-align: center;
+		
+		img {
+			margin: auto;
+			max-width: 100%;
+			display: inline-block;
+
+			&:nth-of-type(1) ~ img {
+				margin-top: 2rem;
+			}
+		}
+
+		iframe {
+			@include wh(100%, 100%);
+			display: block;
+			border: 0;
+		}
+	}
+	
+	& + #footer {
+		position: $rel;
+		top: -200px;
+	}
+}//filming
+
+//**************************************************media
+.filming {
+	@media screen and (min-width: 993px) {
+		@include bg(img/sub, studio_bg, jpg, $no 50% 50%);
+		@include bgc($sub-clr);
+		@include bgs(cover);
+		background-attachment: fixed;
+	}//993
+	
+	@media screen and (max-width: 1800px) {
+		#contents {
+			padding-top: 150px;
+		}
+	}//1800
+	
+	@media screen and (max-width: 1480px) {
+		#contents {
+			padding-top: 200px;
+		}
+		
+		.section-title {
+			.title-txt {
+				font-size: 4.5rem;
+				line-height: 5rem;
+			}
+		}
+		
+		.contents_wrap {
+			width: 100%;
+		}//contents_wrap
+		
+		.philosophy {
+			.content {
+				font-size: 2rem;
+
+				p {
+					&::before {
+						margin-left: -19px;
+					}
+				}
+			}
+		}
+		
+		.introduction,
+		.philosophy,
+		.do,
+		.process {
+			.lab {
+				margin-bottom: 1.5rem;
+				padding-left: 60px;
+				width: 100%;
+				float: none;
+				
+				&::after {
+					top: 20px;
+					right: auto;
+					left: 0;
+					@include wh(50px, 1px);
+				}
+				
+				br {
+					display: none;
+				}
+			}
+
+			.content {
+				margin-top: 1rem;
+				padding-left: 0;
+				width: 100%;
+				float: none;
+			}
+		}
+		
+		.process {
+			li {
+				&:first-child ~ li {
+					margin-left: 30px;
+					@include calc(width, '20% - 30px');
+				}
+			}
+		}//process
+		
+		.work {
+			.portfolio {
+				> li {
+					width: 25%;
+				}
+			}//portfolio
+		}//work
+	}//1480
+	
+	@media screen and (max-width: 992px) {
+		@include bg(img/sub, studio_bg_, jpg, $no 50% 0);
+		@include bgc(#33475f);
+		background-attachment: fixed;
+		
+		.section-title {
+			.title-txt {
+				font-size: 3.5rem;
+				line-height: 4rem;
+			}
+		}
+		
+		#contents {
+			padding-right: 30px;
+			padding-left: 30px;
+		}
+		
+		.introduction {
+			.quote,
+			.analysis {
+				font-size: 1.5rem;
+			}
+			
+			.keyword {
+				.keyword-content {
+					margin-top: .75rem;
+					display: block;
+					
+					&::before {
+						content: none;
+					}
+				}
+			}
+		}
+		
+		.do {		
+			dl {
+				&:nth-of-type(1) {
+					width: 45%;
+				}
+				
+				&:nth-of-type(2) {
+					width: 55%;
+				}
+			}
+		}//do
+		
+		.philosophy {
+			.content {
+				font-size: 1.8rem;
+				line-height: 1.35 $imp;
+
+				p {
+					&::before {
+						margin-left: -12px;
+					}
+				}
+			}
+		}
+		
+		.work {
+			.portfolio {
+				> li {
+					width: 33.333333%;
+				}
+			}//portfolio
+		}//work
+		
+		.lab {
+			font-weight: 600 $imp;
+		}
+		
+		.do,
+		.process,
+		.work {
+			margin-top: 3.5rem;
+		}
+	}//992
+	
+	@media screen and (max-width: 768px) {
+		#contents {
+			padding-top: 120px;
+		}
+		
+		.section-title {
+			.title-txt {
+				font-size: 2.5rem;
+				@include let(3rem, -.3rem);
+			}
+		}
+		
+		#contents {
+			padding-right: 30px;
+			padding-left: 30px;
+		}
+		
+		.process {
+			.content {
+				margin-right: auto;
+				margin-left: -20px;
+				width: 106.15%;
+			}
+				
+			li {
+				margin-left: 0 $imp;
+				padding-right: 20px;
+				padding-bottom: 30px;
+				padding-left: 20px;
+				width: 33.333333% $imp;
+			}
+		}//process
+		
+		.work {
+			.portfolio {
+				> li {
+					width: 50%;
+				}
+			}//portfolio
+		}//work
+	}//768
+	
+	@media screen and (max-width: 680px) {
+		.do {		
+			dl {
+				width: 100% $imp;
+				float: none;
+				
+				&:nth-of-type(2) {
+					margin-top: 1.5rem;
+				}
+			}
+		}//do
+	}//680
+	
+	@media screen and (max-width: 640px) {
+		.introduction {
+			.quote {
+				br {
+					display: inline;
+				}
+			}
+			
+			.alignright {
+				float: left;
+				
+				&::before {
+					margin-right: 0;
+					margin-bottom: 15px;
+					display: block;
+				}
+			}
+		}
+		
+		.philosophy {
+			.content {
+				p {					
+					br {
+						display: none;
+					}
+				}
+			}
+		}
+	}//768
+	
+	@media screen and (max-width: 560px) {
+		.section-title {
+			.title-txt {
+				font-size: 1.5rem;
+				@include let(2rem, -.1rem);
+			}
+		}
+		
+		.process {				
+			li {
+				width: 50% $imp;
+			}
+			
+			.list-content {
+				margin-top: 1rem;
+			}
+		}//process
+	}//560
+	
+	@media screen and (max-width: 420px) {
+		.process {
+			.content {
+				margin-right: auto;
+				margin-left: auto;
+				width: 100%;
+			}
+			
+			li {
+				padding-right: 0;
+				padding-left: 0;
+				width: 100% $imp;
+			}
+		}//process
+		
+		.work {
+			.portfolio {
+				> li {
+					width: 100%;
+				}
+			}//portfolio
+		}//work
+	}//420
+}//filming
+
+
+
+
+
+
+/*Contact US*/
+.contactus {
+	padding-bottom: 200px;
+	@include bg(img/sub, contactus_bg, jpg, $no 50% 50%);
+	@include bgc($sub-clr);
+	background-attachment: fixed;
+	
+	#contents {
+		text-align: center;
+		min-height: 100vh;
+	}
+	
+	section {
+		padding: 100px 50px;
+	}
+		
+	.section-title {
+		color: #fff;
+		
+		.title-txt {
+			@include font($SCD, 4rem, #fff, 700);
+			letter-spacing: -.3rem;
+			display: $ib;			
+		}
+		
+		.title-desc {
+			margin-top: 1rem;
+			@include fon(.85rem, rgba(255,255,255,.65), 300);
+			@include let(1.5, -.06rem);
+			display: block;
+		}
+	}//section-title
+	
+	.shakeshake {
+		animation: .8s shakeshake infinite alternate;
+	}
+
+	.form-container {
+		margin-top: 3rem;
+		
+		[class*=-container] {
+			margin: $za;
+			width: 70%;
+			min-height: 1rem;
+
+			&:nth-of-type(1) ~ [class*=-container] {
+				margin-top: 1.5rem;	
+			}
+		}		
+	}//form-container		
+	
+	& + #footer {
+		position: $rel;
+		top: -200px;
+	}
+}//contactus
+
+//**************************************************media
+.contactus {
+	@media screen and (max-width: 1800px) {
+		.form-container {
+			[class*=-container] {
+				width: 85%;
+			}		
+		}//form-container		
+	}//1800
+	
+	@media screen and (max-width: 1480px) {
+		.form-container {
+			[class*=-container] {
+				width: 100%;
+			}		
+		}//form-container		
+	}//1480
+	
+	@media screen and (max-width: 1280px) {
+		section {
+			padding-top: 180px;
+		}
+		
+		.section-title {
+			.title-txt {
+				font-size: 3rem;
+			}
+		}//section-title
+	}//1280
+	
+	@media screen and (max-width: 992px) {
+		section {
+			padding-top: 130px;
+			padding-right: 30px;
+			padding-left: 30px;
+		}
+		
+		.section-title {
+			.title-txt {
+				font-size: 2.5rem;
+				letter-spacing: -.15rem;
+			}
+		}//section-title
+	}//992
+	
+	@media screen and (max-width: 768px) {		
+		.section-title {
+			.title-txt {
+				font-size: 2rem;
+			}
+		}//section-title
+	}//768
+	
+	@media screen and (max-width: 480px) {
+		.section-title {
+			.title-txt {
+				font-size: 1.5rem;
+			}
+		}//section-title
+	}//480
+}//contactus
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*keyframe*/
+@include keyframes(down) {
+  0% {
+    @include translate(0, 0);
+    @include opacity(100, 1);
+  }
+  50% {
+    @include translate(0, -10px);
+    @include opacity(70, 0.7);
+  }
+  0% {
+    @include translate(0, 0);
+    @include opacity(100, 1);
+  }
+}
+
+@include keyframes(animate) {
+  0%{
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.85;
+    border-radius: 0;
+  }
+  100%{
+    transform: translateY(-1000px) rotate(720deg);
+    opacity: 0;
+    border-radius: 100%;
+  }
+}
+
+@include keyframes(shakeshake) {
+  0% {
+    transform: skewX(-10deg);
+  }
+  5% {
+    transform: skewX(10deg);
+  }
+  10% {
+    transform: skewX(-10deg);
+  }
+  15% {
+    transform: skewX(10deg);
+  }
+  20% {
+    transform: skewX(0deg);
+  }
+  100% {
+    transform: skewX(0deg);
+  }  
+}
+
+@include keyframes(updown) {
+  0% {
+    left: 30px;
+		opacity: 0;
+  }
+  100% {
+    left: 0;
+		opacity: 1;
+  }  
+}
+
+@include keyframes(showing) {
+  0% {
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.3;
+  }
+  65% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 1;
+  }
+}

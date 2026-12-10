@@ -1,0 +1,258 @@
+@import 'variables';
+
+
+
+/*COMMON*/
+html {
+	font-size: 20px;
+
+
+
+	/*break*/
+	@include maxw(1480px) {
+		font-size: 19px;
+	}//1480
+
+	@include maxw(1280px) {
+		font-size: 18px;
+	}//1280
+
+	@include maxw(1080px) {
+		font-size: 17px;
+	}//1080
+
+	@include maxw(960px) {
+		font-size: 16px;
+	}//960
+
+	@include maxw(768px) {
+		font-size: 15px;
+	}//768
+
+	@include maxw(640px) {
+		font-size: 14px;
+	}//640
+}
+
+
+
+body {
+	color: $tcr;
+	line-height: 1.5;
+	word-break: keep-all;
+
+
+	/*break*/
+	@include minw(961px) {
+		font-family: $eng, $type;
+		letter-spacing: -.02rem;
+	}//961
+
+	@include maxw(960px) {
+		font-family: $eng;
+	}//960
+}//body
+
+.invisible {
+	font-size: 0;
+	line-height: 0;
+}//invisible
+
+.hidden {
+	display: none $imp;
+}//hidden
+
+.ts {
+	@include font(.9rem, $n, 300);
+}//ts
+
+.date {
+	@include font(12px, lighten($mcr, 35%));
+
+
+
+	/*break*/
+	@include maxw(640px) {
+		font-size: 11px;
+	}//640
+}//date
+
+.width {
+	@include center;
+
+
+	/*break*/
+	@include maxw(1680px) {
+		padding:{
+			right: $space;
+			left: $space;
+		};
+		width: 100%;
+	}//1680
+
+	@include maxw(960px) {
+		padding:{
+			right: $space-b1;
+			left: $space-b1;
+		};
+	}//960
+
+	@include maxw(768px) {
+		padding:{
+			right: $space-b2;
+			left: $space-b2;
+		};
+	}//768
+
+	@include maxw(480px) {
+		padding:{
+			right: $space-b3;
+			left: $space-b3;
+		};
+	}//480
+}//width
+
+
+
+.contents-tb-space {
+	padding:{
+		top: 120px;
+		bottom: 120px;
+	};
+
+
+
+	/*break*/
+	@include maxw(960px) {
+		padding:{
+			top: 10vw;
+			bottom: 10vw;
+		};
+	}//960
+}//contents-tb-space
+
+.contents-top-space {
+	padding:{
+		top: 120px;
+	};
+
+
+
+	/*break*/
+	@include maxw(960px) {
+		padding:{
+			top: 10vw;
+		};
+	}//960
+}//contents-top-space
+
+.contents-btm-space {
+	padding:{
+		bottom: 120px;
+	};
+
+
+
+	/*break*/
+	@include maxw(960px) {
+		padding:{
+			bottom: 10vw;
+		};
+	}//960
+}//contents-btm-space
+
+
+
+#footer {
+	padding: {
+		top: 1.5rem;
+		bottom: 1.5rem;
+	};
+	@include font(10px, $tcr);
+	letter-spacing: .06rem;
+	text-align: center;
+}//footer
+
+
+
+/*모달*/
+.mask {
+	@include pos($fix, $t: 0, $l: 0, $z: 50);
+	@include full;
+	visibility: hidden;
+	opacity: 0;
+	@include bgc(rgba(#000, .8));
+	transition: .7s;
+}
+
+.modal-close {
+	@include pos($abs, $t: -35px, $r: 0, $z: 100);
+	@include same(35px);
+	color: #fff;
+	@include bgc($dcr);
+	cursor: pointer;
+	border: 0;
+
+	&::before {
+		content: "\e9af";
+		font-family: xeicon $imp;
+	}
+}
+
+.modal {
+	@include pos($fix, $t: 50%, $l: 50%, $z: 100);
+	@include wh(320px, 320px);
+	visibility: hidden;
+	opacity: 0;
+	@include bgc(#fff);
+	transition: .5s ease-out;
+	@include translate(-50%, -50%);
+
+	&-container {
+		@include full;
+		overflow: hidden;
+	}
+
+	&-active {
+		visibility: visible;
+		opacity: 1;
+	}
+
+	&-active + & {
+		visibility: visible;
+		opacity: 1;
+		@include translate(-50%, -50%);
+	}
+
+	&-item {
+		padding: 1.875rem 1.5625rem;
+
+		> div {
+			height: 100%;
+		}
+	}
+}//modal
+
+
+
+/*break*/
+@include maxw(960px) {
+	.modal-container {
+		overflow-y: visible;
+	}
+}//960
+
+@include maxw(480px) {
+	.modal-item {
+		padding:{
+			right: 1.25rem;
+			left: 1.25rem;
+		};
+	}
+}//480
+
+@include maxh(320px) {
+	.modal {
+		height: 250px;
+	}
+}//320

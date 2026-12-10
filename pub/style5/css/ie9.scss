@@ -1,0 +1,13 @@
+@charset "utf-8";
+@import 'variables';
+
+
+
+.select {
+	padding:{
+		right: inherit;
+		left: inherit;
+	};
+	@include bgn;
+	@include bgc(#fff);
+}

@@ -1,0 +1,1072 @@
+@charset "utf-8";
+@import 'variables';
+
+
+
+html {
+	font-size: 20px;
+
+
+
+	//break
+	@include maxw(1680px) {
+		font-size: 19px;
+	}//1680
+
+	@include maxw(1480px) {
+		font-size: 18px;
+	}//1480
+
+	@include maxw(1280px) {
+		font-size: 17px;
+	}//1280
+
+	@include maxw(1080px) {
+		font-size: 16px;
+	}//1080
+
+	@include maxw(640px) {
+		font-size: 15px;
+	}//640
+}//html
+
+body {
+	font-family: $eng, $irk;
+	color: $tcr;
+	line-height: 1.5;
+	word-break: keep-all;
+}//body
+
+
+
+/*
+===================
+===================
+COMMON
+===================
+===================
+*/
+.invisible {
+	font-size: 0;
+}//invisible
+
+.hidden {
+	display: none $imp;
+}//hidden
+
+.ts {
+	@include font(.9rem, $n, 300);
+}//ts
+
+.date {
+	@include font(12px, lighten($mcr, 35%));
+
+
+
+	//break
+	@include maxw(640px) {
+		font-size: 11px;
+	}//640
+}//date
+
+.width {
+	@include center;
+
+
+
+	//break
+	@include maxw(1680px) {
+		padding:{
+			right: $space;
+			left: $space;
+		};
+		width: 100%;
+	}//1680
+
+	@include maxw(1080px) {
+		padding:{
+			right: $space-b1;
+			left: $space-b1;
+		};
+	}//1080
+
+	@include maxw(640px) {
+		padding:{
+			right: $space-b2;
+			left: $space-b2;
+		};
+	}//640
+
+	@include maxw(480px) {
+		padding:{
+			right: $space-b3;
+			left: $space-b3;
+		};
+	}//480
+}//width
+
+.contents-tb-space {
+	padding:{
+		top: $contents-space;
+		bottom: $contents-space;
+	};
+
+
+
+	//break
+	@include maxw(1080px) {
+		padding:{
+			top: 10vw;
+			bottom: 10vw;
+		};
+	}//1080
+}//contents-tb-space
+
+.contents-top-space {
+	padding:{
+		top: $contents-space;
+	};
+
+
+
+	//break
+	@include maxw(1080px) {
+		padding:{
+			top: 10vw;
+		};
+	}//1080
+}//contents-top-space
+
+.contents-btm-space {
+	padding:{
+		bottom: $contents-space;
+	};
+
+
+
+	//break
+	@include maxw(1080px) {
+		padding:{
+			bottom: 10vw;
+		};
+	}//1080
+}//contents-btm-space
+
+.bothsides-space {
+	padding:{
+		right: $space;
+		left: $space;
+	};
+
+	//break
+	@include maxw(1080px) {
+		padding:{
+			right: $space-b1;
+			left: $space-b1;
+		};
+	}//1080
+
+	@include maxw(640px) {
+		padding:{
+			right: $space-b2;
+			left: $space-b2;
+		};
+	}//640
+
+	@include maxw(480px) {
+		padding:{
+			right: $space-b3;
+			left: $space-b3;
+		};
+	}//480
+}//bothsides-space
+
+
+
+/*
+===================
+===================
+HEADER
+===================
+===================
+*/
+#header {
+	@include pos($fix, $t: 0, $l: 0, $z: 5);
+	width: 100%;
+	@include bgc(#fff);
+	border-bottom: $bdr;
+	@include transition(.2s);
+}//header
+
+.head-container {
+	@include full;
+	display: table;
+}//head-container
+
+.head-item {
+	height: 100%;
+	@include tc-ctrl;
+}//head-item
+
+.head-logo {
+	h1 {
+		height: 100%;
+		display: table;
+	}
+
+	a,
+	span {
+		@include tc-ctrl;
+	}
+
+	a {
+		@include wh($logo-width - 60, 100%);
+		font-size: 0;
+		@include bgi(img, logo, png);
+		@include bgp(50% 50%);
+		@include bgs($logo-width - 60);
+		@include bgr;
+	}
+
+	span {
+		padding:{
+			top: .7rem;
+			left: 1rem;
+		};
+
+		img {
+			max-width: 80%;
+		}
+	}
+
+
+
+	//break
+	@include maxw(1680px) {
+		a {
+			width: $logo-width - 80;
+			@include bgs($logo-width - 80);
+		}
+	}//1680
+
+	@include maxw(1180px) {
+		a {
+			width: $logo-width - 100;
+			@include bgs($logo-width - 100);
+		}
+	}//1180
+
+	@include maxw(1080px) {
+		a {
+			width: $logo-width - 100;
+			@include bgs($logo-width - 100);
+		}
+	}//1080
+
+	@include maxw(640px) {
+		@include pos($rel, $t: -5px);
+
+		a {
+			width: $logo-width - 115;
+			@include bgs($logo-width - 115);
+		}
+
+		span {
+			padding:{
+				top: .15rem;
+				left: .75rem;
+			};
+
+			img {
+				max-width: 70%;
+			}
+		}
+	}//640
+
+	@include maxw(480px) {
+		span {
+			img {
+				max-width: 85%;
+			}
+		}
+	}//480
+}//head-logo
+
+.head-nav {
+	font-family: $gs;
+}//head-nav
+
+.gnb {
+	a {
+		@include font(13px, $mcr);
+		display: $ib;
+	}
+}//gnb
+
+
+@include minw(1081px) {
+	#header {
+		height: $header-height;
+
+		&.header-ctrl {
+			@include bgc(rgba($lcr, .95));
+		}
+	}
+
+	.head-logo,
+	.head-gnb {
+		width: 450px;
+	}
+
+	.head-nav {
+		@include calc(width, '100% - 450px');
+		font-size: 1.15rem;
+		@include inline-ctrl(1 $imp, -.04rem);
+	}
+
+	.nav-item {
+		&:hover {
+			color: $scr;
+		}
+	}
+
+	.head-gnb {
+		@include fix-after;
+	}
+
+	.gnb {
+		height: 100%;
+		float: right;
+		font-family: $eng, $malgun;
+		@include inline-ctrl(1, -.04rem);
+		display: table;
+
+		li {
+			@include tc-ctrl;
+
+			&:nth-of-type(1) ~ li {
+				padding:{
+					left: .75rem;
+				};
+			}
+		}
+
+		a {
+			padding:{
+				top: .5rem;
+				bottom: .5rem;
+			};
+
+			&:hover {
+				position: $rel;
+
+				&::after {
+					content: "";
+					@include pos($abs, $b: 2px, $l: 0);
+					@include wh(100%, 2px);
+					@include bgc($darkgreen);
+				}
+			}
+		}
+	}
+
+	.ver-nav {
+		display: none;
+	}
+}//1081
+
+@include maxw(1680px) {
+	.head-logo,
+	.head-gnb {
+		width: 380px;
+	}
+
+	.head-nav {
+		padding:{
+			right: 5rem $imp;
+		};
+	}
+
+	.head-gnb {
+		display: none;
+	}
+}//1680
+
+@include maxw(1080px) {
+	#header {
+		height: $header-height - 20;
+	}
+
+	.head-nav {
+		padding:{
+			right: 0 $imp;
+		};
+	}
+
+	.hor-nav {
+		display: none;
+	}
+
+	.ver-nav {
+		@include fix-after;
+	}
+
+	.head-gnb {
+		display: none;
+	}
+
+	.openbtn,
+	.closebtn {
+		position: $rel;
+		height: $header-height - 20;
+		float: right;
+		font-size: 0;
+
+		> span {
+			@include pos($abs, $t: 51%);
+			@include same(25px);
+			@include bgs(25px);
+			@include bgr;
+			cursor: pointer;
+			@include opacity(70%, .7);
+			@include translateY(-51%);
+		}
+	}
+
+	.openbtn {
+		span {
+			right: 0;
+			@include bgi(img, hamburger, png);
+		}
+	}
+
+	.closebtn {
+		span {
+			right: $space-b1 + 2;
+			@include bgi(img, x, png);
+		}
+	}
+
+	$sidenav-depth1-height: 50px;
+	$sidenav-depth2-height: 35px;
+	#sidenav {
+		@include pos($fix, $t: 0, $r: -1px);
+		@include wh(0, 100%);
+		line-height: 1;
+		text-align: left;
+		overflow-x: hidden;
+		@include bgc(#fff);
+		border-left: $bdr;
+		@include box-sdw($value3: 4px, $alpha: .2);
+		transition: .5s;
+
+		.sidenav-head {
+			border-bottom: $bdr;
+			@include fix-after;
+		}
+
+		.sidenav-head,
+		.nav-items,
+		.gnb {
+			min-width: 280px;
+		}
+
+		.nav-items {
+			a {
+				display: block;
+
+				&:focus {
+					color: #fff;
+					@include bgc($scr);
+				}
+			}
+		}
+
+		.depth1-item,
+		.depth2-items a,
+		.gnb {
+			padding:{
+				right: 1.25rem;
+				left: 1.25rem;
+			};
+		}
+
+		.depth1-item {
+			position: $rel;
+			height: $sidenav-depth1-height;
+			line-height: $sidenav-depth1-height;
+			cursor: pointer;
+			border-bottom: $bdr;
+
+			i {
+				content: "\e942";
+				@include pos($abs, $t: 50%, $r: 1.25rem);
+				font-family: xeicon $imp;
+				font-size: 12px;
+				@include translateY(-50%);
+			}
+		}
+
+		.depth2-items {
+			padding:{
+				top: .75rem;
+				bottom: .75rem;
+			};
+			@include font(.85rem, lighten($dgc, 25%));
+			line-height: $sidenav-depth2-height;
+			@include bgc($lcr);
+			border-bottom: $bdr;
+		}
+
+		.gnb {
+			margin:{
+				top: 1.25rem;
+			};
+
+			li {
+				display: $ib;
+
+				&:nth-of-type(1) ~ li {
+					margin:{
+						left: .5rem;
+					};
+				}
+			}
+		}
+	}//sidenav
+}//1080
+
+@include maxw(640px) {
+	#header {
+		height: $header-height - 40;
+	}
+
+	.head-logo,
+	.head-gnb {
+		width: 300px;
+	}
+
+	.openbtn,
+	.closebtn {
+		height: $header-height - 40;
+
+		> span {
+			@include same(19px);
+			@include bgs(19px);
+		}
+	}
+
+	.sidenav {
+		.item-container {
+			margin:{
+				top: .5rem;
+			};
+		}
+	}
+}//640
+
+@include maxw(480px) {
+	.openbtn {
+		span {
+			right: 13px;
+		}
+	}
+
+	.closebtn {
+		span {
+			right: $space-b1 - 5;
+		}
+	}
+}//480
+
+
+
+/*
+===================
+===================
+FOOTER
+===================
+===================
+*/
+#footer {
+	padding:{
+		top: 2.25rem;
+		bottom: 2.25rem;
+	};
+	@include bgc($lcr);
+
+	.tail-info li:not(.name):not(.hotline),
+	.tail-link {
+		font-size: 12px;
+	}
+
+
+
+	//break
+	@include minw(1081px) {
+		.tail-info li:not(.name):not(.hotline),
+		.tail-link {
+			font-family: $eng, $malgun;
+		}
+	}//1081
+}//footer
+
+.tail-container {
+
+}//tail-container
+
+.tail-info {
+	li {
+		margin:{
+			right: .6rem;
+		};
+		@include ib-ctrl;
+
+		&::before {
+			@include pos($rel, $t: -2px);
+			margin:{
+				right: .25rem;
+			};
+			font-size: 12px;
+			@include ib-ctrl;
+		}
+	}
+
+	.hotline {
+		&::before {
+			content: "Tel :";
+		}
+	}
+
+	.fax {
+		&::before {
+			content: "Fax :";
+		}
+	}
+
+	.mail {
+		&::before {
+			content: "E-mail :";
+		}
+	}
+}//tail-info
+
+.tail-copy {
+	margin:{
+		top: .5rem;
+	};
+	font-size: 10px;
+	letter-spacing: .02rem;
+}//tail-copy
+
+.tail-link {
+	margin:{
+		top: 1.5rem;
+	};
+	display: inline-flex;
+
+	a {
+		margin:{
+			left: -1px;
+		};
+		padding: .5rem .75rem;
+		letter-spacing: -.04rem;
+		display: $ib;
+		@include bgc(#fff);
+		border: $bdr;
+
+		&:hover {
+			color: #fff;
+			@include bgc($scr);
+		}
+	}
+
+	.btn-symbio {
+		color: #fff;
+		@include bgc($mcr);
+	}
+}//tail-link
+
+
+
+/*
+===================
+===================
+TAB
+===================
+===================
+*/
+.tabs1,
+.tabs2 {
+	display: flex;
+	justify-content: center;
+
+	li {
+		margin:{
+			right: .5rem;
+			left: .5rem;
+		};
+		padding:{
+			right: 1.5rem;
+			left: 1.5rem;
+		};
+		width: 25%;
+		min-width: 200px;
+		height: 75px;
+		@include inline-ctrl($n, -.04rem, center);
+		display: table;
+		cursor: pointer;
+		@include radius(50px);
+		@include bdr(1px, darken($bcr, 3%));
+
+		&:not(.on) {
+			@include bgc(#fff);
+		}
+	}
+
+	a {
+		@include tc-ctrl;
+	}
+
+	.on {
+		@include font($n, #fff, 400);
+		@include bgc($dgc);
+	}
+
+
+
+	//break
+	@include maxw(1080px) {
+		border-left: $bdr;
+
+		li {
+			margin:{
+				right: auto;
+				left: -1px;
+			};
+			padding:{
+				right: 1.25rem;
+				left: 1.25rem;
+			};
+			min-width: 25%;
+			height: 65px;
+			@include radius(0);
+			border-left: 0;
+		}
+	}//1080
+
+	@include maxw(640px) {
+		li {
+			padding:{
+				right: .75rem;
+				left: .75rem;
+			};
+			height: 55px;
+		}
+	}//960
+}//tabs
+
+
+
+/*
+===================
+===================
+mCSB_dragger
+===================
+===================
+*/
+.mCSB_inside > .mCSB_container {
+	margin:{
+		right: 0;
+	};
+}
+
+.mCSB_scrollTools {
+	width: 4px $imp;
+}
+
+.mCS-light-2.mCSB_scrollTools .mCSB_dragger:hover .mCSB_dragger_bar,
+.mCS-light-2.mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar,
+.mCS-dark-2.mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar,
+.mCSB_scrollTools .mCSB_dragger:active .mCSB_dragger_bar,
+.mCSB_scrollTools .mCSB_dragger.mCSB_dragger_onDrag .mCSB_dragger_bar{
+	@include bgc(rgba($dgc, .35) $imp);
+}
+
+.mCS-light-2.mCSB_scrollTools .mCSB_draggerRail,
+.mCS-dark-2.mCSB_scrollTools .mCSB_draggerRail,
+.mCS-light-2.mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar,
+.mCS-dark-2.mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar {
+	width: 4px $imp;
+}
+
+
+
+/*
+===================
+===================
+Reservation BUTTON
+TO THE TOP BUTTON,
+===================
+===================
+*/
+.reservation-btn,
+.tothe-top {
+	@include pos($fix, $r: 45px, $z: 50);
+	@include same(60px);
+	text-align: center;
+
+	span,
+	i {
+		line-height: 60px;
+		display: block;
+	}
+
+
+
+	//break
+	@include maxw(1080px) {
+		right: 25px;
+		@include same(45px);
+
+		span,
+		i {
+			line-height: 45px;
+		}
+	}//1080
+
+	@include maxw(640px) {
+		right: 15px;
+	}//640
+}//...
+
+.reservation-btn {
+	top: 30px;
+
+	span {
+		@include full;
+		font-size: 0;
+		@include bgi(img, ic_calendar, png);
+		@include bgp(50% 50%);
+		@include bgc($mcr);
+		@include radius(50px);
+		@include box-sdw;
+	}
+
+	.animated.infinite {
+		-webkit-animation-iteration-count: infinite;
+		animation-iteration-count: infinite;
+	}
+
+	.animated.hinge {
+		-webkit-animation-duration: 3s;
+		animation-duration: 3s;
+	}
+
+
+
+	//break
+	@include maxw(1080px) {
+		top: 75px;
+
+		span {
+			@include bgs(29px);
+		}
+	}//1080
+
+	@include maxw(640px) {
+		top: 57px;
+	}//640
+}//reservation-btn
+
+.tothe-top {
+	bottom: 50px;
+	display: none;
+
+	i {
+		@include full;
+		@include font(1.5rem, #fff);
+		@include bgc($dgc);
+		@include radius(50px);
+	}
+
+
+
+	//break
+	@include maxw(1080px) {
+		bottom: 25px;
+
+		i {
+			font-size: 1.25rem;
+		}
+	}//1080
+}//tothe-top
+
+
+
+/*
+===================
+===================
+PAGINATION
+===================
+===================
+*/
+.pagination {
+	padding:{
+		top: 2.5rem;
+	};
+	font-family: $eng, $sans;
+	font-size: 0;
+	text-align: center;
+
+	span,
+	a {
+		text-align: center;
+		@include ib-ctrl(top);
+	}
+
+	a {
+		@include same(32px, true);
+		text-align: center;
+	}
+
+	.prev,
+	.next {
+		a {
+			font-size: .85rem;
+		}
+	}
+
+	.num {
+		margin:{
+			right: .5rem;
+			left: .5rem;
+		};
+
+		a {
+			margin:{
+				right: .25rem;
+				left: .25rem;
+			};
+			font-size: .85rem;
+
+			&:hover,
+			&.current {
+				@include font($n, #fff, 400);
+				@include bgc($dgc);
+				@include radius(3px);
+			}
+		}
+	}
+
+
+
+	//break
+	@include maxw(1080px) {
+		margin:{
+			top: 3.5vw;
+		};
+	}//1080
+
+	@include maxw(480px) {
+		a {
+			@include same(28px, true);
+		}
+
+		.num {
+			a {
+				margin:{
+					right: 1px;
+					left: 1px;
+				};
+				font-size: .75rem;
+			}
+		}
+	}//480
+}//pagination
+
+
+
+/*
+===================
+===================
+MODAL
+===================
+===================
+*/
+.mask {
+	@include pos($fix, $t: 0, $l: 0, $z: 50);
+	@include full;
+	visibility: hidden;
+	opacity: 0;
+	@include bgc(rgba(#000, .8));
+	transition: .7s;
+}
+
+.modal-close {
+	@include pos($abs, $t: -35px, $r: 0, $z: 100);
+	@include same(35px);
+	color: #fff;
+	@include bgc($dcr);
+	cursor: pointer;
+	border: 0;
+
+	&::before {
+		content: "\e9af";
+		font-family: xeicon $imp;
+	}
+}
+
+.modal {
+	@include pos($fix, $t: 50%, $l: 50%, $z: 100);
+	@include wh(320px, 320px);
+	visibility: hidden;
+	opacity: 0;
+	@include bgc(#fff);
+	transition: .5s ease-out;
+	@include translate(-50%, -50%);
+
+	&-container {
+		@include full;
+		overflow: hidden;
+	}
+
+	&-active {
+		visibility: visible;
+		opacity: 1;
+	}
+
+	&-active + & {
+		visibility: visible;
+		opacity: 1;
+		@include translate(-50%, -50%);
+	}
+
+	&-item {
+		/*
+		padding:{
+			top: 1.5rem;
+			right: 1.25rem;
+			bottom: 1.5rem;
+			left: 1rem;
+		};
+		*/
+
+		> div {
+			height: 100%;
+		}
+	}
+
+
+
+	//break
+	@include maxw(1080px) {
+		&-container {
+			overflow-y: visible;
+		}
+	}//1080
+
+	@include maxh(320px) {
+		height: 250px;
+	}//320
+}//modal

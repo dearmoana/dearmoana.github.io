@@ -1,388 +1,160 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-    <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
-  <title>IamEunsil</title>
-  <!--CSS-->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Barlow:300,400,500,700,900&display=swap">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xeicon@2.3.3/xeicon.min.css">
-  <link rel="stylesheet" href="lib/swiper/swiper-bundle.min.css">
-  <link rel="stylesheet" href="lib/lightgallery/lightgallery.css">
-  <link rel="stylesheet" href="css/style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="title" content="Iam Eunsil" id="IamEunsil" />
+    <meta name="description" content="Iam Eunsil" />
+    <meta name="keywords" content="Iam Eunsil" />
+    <meta property="og:site_name" content="IamEunsil" />
+    <meta property="og:title" content="IamEunsil" />
+    <meta property="og:url" content="http://iammoana.dothome.co.kr" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="IamEunsil" />
+    <meta
+      property="og:image"
+      content="http://iammoana.dothome.co.kr/img/about_cover.webp"
+    />
+    <title>IamEunsil</title>
+    <!--CSS-->
+    <link rel="stylesheet" href="fonts/pretendard.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Shrikhand&display=swap"
+    />
+    <link rel="stylesheet" href="fonts/xeicon.min.css" />
+    <link rel="stylesheet" href="lib/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="lib/lightgallery/lightgallery.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/content.css" />
 
-  <!--SCRIPT-->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="js/bundle.min.js"></script>
-</head>
-<body class="pub">
-  <div id="preloader">
-  <div id="loader"></div>
-</div>
-<header id="header">
-  <h1 class="head-logo">
-  <a href="./"><span>i am<br> Eunsil</span></a>
-</h1>
-
-
-  <section class="nav">
-    <h2 class="hidden">Navigation</h2>
-    <button type="button" class="nav-open-btn"><i class="xi-bars"></i></button>
-    <nav class="nav-contents">
-      <h3 class="nav-ttl"><a href="./">i am<br> eunsil</a></h3>
-      <button type="button" class="nav-close-btn"><i class="xi-close-thin"></i></button>
-      <ul class="nav-list">
-        <li class="current"><a href="uiuxdesign.html" title="Home">UI/UX Design</a></li>
-        <li><a href="maintenance.html" title="Portfolio">Maintenance</a></li>
-        <li><a href="skills.html" title="Skills">Look at my skills</a></li>
-        <li><a href="edit.html" title="About">EDIT</a></li>
-        <li><a href="etc.html" title="Contact">ETC</a></li>
-      </ul>
-    </nav>
-  </section>
-</header>
-
-  <!--*portfolio START*-->
-  <main>
-    <section class="contents-head">
-      <div>
-        <h3 class="ttl">Maintenance</h3>
-        <p class="lead">Poster, Banner, Popup</p>
-      </div>
-    </section>
-
-    <div class="swiper-container folio-list">
-      <div id="lightgallery" class="swiper-wrapper">
-        <div class="swiper-slide item" data-src="img/maintenance/34.png" data-sub-html="Style Guide <span>Component</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/34_cover.png">
-            </figure>
-            <div class="caption">Style Guide <span>Component</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/33.png" data-sub-html="디자인 템플릿 <span>CMS</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/33_cover.png">
-            </figure>
-            <div class="caption">디자인 템플릿 <span>CMS</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/32.png" data-sub-html="웹포스터 <span>한국전파진흥협회</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/32_cover.png">
-            </figure>
-            <div class="caption">웹포스터 <span>한국전파진흥협회</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/31.png" data-sub-html="인스타그램 <span>구인 광고 배너</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/31_cover.png">
-            </figure>
-            <div class="caption">인스타그램 <span>구인 광고 배너</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/30.png" data-sub-html="인테리어 소품 쇼핑몰 <span>인스타그램 광고</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/30_cover.png">
-            </figure>
-            <div class="caption">인테리어 소품 쇼핑몰 <span>인스타그램 광고</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/29.png" data-sub-html="인테리어 소품 쇼핑몰 <span>인스타그램 광고</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/29_cover.png">
-            </figure>
-            <div class="caption">인테리어 소품 쇼핑몰 <span>인스타그램 광고</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/28.png" data-sub-html="인테리어 소품 쇼핑몰 <span>인스타그램 광고</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/28_cover.png">
-            </figure>
-            <div class="caption">인테리어 소품 쇼핑몰 <span>인스타그램 광고</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/27.png" data-sub-html="인테리어 소품 쇼핑몰 <span>인스타그램 광고</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/27_cover.png">
-            </figure>
-            <div class="caption">인테리어 소품 쇼핑몰 <span>인스타그램 광고</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/26.png" data-sub-html="뷰티모리 <span>이벤트 페이지</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/26_cover.png">
-            </figure>
-            <div class="caption">뷰티모리 <span>이벤트 페이지</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/25.png" data-sub-html="뷰티모리 <span>이벤트 페이지</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/25_cover.png">
-            </figure>
-            <div class="caption">뷰티모리 <span>이벤트 페이지</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/24.png" data-sub-html="네이버 <span>블로그 스킨</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/24_cover.png">
-            </figure>
-            <div class="caption">네이버 <span>블로그 스킨</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/23.png" data-sub-html="중고차 <span>페이스북 광고 배너</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/23_cover.png">
-            </figure>
-            <div class="caption">중고차 <span>페이스북 광고 배너</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/22.png" data-sub-html="중고차 <span>페이스북 광고 배너</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/22_cover.png">
-            </figure>
-            <div class="caption">중고차 <span>페이스북 광고 배너</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/21.png" data-sub-html="네이버 <span>블로그 스킨</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/21_cover.png">
-            </figure>
-            <div class="caption">네이버 <span>블로그 스킨</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/20.png" data-sub-html="네이버 <span>블로그 스킨</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/20_cover.png">
-            </figure>
-            <div class="caption">네이버 <span>블로그 스킨</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/19.png" data-sub-html="인테리어 소품 쇼핑몰 <span>인스타그램 광고</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/19_cover.png">
-            </figure>
-            <div class="caption">인테리어 소품 쇼핑몰 <span>인스타그램 광고</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/18.png" data-sub-html="인테리어 소품 쇼핑몰 <span>이벤트 페이지</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/18_cover.png">
-            </figure>
-            <div class="caption">인테리어 소품 쇼핑몰 <span>이벤트 페이지</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/17.png" data-sub-html="인테리어 소품 쇼핑몰 <span>이벤트 페이지</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/17_cover.png">
-            </figure>
-            <div class="caption">인테리어 소품 쇼핑몰 <span>이벤트 페이지</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/16.png" data-sub-html="인테리어 소품 쇼핑몰 <span>이벤트 페이지</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/16_cover.png">
-            </figure>
-            <div class="caption">인테리어 소품 쇼핑몰 <span>이벤트 페이지</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/15.png" data-sub-html="미앤아이 압구정 <span>광고 배너</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/15_cover.png">
-            </figure>
-            <div class="caption">미앤아이 압구정 <span>광고 배너</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/14.png" data-sub-html="미앤아이 압구정 <span>광고 배너</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/14_cover.png">
-            </figure>
-            <div class="caption">미앤아이 압구정 <span>광고 배너</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/13.png" data-sub-html="도도코 사운드북 <span>페이스북 광고</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/13_cover.png">
-            </figure>
-            <div class="caption">도도코 사운드북 <span>페이스북 광고</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/12.png" data-sub-html="<span>상세페이지</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/12_cover.png">
-            </figure>
-            <div class="caption"><span>상세페이지</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/11.png" data-sub-html="<span>상세페이지</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/11_cover.png">
-            </figure>
-            <div class="caption"><span>상세페이지</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/10.png" data-sub-html="<span>Web Poster</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/10_cover.png">
-            </figure>
-            <div class="caption"><span>Web Poster</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/09.png" data-sub-html="<span>Web Poster</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/09_cover.png">
-            </figure>
-            <div class="caption"><span>Web Poster</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/08.png" data-sub-html="<span>Web Poster</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/08_cover.png">
-            </figure>
-            <div class="caption"><span>Web Poster</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/07.png" data-sub-html="<span>Web Poster</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/07_cover.png">
-            </figure>
-            <div class="caption"><span>Web Poster</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/06.png" data-sub-html="<span>배너</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/06_cover.png">
-            </figure>
-            <div class="caption"><span>배너</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/05.png" data-sub-html="<span>배너</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/05_cover.png">
-            </figure>
-            <div class="caption"><span>배너</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/04.png" data-sub-html="KT&G <span>배너</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/04_cover.png">
-            </figure>
-            <div class="caption">KT&G <span>배너</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/03.png" data-sub-html="쇼핑몰 <span>프로필 이미지</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/03_cover.png">
-            </figure>
-            <div class="caption">쇼핑몰 <span>프로필 이미지</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/02.png" data-sub-html="쇼핑몰 <span>프로필 이미지</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/02_cover.png">
-            </figure>
-            <div class="caption">쇼핑몰 <span>프로필 이미지</span></div>
-          </a>
-        </div>
-        <div class="swiper-slide item" data-src="img/maintenance/01.png" data-sub-html="쇼핑몰 <span>프로필 이미지</span>">
-          <a href="">
-            <figure>
-              <img src="img/maintenance/01_cover.png">
-            </figure>
-            <div class="caption">쇼핑몰 <span>프로필 이미지</span></div>
-          </a>
-        </div>
-      </div>
-      <div class="swiper-scrollbar"></div>
+    <!--SCRIPT-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/bundle.min.js"></script>
+  </head>
+  <body class="pub">
+    <div id="preloader">
+      <div id="loader"></div>
     </div>
+    <header id="header">
+      <h1 class="head-logo">
+        <a href="./"
+          ><span
+            >i am<br />
+            Eunsil</span
+          ></a
+        >
+      </h1>
 
-    <div class="ps">애정을 담은<br> 작업물만 모았어요 :&#41;</div>
-  </main>
-  <!--//portfolio END-->
-  <footer id="footer">
-  <div class="guide">본 사이트는 ie9를 포함, 하위 버전은 지원하지 않습니다.</div>
-  <div class="copyright">© Copyright iamEunsil 2021.</div>
-</footer>
+      <section class="nav">
+        <h2 class="hidden">Navigation</h2>
+        <button type="button" class="nav-open-btn">
+          <i class="xi-bars"></i>
+        </button>
+        <nav class="nav-contents">
+          <h3 class="nav-ttl">
+            <a href="./"
+              >i am<br />
+              eunsil</a
+            >
+          </h3>
+          <button type="button" class="nav-close-btn">
+            <i class="xi-close-thin"></i>
+          </button>
+          <ul class="nav-list">
+            <li class="current">
+              <a href="uiux.html" title="Home">UI/UX Design</a>
+            </li>
+            <li>
+              <a href="maintenance.html" title="Portfolio">Maintenance</a>
+            </li>
+            <li><a href="skills.html" title="Skills">Look at my skills</a></li>
+            <li><a href="edit.html" title="About">EDIT</a></li>
+            <li><a href="etc.html" title="Contact">ETC</a></li>
+          </ul>
+        </nav>
+      </section>
+    </header>
 
-<script src="lib/swiper/swiper-bundle.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/simple-parallax-js@5.0.2/dist/simpleParallax.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/picturefill/2.3.1/picturefill.min.js"></script>
-<script src="lib/lightgallery/lightgallery-all.min.js"></script>
-<script src="lib/lightgallery/jquery.mousewheel.min.js"></script>
-<script>
-  var swiper = new Swiper('.swiper-container', {
-    slidesPerView: 5,
-    spaceBetween: 30,
-    speed: 400,
-    autoplay: {
-      delay: 2000,
-      disableOnInteraction: false,
-    },
-    //mousewheel: true,
-    centeredSlides: true,
-    scrollbar: {
-      el: '.swiper-scrollbar',
-      draggable: true,
-    },
-    breakpoints: {
-      0: {
-        slidesPerView: 2,
-        spaceBetween: 20
-      },
-      961: {
-        slidesPerView: 4
-      }
-    }
-  });
+    <!--*portfolio START*-->
+    <main>
+      <section class="contents-head">
+        <div>
+          <h3 class="ttl">Maintenance</h3>
+          <p class="lead">
+            Maintenance Design for posters, banners, popups, and newsletters.
+          </p>
+        </div>
+      </section>
 
-  $(document).ready(function() {
-    $("#lightgallery").lightGallery({
-      download: false,
-      fullScreen: false,
-      share: false,
-      flipHorizontal: false,
-      flipVertical: false,
-      rotate: false,
-      thumbnail: false
-    }); 
-  });
-</script>
+      <div class="swiper-container folio-list">
+        <div id="lightgallery" class="swiper-wrapper">
+          <script src="data/maintenance.js"></script>
+          <script src="js/portfolio-gallery.js"></script>
+        </div>
+        <div class="swiper-scrollbar"></div>
+      </div>
+
+      <div class="ps">
+        애정을 담은<br />
+        작업물만 모았어요 :&#41;
+      </div>
+    </main>
+    <!--//portfolio END-->
+    <footer id="footer">
+      <div class="guide">
+        본 사이트는 ie9를 포함, 하위 버전은 지원하지 않습니다.
+      </div>
+      <div class="copyright">© Copyright iamEunsil 2021.</div>
+    </footer>
+
+    <script src="lib/swiper/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/simple-parallax-js@5.0.2/dist/simpleParallax.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/picturefill/2.3.1/picturefill.min.js"></script>
+    <script src="lib/lightgallery/lightgallery-all.min.js"></script>
+    <script src="lib/lightgallery/jquery.mousewheel.min.js"></script>
+    <script>
+      var swiper = new Swiper(".swiper-container", {
+        slidesPerView: 5,
+        spaceBetween: 30,
+        speed: 400,
+        autoplay: {
+          delay: 2000,
+          disableOnInteraction: false,
+        },
+        //mousewheel: true,
+        centeredSlides: true,
+        scrollbar: {
+          el: ".swiper-scrollbar",
+          draggable: true,
+        },
+        breakpoints: {
+          0: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          961: {
+            slidesPerView: 4,
+          },
+        },
+      });
+
+      $(document).ready(function () {
+        $("#lightgallery").lightGallery({
+          download: false,
+          fullScreen: false,
+          share: false,
+          flipHorizontal: false,
+          flipVertical: false,
+          rotate: false,
+          thumbnail: false,
+        });
+      });
+    </script>
   </body>
-  </html>
+</html>

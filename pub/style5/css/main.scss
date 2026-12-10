@@ -1,0 +1,75 @@
+@charset "utf-8";
+@import 'variables';
+
+
+
+/*responsive*/
+@include maxw(1919px) {
+	.mCSB_container {
+		height: 100% $imp;
+	}
+}//1919
+
+
+
+main {
+	@include full;
+	@include bgc($clr1);
+
+	#container,
+	#contents {
+		height: 100%;
+	}
+}//main
+
+
+
+#container {
+
+
+
+	/*responsive*/
+	@include maxh(768px) {
+		min-height: 768px;
+	}//768
+
+	@include maxh(480px) {
+		min-height: 480px;
+	}//480
+}//container
+
+
+
+/*비주얼 영역*/
+.visual {
+	height: 1080px $imp;
+	overflow: hidden;
+
+	.slick-slider {
+		height: 100%;
+
+		div {
+			height: 100%;
+		}
+
+		.slick-slide div div {
+			position: $rel;
+			@include bgs(cover);
+			@include bgp(50% 50%);
+		}
+	}
+
+	.slick-arrow {
+		display: none $imp;
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1919px) {
+		height: 100% $imp;
+	}//1919
+
+	@include maxw(480px) {
+	}//480
+}//visual

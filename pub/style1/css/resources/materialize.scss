@@ -1,0 +1,155 @@
+@charset "utf-8";
+@import '../variables';
+
+
+
+.file-field {
+	position: $rel;
+	display: flex;
+
+	&:nth-of-type(1) ~ .file-field {
+		margin:{
+			top: .3125rem;
+		};
+	}
+
+	.file-path-wrapper {
+		padding:{
+			left: .625rem;
+		};
+		width: 90%;
+		font-size: 12px;
+		@include ib-ctrl(top);
+		overflow: hidden;
+	}
+
+	$file-field-height: 45px;
+
+	input.file-path {
+		@include wh(100%, $file-field-height $imp);
+	}
+
+	.btn {
+		width: 10%;
+		@include ib-ctrl(top);
+		cursor: pointer $imp;
+	}
+
+	.btn,
+	.btn-large {
+		height: $file-field-height;
+		line-height: $file-field-height;
+	}
+
+	span {
+		height: $file-field-height;
+		@include font(12px, #fff, 300);
+		@include inline-ctrl($file-field-height, $n, center);
+		cursor: pointer;
+		display: block;
+		@include bgc(#454545);
+	}
+
+	input {
+		font-size: 12px $imp;
+	}
+
+	input[type=file] {
+		@include pos($abs, 0, 0, 0, 0);
+		margin: 0;
+		padding: 0;
+		width: 100%;
+		cursor: pointer;
+		opacity: 0;
+		filter: alpha(opacity=0);
+	}
+
+	.input-field {
+		position: $rel;
+
+		label {
+			@include pos($abs, $t: .8rem, $l: .75rem);
+			font-size: 12px;
+			cursor: text;
+			-webkit-transition: .2s ease-out;
+			-moz-transition: .2s ease-out;
+			-o-transition: .2s ease-out;
+			-ms-transition: .2s ease-out;
+			transition: .2s ease-out;
+
+			&.active {
+				font-size: .8rem;
+				-webkit-transform: translateY(-140%);
+				-moz-transform: translateY(-140%);
+				-ms-transform: translateY(-140%);
+				-o-transform: translateY(-140%);
+				transform: translateY(-140%);
+			}
+		}
+
+		.prefix {
+			position: $abs;
+			width: 3rem;
+			font-size: 2rem;
+			-webkit-transition: color .2s;
+			-moz-transition: color .2s;
+			-o-transition: color .2s;
+			-ms-transition: color .2s;
+			transition: color .2s;
+
+			&.active {
+				color: #222;
+			}
+		}
+
+		.prefix ~ input,
+		.prefix ~ textarea {
+			margin:{
+				left: 3rem;
+			};
+			width: 92%;
+			width: calc(100% - 3rem);
+		}
+
+		.prefix ~ textarea {
+			padding:{
+				top: .8rem;
+			};
+		}
+
+		.prefix ~ label {
+			margin:{
+				left: 3rem;
+			};
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(992px) {
+		.input-field .prefix ~ input {
+			width: 86%;
+			width: calc(100% - 3rem);
+		}
+	}//992
+
+	@include maxw(768px) {
+		.file-path-wrapper {
+			width: 80%;
+		}
+
+		.btn {
+			width: 20%;
+		}
+	}//768
+
+	@include maxw(600px) {
+		.input-field{
+			.prefix ~ input {
+				width: 80%;
+				width: calc(100% - 3rem);
+			}
+		}
+	}//600
+}//file-field

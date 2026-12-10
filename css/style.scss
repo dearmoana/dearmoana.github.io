@@ -1,0 +1,1251 @@
+@import "variables";
+
+// main {
+//   width: 100%;
+//   overflow-x: hidden;
+// }
+
+/*
+===================
+===================
+INDEX
+===================
+===================
+*/
+.idx {
+  .head-logo {
+    top: -100%;
+    opacity: 0;
+
+    &.logo-ctrl {
+      top: 0;
+      opacity: 1;
+    }
+  }
+
+  .section:not(.portfolio),
+  .section.portfolio .section-head,
+  #footer {
+    padding: {
+      right: $side-space - 110px;
+      left: $side-space;
+    }
+  }
+
+  .section:not(.intro):not(.contact) {
+    .section-head {
+      .ttl {
+        color: $scr;
+      }
+    }
+  }
+
+  .section:not(.intro) {
+    margin: {
+      top: $contents-space;
+    }
+
+    .section-head {
+      margin: {
+        bottom: 3rem;
+      }
+
+      &::before {
+        content: "";
+        margin: {
+          bottom: 1.5rem;
+        }
+        @include wh(1px, 4rem);
+        display: block;
+        @include bgc($cr);
+      }
+
+      .ttl {
+        font-size: 2rem;
+        font-family: $shri;
+        line-height: 1.15;
+      }
+
+      .lead {
+        margin: {
+          top: 0.75rem;
+        }
+        @include fwsh(300, 0.8rem, 1.85);
+      }
+    }
+  }
+
+  .underline {
+    position: $rel;
+
+    &::after {
+      content: "";
+      @include pst($abs, $b: -4px, $l: 50%, $z: -1);
+      @include wh(100%, 2px);
+      @include bgc($cr);
+      transform: translateX(-50%);
+    }
+  }
+
+  .folio-list {
+    .img-item {
+      height: 16vw;
+    }
+  }
+
+  #footer {
+    text-align: right;
+  }
+
+  //break
+  @include maxw(1180px) {
+    .folio-list {
+      .img-item {
+        height: 18vw;
+      }
+    }
+  } //1180
+
+  @include maxw(1080px) {
+    .section:not(.portfolio),
+    .section.portfolio .section-head,
+    #footer {
+      padding: {
+        right: $side-space - 130px;
+        left: $side-space - 80px;
+      }
+    }
+
+    .section:not(.intro) {
+      margin: {
+        top: $contents-space - 30;
+      }
+    }
+  } //1080
+
+  @include maxw(960px) {
+    .folio-list {
+      .img-item {
+        height: 30vw;
+      }
+    }
+  } //960
+
+  @include maxw(768px) {
+    .section:not(.portfolio),
+    .section.portfolio .section-head,
+    #footer {
+      padding: {
+        right: $side-space - 190px;
+        left: $side-space - 105px;
+      }
+    }
+
+    .section:not(.intro) {
+      margin: {
+        top: $contents-space - 50;
+      }
+
+      .section-head {
+        &::before {
+          height: 2.5rem;
+        }
+
+        .ttl {
+          font-size: 1.75rem;
+        }
+      }
+    }
+  } //768
+
+  @include maxw(480px) {
+    .section:not(.portfolio),
+    .section.portfolio .section-head {
+      padding: {
+        right: $side-space - 200px;
+        left: $side-space - 125px;
+      }
+    }
+
+    #footer {
+      padding: {
+        right: $side-space - 200px;
+        left: 20px;
+      }
+    }
+
+    .section:not(.intro) {
+      .section-head {
+        .ttl {
+          font-size: 1.5rem;
+        }
+
+        .lead {
+          br {
+            display: none;
+          }
+        }
+      }
+    }
+
+    .folio-list {
+      margin: {
+        right: -60px;
+        left: -60px;
+      }
+
+      .img-item {
+        height: 40vw;
+      }
+    }
+  } //480
+
+  @include maxw(360px) {
+    .section:not(.portfolio),
+    .section.portfolio .section-head,
+    #footer {
+      padding: {
+        left: $side-space - 145px;
+      }
+    }
+  } //360
+}
+
+/*
+===================
+===================
+intro
+===================
+===================
+*/
+.intro {
+  padding: {
+    top: 10rem;
+    bottom: 1.5rem;
+  }
+
+  .section-head,
+  .iam {
+    @include fsh(9rem, 1);
+    font-family: $shri;
+    color: $mcr;
+    letter-spacing: 0.25rem;
+    white-space: nowrap;
+    transition: 0.15s;
+
+    &:hover {
+      color: rgba($mcr, 0);
+      -webkit-text-stroke-width: 1px;
+      -webkit-text-stroke-color: rgba($mcr, 1);
+    }
+  }
+
+  .letter {
+    margin: {
+      top: 0.75rem;
+    }
+    @include fwsh(300, 0.8rem, 1.85);
+    @include spc(-0.06rem, 0.1rem);
+
+    span {
+      margin: {
+        bottom: 0.5rem;
+      }
+      font-size: 1.75rem;
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -0.1rem;
+      display: $ib;
+
+      em {
+        font-family: inherit;
+        font-weight: 800;
+        letter-spacing: 0;
+      }
+    }
+  }
+
+  //break
+  @include maxw(1680px) {
+    .section-head,
+    .iam {
+      font-size: 8.5rem;
+    }
+  } //1680
+
+  @include maxw(1480px) {
+    .section-head,
+    .iam {
+      font-size: 7.5rem;
+    }
+  } //1480
+
+  @include maxw(1280px) {
+    .section-head,
+    .iam {
+      font-size: 6rem;
+    }
+  } //1280
+
+  @include maxw(1080px) {
+    padding: {
+      top: 6.5rem;
+    }
+
+    .section-head,
+    .iam {
+      font-size: 10vw;
+    }
+  } //1080
+
+  @include maxw(768px) {
+    .section-head,
+    .iam {
+      letter-spacing: 0.05rem;
+    }
+
+    .letter {
+      br {
+        &:nth-of-type(1) ~ br {
+          display: none;
+        }
+      }
+    }
+  } //768
+
+  @include maxw(480px) {
+    padding: {
+      top: 4rem;
+    }
+
+    .section-head,
+    .iam {
+      font-size: 9vw;
+    }
+  } //480
+}
+
+/*
+===================
+===================
+portfolio
+===================
+===================
+*/
+.folio-list {
+  margin: {
+    top: -2.5rem;
+    bottom: -3rem;
+  }
+  padding: {
+    top: 2.5rem;
+    bottom: 3rem;
+  }
+
+  .item {
+    margin: {
+      bottom: 1.5rem;
+    }
+    overflow: hidden;
+    @include bgc($lcr);
+    border-radius: 15px;
+    box-shadow:
+      15px 15px 50px #dadbde,
+      -15px -15px 50px #fff;
+    transition: 0.3s;
+
+    a {
+      padding: {
+        top: 2rem;
+        right: 2rem;
+        bottom: 2.5rem;
+        left: 2rem;
+      }
+      display: block;
+      @include bgc(#fff);
+    }
+  }
+
+  .img-item {
+    img {
+      @include full;
+      object-fit: cover;
+      display: block;
+      border: 1px solid #f6f6f6;
+    }
+  }
+
+  .txt-item {
+    margin: {
+      top: 1.5rem;
+    }
+
+    > strong,
+    > span {
+      display: block;
+    }
+
+    > strong {
+      @include fsc(0.9rem, $cr);
+      letter-spacing: 0.15rem;
+      text-transform: uppercase;
+    }
+
+    > span {
+      margin: {
+        top: 0.5rem;
+      }
+      min-height: 30px;
+      font-size: 0.8rem;
+    }
+  }
+
+  //break
+  @include maxw(1280px) {
+    .item {
+      a {
+        padding: {
+          top: 1.5rem;
+          right: 1.5rem;
+          bottom: 2rem;
+          left: 1.5rem;
+        }
+      }
+    }
+  } //1280
+}
+
+/*
+===================
+===================
+what i do
+===================
+===================
+*/
+$whatido-use: 4rem;
+.whatido {
+  .list {
+    margin: {
+      right: -15px;
+      left: -15px;
+    }
+    max-width: 1000px;
+    display: flex;
+    flex-flow: row wrap;
+
+    &:nth-of-type(1) ~ .list {
+      margin: {
+        top: 1.5rem;
+      }
+    }
+  }
+
+  dt,
+  .item {
+    margin: {
+      right: 15px;
+      left: 15px;
+    }
+  }
+
+  dt {
+    margin: {
+      bottom: 1.25rem;
+    }
+    width: 100%;
+    color: $blue;
+
+    &::before {
+      content: "-";
+      margin: {
+        right: 0.5rem;
+      }
+    }
+  }
+
+  .item {
+    margin: {
+      bottom: 1.5rem;
+    }
+    min-width: calc(33.333333% - 30px);
+    height: $whatido-use;
+    border-radius: 50px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+
+    &:hover {
+      > span {
+        color: $blue;
+      }
+    }
+
+    > span {
+      padding: {
+        right: 2.5rem;
+        left: 2.5rem;
+      }
+      @include fws(600, 0.9rem);
+      line-height: $whatido-use;
+      color: $cr;
+      letter-spacing: 0.06rem;
+      text-transform: uppercase;
+      display: block;
+    }
+
+    i {
+      @include pst($rel, $t: -2px);
+      margin: {
+        right: 0.5rem;
+      }
+      @include ib-ctrl;
+
+      &.xi-code {
+        font-size: 2.25rem;
+      }
+
+      &:not(.xi-code) {
+        font-size: 2rem;
+      }
+
+      &.xi-figma {
+        width: 24px;
+        height: 28px;
+        background-image: url(../img/ico_file_figma.svg);
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: 50% 50%;
+      }
+    }
+  }
+
+  //break
+  @include maxw(1280px) {
+    .item {
+      > span {
+        padding: {
+          right: 2rem;
+          left: 2rem;
+        }
+      }
+    }
+  } //1280
+
+  @include maxw(768px) {
+    .list {
+      margin: {
+        right: -10px;
+        left: -10px;
+      }
+
+      &:nth-of-type(1) ~ .list {
+        margin: {
+          top: 1rem;
+        }
+      }
+    }
+
+    dt,
+    .item {
+      margin: {
+        right: 10px;
+        left: 10px;
+      }
+    }
+
+    dt {
+      margin: {
+        bottom: 1rem;
+      }
+    }
+
+    .item {
+      margin: {
+        bottom: 1rem;
+      }
+      min-width: calc(33.333333% - 20px);
+      height: $whatido-use - 0.5rem;
+
+      > span {
+        padding: {
+          right: 1.5rem;
+          left: 1.5rem;
+        }
+        font-size: 0.75rem;
+        line-height: $whatido-use - 0.5rem;
+      }
+
+      i {
+        &.xi-code {
+          font-size: 1.75rem;
+        }
+
+        &:not(.xi-code) {
+          font-size: 1.5rem;
+        }
+
+        &.xi-figma {
+          width: 17px;
+          height: 21px;
+        }
+      }
+    }
+  } //768
+
+  @include maxw(480px) {
+    .list {
+      margin: {
+        right: -5px;
+        left: -5px;
+      }
+    }
+
+    dt,
+    .item {
+      margin: {
+        right: 5px;
+        left: 5px;
+      }
+    }
+
+    .item {
+      min-width: calc(33.333333% - 10px);
+      height: $whatido-use - 1rem;
+
+      > span {
+        line-height: $whatido-use - 1rem;
+      }
+
+      i {
+        &.xi-code {
+          font-size: 1.25rem;
+        }
+
+        &:not(.xi-code) {
+          font-size: 1rem;
+        }
+
+        &.xi-figma {
+          width: 10px;
+          height: 13px;
+        }
+      }
+    }
+  } //480
+
+  @include maxw(360px) {
+    .item {
+      height: $whatido-use - 1.5rem;
+
+      > span {
+        line-height: $whatido-use - 1.5rem;
+      }
+    }
+  } //360
+}
+
+/*
+===================
+===================
+about
+===================
+===================
+*/
+.about {
+  padding: {
+    top: 3rem;
+  }
+
+  .contents-top {
+    display: flex;
+    justify-content: space-between;
+    flex-flow: row wrap;
+  }
+
+  .about-ttl {
+    @include fwsh(800, 6.5rem, 1);
+    text-transform: uppercase;
+
+    i {
+      @include pst($rel, $t: 10px);
+      margin: {
+        right: -0.5rem;
+        left: -0.5rem;
+      }
+    }
+  }
+
+  .about-cover figcaption,
+  .images span {
+    @include pst($abs, $l: -65px, $z: 10);
+    padding: {
+      right: 1.5rem;
+      left: 1.5rem;
+    }
+    height: 25px;
+    @include fwshc(300, 12px, 25px, #fff);
+    letter-spacing: 0.1rem;
+    @include bgc(#000);
+  }
+
+  .about-cover {
+    position: $rel;
+    max-width: 560px;
+
+    &::after {
+      content: "";
+      @include pst($abs, $t: 0, $l: 0, $z: 5);
+      @include full;
+      @include bgc(rgba(0, 0, 0, 0.15));
+    }
+
+    img {
+      @include full;
+      object-fit: cover;
+      display: block;
+    }
+
+    figcaption {
+      bottom: 5rem;
+    }
+  }
+
+  .list {
+    margin: {
+      top: -5rem;
+    }
+    max-width: 1000px;
+  }
+
+  .list-item {
+    &:nth-child(even) {
+      margin: {
+        top: -6.5rem;
+      }
+      @include fix-after;
+
+      > div {
+        float: right;
+      }
+    }
+
+    > div {
+      max-width: 350px;
+    }
+  }
+
+  .lab {
+    margin: {
+      bottom: 1.25rem;
+    }
+    font-family: $shri;
+    @include fshc(1.25rem, 1.15, $cr);
+    display: block;
+  }
+
+  .content {
+    @include fwsh(300, 0.85rem, 1.85);
+    @include spc(-0.06rem, 0.15rem);
+    //text-align: justify;
+    word-break: keep-all;
+
+    span {
+      margin: {
+        top: 1rem;
+      }
+      font-weight: 600;
+      word-break: keep-all;
+      display: block;
+    }
+
+    em {
+      letter-spacing: 0;
+    }
+  }
+
+  .images {
+    position: $rel;
+    margin: {
+      top: 1.5rem;
+    }
+    font-size: 0;
+    display: block;
+
+    img {
+      width: 50%;
+    }
+
+    span {
+      bottom: 2.5rem;
+      animation: updown 0.5s ease-in-out infinite alternate;
+    }
+  }
+
+  //break
+  @include maxw(1680px) {
+    .about-ttl {
+      font-size: 5.5rem;
+    }
+
+    .about-cover {
+      max-width: 480px;
+    }
+  } //1680
+
+  @include maxw(1480px) {
+    .about-ttl {
+      font-size: 4.75rem;
+
+      i {
+        top: 8px;
+      }
+    }
+
+    .about-cover {
+      max-width: 400px;
+    }
+  } //1480
+
+  @include maxw(1280px) {
+    .about-ttl {
+      font-size: 4.5rem;
+
+      i {
+        top: 5px;
+      }
+    }
+
+    .about-cover {
+      max-width: 350px;
+    }
+  } //1280
+
+  @include maxw(1180px) {
+    .about-ttl {
+      font-size: 4rem;
+
+      i {
+        margin: {
+          right: -0.35rem;
+          left: -0.35rem;
+        }
+      }
+    }
+
+    .about-cover {
+      max-width: 300px;
+    }
+
+    .list-item {
+      > div {
+        max-width: 320px;
+      }
+    }
+  } //1180
+
+  @include maxw(1080px) {
+    .about-ttl {
+      font-size: 6vw;
+
+      i {
+        margin: {
+          right: -0.25rem;
+          left: -0.25rem;
+        }
+      }
+    }
+
+    .about-cover figcaption {
+      bottom: 2.5rem;
+    }
+
+    .about-cover {
+      max-width: 30vw;
+    }
+  } //1080
+
+  @include maxw(960px) {
+    .list-item {
+      > div {
+        max-width: 32.5vw;
+      }
+    }
+  } //960
+
+  @include maxw(768px) {
+    .about-ttl {
+      i {
+        margin: {
+          right: -0.15rem;
+          left: -0.15rem;
+        }
+        top: 2px;
+      }
+    }
+
+    .about-cover figcaption,
+    .images span {
+      left: -45px;
+      padding: {
+        right: 1.25rem;
+        left: 1.25rem;
+      }
+      height: 20px;
+      @include fsh(10px, 20px);
+    }
+
+    .about-cover {
+      max-width: 27.5vw;
+
+      figcaption {
+        bottom: 2rem;
+      }
+    }
+
+    .list {
+      margin: {
+        top: -7.5vw;
+      }
+    }
+
+    .list-item {
+      &:nth-child(even) {
+        margin: {
+          top: -8rem;
+        }
+      }
+    }
+
+    .images {
+      span {
+        bottom: 1.5rem;
+      }
+    }
+  } //768
+
+  @include maxw(640px) {
+    .list {
+      margin: {
+        top: -11vw;
+      }
+    }
+
+    .list-item {
+      margin: {
+        top: 2.5rem $imp;
+      }
+
+      &:nth-child(even) {
+        margin: {
+          top: auto;
+        }
+      }
+
+      > div {
+        max-width: 100%;
+      }
+    }
+
+    .lab {
+      margin: {
+        bottom: 5px;
+      }
+    }
+  } //640
+
+  @include maxw(480px) {
+    .about-cover {
+      figcaption {
+        bottom: 1.5rem;
+      }
+    }
+
+    .content {
+      text-align: left;
+    }
+  } //480
+
+  @include maxw(360px) {
+    .about-ttl,
+    .about-cover,
+    .list-item > div {
+      width: 100%;
+    }
+
+    .about-cover,
+    .list-item > div {
+      max-width: 200px;
+    }
+
+    .about-ttl {
+      font-size: 1.5rem;
+    }
+
+    .about-cover {
+      margin: {
+        top: 15px;
+      }
+    }
+
+    .list {
+      margin: {
+        top: 0;
+      }
+    }
+
+    .list-item {
+      &:nth-child(even) {
+        > div {
+          float: none;
+        }
+      }
+    }
+  } //360
+}
+
+@keyframes updown {
+  0% {
+    margin: {
+      left: 10px;
+    }
+  }
+
+  100% {
+    margin: {
+      left: 0;
+    }
+  }
+}
+
+/*
+===================
+===================
+contact
+===================
+===================
+*/
+.contact {
+  margin: {
+    top: $contents-space + 50;
+  }
+  padding: {
+    top: $contents-space;
+    bottom: $contents-space;
+  }
+
+  .info {
+    letter-spacing: 0.1rem;
+    display: flex;
+    align-items: center;
+    flex-flow: row wrap;
+
+    li {
+      display: table;
+
+      &:nth-of-type(1) ~ li {
+        margin: {
+          left: 1.5rem;
+        }
+      }
+
+      > div {
+        padding: {
+          right: 2.5rem;
+          left: 2.5rem;
+        }
+        height: 80px;
+        line-height: 1.25;
+        @include tc-ctrl;
+        @include bgc(#fff);
+        border: 1px solid #ccc;
+        border-radius: 6px;
+      }
+    }
+  }
+
+  .lab {
+    @include fwsh(600, 12px, 1);
+    text-transform: uppercase;
+  }
+
+  .content {
+    @include fwsh(300, 0.75rem, 1);
+  }
+
+  .ps {
+    margin: {
+      top: 5rem;
+    }
+    @include fwsc(300, 1.8rem, lighten($cr, 5%));
+    @include spc(-0.15rem, 0.15rem);
+    white-space: nowrap;
+
+    p {
+      &::before,
+      &::after {
+        @include ib-ctrl;
+      }
+
+      &::before {
+        content: "\275D";
+        margin: {
+          right: 0.5rem;
+        }
+        font-size: 2.5rem;
+      }
+
+      &::after {
+        content: "\275E";
+        @include pst($rel, $t: -5px);
+        margin: {
+          left: 0.25rem;
+        }
+      }
+    }
+  }
+
+  //break
+  @include maxw(1480px) {
+    .info {
+      li {
+        width: 27%;
+
+        &:nth-of-type(1) ~ li {
+          margin: {
+            left: 1.5rem;
+          }
+        }
+
+        > div {
+          padding: {
+            right: 2rem;
+            left: 2rem;
+          }
+        }
+      }
+    }
+
+    .lab,
+    .content {
+      display: block;
+    }
+
+    .lab {
+      margin: {
+        bottom: 10px;
+      }
+    }
+  } //1480
+
+  @include maxw(1080px) {
+    .info {
+      width: 310px;
+
+      li {
+        width: 100%;
+
+        &:nth-of-type(1) ~ li {
+          margin: {
+            top: 1rem;
+            left: 0;
+          }
+        }
+
+        > div {
+          padding: {
+            right: 1.5rem;
+            left: 1.5rem;
+          }
+          height: 70px;
+        }
+      }
+    }
+
+    .lab,
+    .content {
+      display: inline;
+    }
+
+    .ps {
+      font-size: 1.5rem;
+      letter-spacing: -0.1rem;
+
+      p {
+        &::before {
+          font-size: 2.2rem;
+        }
+      }
+    }
+  } //1080
+
+  @include maxw(768px) {
+    padding: {
+      top: 2.5rem;
+      bottom: 2.5rem;
+    }
+  } //768
+
+  @include maxw(480px) {
+    padding: {
+      top: 2rem;
+      bottom: 2rem;
+    }
+
+    .info {
+      width: 225px;
+      letter-spacing: 0.05rem;
+
+      li {
+        > div {
+          height: 65px;
+        }
+      }
+    }
+
+    .lab,
+    .content {
+      display: block;
+    }
+
+    .lab {
+      margin: {
+        bottom: 5px;
+      }
+    }
+
+    .ps {
+      font-size: 1.25rem;
+
+      p {
+        &::before {
+          margin: {
+            right: 0.25rem;
+          }
+          font-size: 1.75rem;
+        }
+
+        &::after {
+          margin: {
+            left: 0.1rem;
+          }
+        }
+      }
+    }
+  } //480
+
+  @include maxw(360px) {
+    .info {
+      width: 200px;
+      letter-spacing: 0;
+
+      li {
+        > div {
+          padding: {
+            right: 1rem;
+            left: 1rem;
+          }
+        }
+      }
+    }
+  } //360
+}

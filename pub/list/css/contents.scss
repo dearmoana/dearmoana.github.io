@@ -1,0 +1,395 @@
+@charset "utf-8";
+@import 'variables';
+
+
+
+main {
+	min-height: 768px;
+}//main
+
+
+
+/*
+===================
+===================
+COMMON
+===================
+===================
+*/
+
+
+
+
+
+/*
+===================
+===================
+Privacy, terms, email-collect
+===================
+===================
+*/
+.privacy,
+.terms,
+.email-collect {
+	.visual {
+		@include bgi(img/etc, visual, jpg);
+	}
+
+	.ic {
+		margin:{
+			bottom: 1.5rem;
+		};
+
+		i {
+			font-size: 2.5rem;
+		}
+	}
+
+	#contents {
+		@include center(1000px);
+		font-weight: 300;
+	}
+
+	h3 {
+		font-size: 1.25rem;
+
+		span {
+			position: $rel;
+			display: $ib;
+
+			&::after {
+				content: "";
+				@include pos($abs, $b: -5px, $l: 0);
+				@include wh(100%, 3px);
+				@include bgc($dgc);
+			}
+		}
+	}
+
+	a {
+		span {
+			&::after {
+				content: "\e980";
+				@include pos($rel, $t: 1px);
+				margin:{
+					left: 3px;
+				};
+				font-family: xeicon $imp;
+				font-size: .7rem;
+			}
+		}
+	}
+
+	.top-contents {
+		margin:{
+			top: 1.75rem;
+		};
+
+		p {
+			font-size: .8rem;
+			line-height: 1.75;
+
+			&:nth-of-type(1) ~ p {
+				margin:{
+					top: 1.75rem;
+				};
+			}
+		}
+	}
+
+	.rules-date {
+		padding: 1rem 1.5rem;
+		@include font(.7rem, $tcr);
+		@include inline-ctrl(1.65, $n, right);
+		@include bgc($lcr);
+	}
+
+	dl {
+		margin:{
+			top: 3rem;
+		};
+		@include bdr1(top, 2px, darken($bcr, 50%));
+	}
+
+	.accor-etc-title,
+	.accor-etc-content {
+		padding:{
+			right: 1.75rem;
+			left: 1.75rem;
+		};
+	}
+
+	.accor-etc-title {
+		@include wh(100%, 60px);
+		display: table;
+		cursor: pointer;
+		@include bdr1(bottom, 1px, $bcr);
+
+		&::after {
+			width: 10%;
+			font-family: xeicon $imp;
+			font-size: .65rem;
+			text-align: right;
+			@include tc-ctrl;
+			@include tra(all, .3s, ease);
+		}
+
+		span {
+			padding:{
+				left: 1.25rem;
+			};
+			width: 90%;
+			font-size: .8rem;
+			text-indent: -22px;
+			line-height: 1.45;
+			@include tc-ctrl;
+		}
+
+		&:not(.active) {
+			&::after {
+				content: "\e936";
+			}
+		}
+
+		&.active {
+			color: $scr;
+
+			&::after {
+				content: "\e930";
+			}
+		}
+	}
+
+	.accor-etc-content {
+		border-bottom: $bdr;
+		@include fix-after;
+	}
+
+	.content {
+		padding:{
+			top: 2.25rem;
+			bottom: 2.25rem;
+		};
+		@include font(.7rem, $n, 300);
+		line-height: 1.65;
+	}
+
+	.main {
+		font-weight: 500;
+
+		& ~ .main,
+		& ~ p.sub,
+		& ~ [class*=list] {
+			margin:{
+				top: 1rem;
+			};
+		}
+	}
+
+	.sub {
+		font-weight: 400;
+
+		& ~ [class*=list] {
+			padding:{
+				left: .8rem;
+			};
+		}
+	}
+
+	[class*="-list"] {
+		> li {
+			&:nth-of-type(1) ~ li {
+				margin:{
+					top: 1rem;
+				};
+			}
+		}
+	}
+
+	.add-indent {
+		padding:{
+			left: .8rem;
+		};
+
+		> li {
+			text-indent: -0.8rem;
+		}
+	}
+
+	.dash-list {
+		padding:{
+			left: .5rem;
+		};
+
+		> li {
+			text-indent: -10px;
+		}
+
+		> li {
+			&:nth-of-type(1) ~ li {
+				margin:{
+					top: .25rem;
+				};
+			}
+
+			&::before {
+				content: "";
+				margin:{
+					right: .25rem;
+				};
+				@include wh(5px, 1px);
+				@include ib-ctrl;
+				@include bgc(lighten($dgc, 50%));
+			}
+		}
+
+		&.main {
+			&:nth-of-type(1) ~ li {
+				margin:{
+					top: 1rem;
+				};
+			}
+		}
+	}
+
+	p.main {
+		&:nth-of-type(1) ~ p.main {
+			margin:{
+				top: 1.5rem;
+			};
+		}
+	}
+
+	p.sub {
+		font-weight: 400;
+
+		& ~ .sub {
+			margin:{
+				top: .4rem;
+			};
+			color: $tcr;
+		}
+	}
+
+	.rule-contents {
+		margin:{
+			top: .75rem;
+		};
+	}
+
+	.btn-item {
+		margin:{
+			top: 2.5rem;
+		};
+		text-align: center;
+
+		p {
+			margin:{
+				bottom: 2.5rem;
+			};
+			line-height: 1.65;
+		}
+
+		a {
+			padding:{
+				right: 1.25rem;
+				left: 1.25rem;
+			};
+			@include wh(150px, 50px);
+			line-height: 50px;
+			display: $ib;
+			@include bdr(1px, darken($bcr, 20%));
+		}
+	}
+
+
+
+	//break
+	@include maxw(1080px) {
+		.top-contents {
+			p {
+				font-size: .75rem;
+			}
+		}
+	}//1080
+
+	@include maxw(768px) {
+		h3 {
+			font-size: 1rem;
+		}
+
+		.top-contents {
+			p {
+				font-size: 14px;
+
+				&:nth-of-type(1) ~ p {
+					margin:{
+						top: 1rem;
+					};
+				}
+			}
+		}
+
+		dl {
+			margin:{
+				top: 2.5rem;
+			};
+		}
+
+		.rules-date {
+			font-size: 13px;
+		}
+
+		.accor-etc-title,
+		.accor-etc-content {
+			padding:{
+				right: 1.25rem;
+				left: 1.25rem;
+			};
+		}
+
+		.accor-etc-title {
+			height: 55px;
+
+			span {
+				font-size: 14px;
+			}
+		}
+
+		.content {
+			font-size: 12px;
+
+			ul {
+				margin:{
+					top: .75rem;
+					bottom: .75rem;
+				};
+			}
+		}
+
+		.btn-item {
+
+			p {
+				margin:{
+					bottom: 1.25rem;
+				};
+			}
+		}
+
+		.accor-etc-title {
+			span {
+				font-size: 13px;
+			}
+		}
+	}//768
+
+	@include maxw(480px) {
+		.accor-etc-title,
+		.accor-etc-content {
+			padding:{
+				right: .5rem;
+				left: .5rem;
+			};
+		}
+	}//480
+}//...

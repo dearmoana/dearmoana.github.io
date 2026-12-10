@@ -1,0 +1,90 @@
+@import 'variables';
+
+
+
+/*PUBLISHING PAGE*/
+.SCSS {
+  @include bgc($dcr);
+
+  h1 {
+    margin: 2.5rem auto;
+    color: #fff;
+    text-align: center;
+
+    strong {
+      @include font(.85rem, $n, 400);
+    }
+
+    span {
+      font-size: .65rem;
+      display: block;
+    }
+  }
+
+  h2 {
+    margin:{
+      bottom: 1.5rem;
+    };
+  }
+
+  main {
+    margin: 2.5rem auto;
+    padding:{
+      right: 2.5rem;
+      left: 2.5rem;
+    };
+    max-width: $width - 200;
+    @include fix-after;
+  }
+
+  code {
+    font-size: .7rem;
+  }
+
+  .item {
+    padding: 2.5rem;
+    width: 48.5%;
+    @include inline-ctrl(1.15, .025rem);
+    float: left;
+    @include bgc(#fff);
+
+    &:nth-of-type(1) ~ .item {
+      margin:{
+        left: 3%;
+      };
+    }
+  }
+
+  /*BREAK*/
+  @include maxw(960px) {
+    code {
+        white-space: pre-wrap;
+    }
+
+    .item {
+      padding: 4.5rem;
+      width: 100%;
+      float: none;
+
+      &:nth-of-type(1) ~ .item {
+        margin:{
+          top: 3rem;
+          left: auto;
+        };
+      }
+    }
+  }//960
+
+  @include maxw(480px) {
+    main {
+      padding:{
+        right: .75rem;
+        left: .75rem;
+      };
+    }
+
+    .item {
+      padding: 2.5rem;
+    }
+  }//480
+}//SCSS

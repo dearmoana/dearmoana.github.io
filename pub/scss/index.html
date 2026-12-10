@@ -1,0 +1,519 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<title>IamEunsil</title>
+	<meta name="description" content="">
+	<meta name="author" content="">
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+	<link href="../favicon.ico" type="image/x-icon" rel="shortcut icon">
+	<link href="../favicon.ico" type="image/x-icon" rel="icon">
+
+	<link href="../shared/barlow.css" rel="stylesheet">
+	<link href="../../fonts/xeicon.min.css" rel="stylesheet">
+	<link href="css/normalize.css" rel="stylesheet">
+	<link href="css/common.css" rel="stylesheet">
+	<link href="css/contents.css" rel="stylesheet">
+
+	<!--[if lt IE 9]>
+	<script src="//oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+	<script src="//cdnjs.cloudflare.com/ajax/libs/selectivizr/1.0.2/selectivizr-min.js"></script>
+	<script src="//oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+</head>
+
+
+<body id="top" class="SCSS">
+	<main>
+		<h1>scss Variables / SCSS<span>by. iamEunsil</span></h1>
+
+		<article class="item">
+			<h2>Variables (SCSS)</h2>
+<pre><code>
+@mixin target-elem($order, $position: from-start) {
+  @if $order == odd or $order == even {
+    // odd, even은 무조건 from-start로 처리
+    &:nth-of-type(#{$order}) {
+      @content;
+    }
+  } @else if $position == from-start {
+    &:nth-of-type(#{$order}) {
+      @content;
+    }
+  } @else if $position == from-end {
+    &:nth-last-of-type(#{$order}) {
+      @content;
+    }
+  } @else {
+    @warn "Invalid parameters: order must be a number, 'odd', or 'even'. Position must be 'from-start' or 'from-end'.";
+  }
+}
+
+//layout
+@mixin margin-padding($margin, $padding) {
+  $margin-values: ();
+  $padding-values: ();
+
+  @each $val in $margin {
+    @if type-of($val) == "number" {
+      @if $val == 0 {
+        $margin-values: append($margin-values, 0, space);
+      } @else {
+        $margin-values: append($margin-values, $val + px, space);
+      }
+    } @else {
+      $margin-values: append($margin-values, $val, space);
+    }
+  }
+
+  @each $val in $padding {
+    @if type-of($val) == "number" {
+      @if $val == 0 {
+        $padding-values: append($padding-values, 0, space);
+      } @else {
+        $padding-values: append($padding-values, $val + px, space);
+      }
+    } @else {
+      $padding-values: append($padding-values, $val, space);
+    }
+  }
+
+  margin: $margin-values;
+  padding: $padding-values;
+}
+
+@mixin auto-width($width: $content-width, $height: null, $margin-top: null, $margin-bottom: null) {
+  @if $margin-top {
+    margin-top: if(unitless($margin-top), $margin-top + px, $margin-top);
+  }
+
+  margin-right: auto;
+
+  @if $margin-bottom {
+    margin-bottom: if(unitless($margin-bottom), $margin-bottom + px, $margin-bottom);
+  }
+
+  margin-left: auto;
+
+  @if $width != null {
+    max-width: if(unitless($width), $width + px, $width);
+  }
+
+  @if $height != null {
+    max-height: if(unitless($height), $height + px, $height);
+  }
+}
+
+@mixin width-height($width: null, $height: null) {
+  @if $width != null {
+    width: if(unitless($width), $width + px, $width);
+  }
+
+  @if $height != null {
+    height: if(unitless($height), $height + px, $height);
+  }
+}
+
+@mixin same-width-height($value, $line-height: false) {
+  $processed-value: if(unitless($value), $value + px, $value);
+
+  width: $processed-value;
+  height: $processed-value;
+
+  @if $line-height {
+    line-height: $processed-value;
+  }
+}
+
+//calc
+@mixin calc($property, $val1, $op, $val2) {
+  #{$property}: calc(#{$val1} #{$op} #{$val2});
+}
+
+@mixin clearfix {
+  &:after {
+    content: "";
+    clear: both;
+    display: block;
+  }
+}
+
+//position
+@mixin position-full-zero($position, $zindex) {
+  position: $position;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: $zindex;
+}
+
+@mixin position($position, $top: null, $right: null, $bottom: null, $left: null, $zindex: null) {
+  position: $position;
+
+  @if $top != null {
+    top: if($top == 0, 0, if(unitless($top), $top * 1px, $top));
+  }
+
+  @if $right != null {
+    right: if($right == 0, 0, if(unitless($right), $right * 1px, $right));
+  }
+
+  @if $bottom != null {
+    bottom: if($bottom == 0, 0, if(unitless($bottom), $bottom * 1px, $bottom));
+  }
+
+  @if $left != null {
+    left: if($left == 0, 0, if(unitless($left), $left * 1px, $left));
+  }
+
+  @if $zindex != null {
+    z-index: $zindex;
+  }
+}
+
+@mixin position-xycenter($position, $top: null, $left: null, $zindex: null) {
+  position: $position;
+  top: $top;
+  left: $left;
+  z-index: $zindex;
+  white-space: nowrap;
+
+  @if $left == 50% and $top == 50% {
+    @include translate(-50%, -50%);
+  } @else if $left == 50% {
+    @include translateX(-50%);
+  } @else if $top == 50% {
+    @include translateY(-50%);
+  }
+}
+
+@mixin border-dir($directions, $width: 1px, $style: solid, $color: $border-color) {
+  @if type-of($directions) == "list" {
+    @each $dir in $directions {
+      border-#{$dir}: $width $style $color;
+    }
+  } @else {
+    border-#{$directions}: $width $style $color;
+  }
+}
+
+@mixin border-radius($radius) {
+  @if type-of($radius) == "number" and unitless($radius) {
+    border-radius: $radius * 1px;
+  } @else {
+    border-radius: $radius;
+  }
+}
+
+//clamp
+@mixin clamp($property, $min, $fluid, $max) {
+  #{$property}: clamp(#{$min}, #{$fluid}, #{$max});
+}
+
+//display flex
+@mixin flexbox($flow: row nowrap, $justify: flex-start, $align: stretch, $gap: null) {
+  display: flex;
+  flex-flow: $flow;
+  justify-content: $justify;
+  align-items: $align;
+
+  @if $gap != null {
+    gap: $gap;
+  }
+}
+
+@mixin font-style(
+  $weight: null,
+  $size: null,
+  $line-height: null,
+  $color: null,
+  $letter-spacing: null,
+  $word-spacing: null,
+  $style: null
+) {
+  @if $weight != null {
+    font-weight: $weight;
+  }
+  @if $size != null {
+    font-size: if(unitless($size), $size * 1px, $size);
+  }
+  @if $line-height != null {
+    line-height: $line-height;
+  }
+  @if $color != null {
+    color: $color;
+  }
+  @if $letter-spacing != null {
+    letter-spacing: $letter-spacing;
+  }
+  @if $word-spacing != null {
+    word-spacing: $word-spacing;
+  }
+  @if $style != null {
+    font-style: $style;
+  }
+}
+
+@mixin responsive-font($min, $max) {
+  font-size: clamp(#{$min}, 1vw + 1rem, #{$max});
+}
+
+@mixin spacing($letter: null, $word: null) {
+  letter-spacing: $letter;
+  word-spacing: $word;
+}
+
+@mixin ellipsis($lines: 1, $line-height: 1.5, $unit: rem) {
+  @if $lines == 1 {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  } @else {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: #{$lines};
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-height: #{$lines * $line-height}#{$unit};
+  }
+}
+
+//background
+@mixin bg($folder, $img: file, $type: png, $repeat: no-repeat, $position: null, $size: null, $color: null) {
+  $image: url(../#{$folder}/#{$img}.#{$type});
+  $bg: "#{$image}";
+
+  @if $repeat != null {
+    $bg: "#{$bg} #{$repeat}";
+  }
+
+  @if $position != null and $size != null {
+    $bg: "#{$bg} #{$position} / #{$size}";
+  } @else if $position != null {
+    $bg: "#{$bg} #{$position}";
+  } @else if $size != null {
+    // size만 있을 경우, 기본 position 값으로 대체 (예: 0 0)
+    $bg: "#{$bg} 0 0 / #{$size}";
+  }
+
+  @if $color != null {
+    $bg: "#{$bg} #{$color}";
+  }
+
+  background: unquote($bg);
+}
+
+@mixin bg-position($pos) {
+  background-position: $pos;
+}
+
+@mixin bg-color($color, $alpha: null) {
+  @if $alpha == null {
+    background-color: $color;
+  } @else {
+    background-color: rgba($color, $alpha);
+  }
+}
+
+//media query
+@mixin media(
+  $type: max,
+  // min 또는 max
+  $dir: width,
+  // width 또는 height
+  $break,
+  // 브레이크포인트 값
+  $orientation: null // portrait, landscape, null
+) {
+  $media: "(#{$type}-#{$dir}: #{$break})";
+  @if $orientation != null {
+    $media: "#{$media} and (orientation: #{$orientation})";
+  }
+
+  @media #{$media} {
+    @content;
+  }
+}
+
+//container
+@mixin container($max-width: 1200px, $padding: 1rem) {
+  width: 100%;
+  max-width: $max-width;
+  margin-inline: auto;
+  padding-inline: $padding;
+}
+</code></pre>
+		</article>
+
+    <article class="item">
+			<h2>Styles (SCSS)</h2>
+<pre><code>
+$button-list-width: 650px;
+body {
+  @include margin-padding(0, 0);
+}
+
+header,
+footer {
+  @include hide-text;
+}
+
+.main-container {
+  @include auto-width(1920);
+
+  img {
+    display: block;
+  }
+}
+
+#header {
+  @include position($fix, $top: 0, $right: 0, $bottom: 0, $left: 0, $zindex: 100);
+  @include auto-width(1920);
+
+  .header1 {
+    display: block;
+  }
+
+  .header2 {
+    display: none;
+  }
+
+  &.active {
+    .header1 {
+      display: none;
+    }
+
+    .header2 {
+      display: block;
+      border-bottom: $border;
+    }
+  }
+}
+
+.main-event {
+  display: none;
+}
+
+.map-wrapper {
+  @include position($rel, $zindex: 5);
+  @include calc(width, 100%, "-", $button-list-width);
+}
+
+#map-image {
+  @include auto-width(480);
+  max-height: 360px;
+  display: block;
+}
+
+.overlay-svg {
+  @include position($abs, $top: 0, $left: 0, $zindex: 8);
+  @include full-percent;
+  pointer-events: none;
+}
+
+#region-circle {
+  r: 7;
+  fill: $primary-color;
+  stroke-width: 4px;
+  stroke: #fff;
+}
+
+#connection-path {
+  stroke: $primary-color;
+  fill: none;
+  stroke-width: 1;
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  transition: stroke-dashoffset 0.8s ease;
+}
+
+.tooltip {
+  @include position($abs, $left: 0, $zindex: 10);
+  @include margin-padding(null, 12);
+  @include font-style(null, 14, null, #fff);
+  white-space: nowrap;
+  display: block;
+  @include bg-color($primary-color);
+  @include border-radius(6);
+  opacity: 0;
+  @include transition(opacity, 0.4s, ease, 0s);
+  @include translateX(-50%);
+
+  &::after {
+    content: "";
+    @include position($abs, $bottom: -14, $left: 50%, $zindex: 10);
+    @include translateX(-50%);
+    border-width: 7px;
+    border-style: solid;
+    border-color: $primary-color transparent transparent transparent;
+  }
+
+  .show {
+    display: block;
+    opacity: 1;
+  }
+}
+
+.button-list {
+  width: $button-list-width;
+  display: flex;
+  flex-flow: row wrap;
+  gap: 28px;
+
+  button {
+    @include margin-padding(null, 16);
+    width: 198px;
+    @include font-style(600, 16, null);
+    text-align: left;
+    cursor: pointer;
+    border: none;
+    @include border-radius(8);
+    @include bg-color(#fff);
+    @include box-shadow(0, 2px, 5px, #000, 0.1);
+    @include transition(background, 0.3s, ease, 0s);
+
+    &.active {
+      color: $white;
+      @include bg-color($primary-color);
+
+      span {
+        color: $white;
+      }
+    }
+
+    span {
+      float: right;
+      @include font-style(null, 50, null, $primary-color);
+    }
+  }
+}
+
+.scroll-down {
+  position: absolute;
+  bottom: 40px;
+  right: 20px;
+  z-index: 10;
+
+  .arrow {
+    display: inline-block;
+    animation: bounce 1.5s infinite;
+
+    img {
+      width: 25px;
+    }
+  }
+}
+</code></pre>
+		</article>
+	</main>
+
+<footer id="footer">
+    <div class="copyright">
+        <span>© Copyright iamEunsil 2021.</span>
+    </div>
+</footer>
+</body>
+</html>
+

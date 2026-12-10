@@ -1,0 +1,4083 @@
+@charset "utf-8";
+@import 'variables';
+
+
+
+#contents {
+	@include auto;
+	min-height: 640px $imp;
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		min-height: 480px;
+	}//768
+}//contents
+
+
+/*룸 공통*/
+.rooms {
+	#container,
+	#contents {
+		height: 100% $imp;
+	}
+
+	.contents-head {
+		height: 100%;
+	}
+
+	.swiper-slide {
+		@include full;
+	}
+
+	.swiper-scrollbar {
+		top: auto;
+		bottom: 30% $imp;
+		left: 50% $imp;
+		width: 20% $imp;
+		@include bgc(rgba(255,255,255,.1));
+		-webkit-transform:translateX(-50%) $imp;
+		transform:translateX(-50%) $imp;
+	}
+
+	.swiper-scrollbar-drag {
+		@include bgc(rgba(255,255,255,.5));
+	}
+
+	.swiper-container-horizontal > .swiper-scrollbar {
+		height: 4px;
+	}
+
+	.swiper-pagination-progressbar,
+	.swiper-pagination-progressbar-fill {
+		overflow: hidden;
+	}
+
+	.swiper-button-prev,
+	.swiper-button-next {
+		display: $ib;
+
+		&:focus {
+			outline: 0;
+		}
+	}
+
+	.opt-mirror {
+		i {
+			width: 29px;
+			@include bgi(img/room, room_opt_mirror, png);
+		}
+	}
+
+	.opt-styler {
+		i {
+			width: 12px;
+			@include bgi(img/room, room_opt_styler, png);
+		}
+	}
+
+	.opt-people2 {
+		i {
+			width: 27px;
+			@include bgi(img/room, room_opt_people2, png);
+		}
+	}
+
+	.opt-people2a1 {
+		i {
+			width: 58px;
+			@include bgi(img/room, room_opt_people2a1, png);
+		}
+	}
+
+	.opt-people2a2 {
+		i {
+			width: 73px;
+			@include bgi(img/room, room_opt_people2a2, png);
+		}
+	}
+
+	.opt-people6 {
+		i {
+			width: 86px;
+			@include bgi(img/room, room_opt_people6, png);
+		}
+	}
+
+	.opt-locker {
+		i {
+			width: 20px;
+			@include bgi(img/room, room_opt_locker, png);
+		}
+	}
+
+	.txt-item {
+		color: #fff;
+		text-align: center;
+		white-space: nowrap;
+		display: $ib;
+	}
+
+	.rm-name,
+	.rm-option {
+		@include txt-sdw;
+	}
+
+	.rm-name {
+		@include font(5.3125rem, $n, 600);
+		letter-spacing: .15rem;
+	}
+
+	.rm-option {
+		dt {
+			@include font(1.125rem, $n, 600);
+			letter-spacing: .1rem;
+			text-transform: uppercase;
+
+			&::before,
+			&::after {
+				content: "";
+				position: $rel;
+				@include wh(35px, 1px);
+				@include ib-ctrl;
+				@include bgc(#fff);
+			}
+
+			&::before {
+				left: -15px;
+			}
+
+			&::after {
+				right: -15px;
+			}
+		}
+
+		dd {
+			display: $ib;
+
+			&:nth-of-type(1) ~ dd {
+				margin:{
+					left: 35px;
+				};
+			}
+
+			i,
+			span {
+				display: block;
+			}
+
+			i {
+				margin:{
+					right: auto;
+					left: auto;
+				};
+				height: 30px;
+				@include bgp(50% 50%);
+			}
+
+			span {
+				margin:{
+					top: 10px;
+				};
+				@include font(.9375rem, $n, 200);
+			}
+		}
+	}
+
+
+
+
+	/*responsive*/
+	@include maxw(1400px) {
+		.swiper-pagination {
+			right: auto $imp;
+			width: 100% $imp;
+		}
+
+		.rm-name {
+			font-size: 4.375rem;
+		}
+	}//1400
+
+	@include maxw(960px) {
+		#container,
+		#contents {
+			height: auto;
+			min-height: 1px;
+		}
+
+		.swiper-scrollbar {
+			top: 49.5vw $imp;
+			bottom: auto $imp;
+			left: $space-b1 $imp;
+			-webkit-transform:translateX(0) $imp;
+			transform:translateX(0) $imp;
+		}
+
+		.txt-item {
+			height: auto;
+
+			dt {
+				font-size: .9375rem;
+
+				&::before,
+				&::after {
+					width: 25px;
+				}
+			}
+
+			dd {
+				span {
+					font-size: .8125rem;
+				}
+			}
+		}
+
+		.rm-name {
+			font-size: 6.5vw;
+			letter-spacing: .15rem;
+		}
+	}//960
+
+	@include maxh(960px) {
+		#container,
+		#contents {
+			height: auto;
+			min-height: 1px;
+		}
+
+		.swiper-scrollbar {
+			top: 49.5vw $imp;
+			bottom: auto $imp;
+			left: $space-b1 $imp;
+			-webkit-transform:translateX(0) $imp;
+			transform:translateX(0) $imp;
+		}
+
+		.txt-item {
+			height: auto;
+
+			dt {
+				font-size: .9375rem;
+
+				&::before,
+				&::after {
+					width: 25px;
+				}
+			}
+
+			dd {
+				span {
+					font-size: .8125rem;
+				}
+			}
+		}
+
+		.rm-name {
+			font-size: 6vw;
+			letter-spacing: .15rem;
+		}
+	}//960
+
+	@include maxw(768px) {
+		.swiper-scrollbar {
+			top: 57vw $imp;
+			left: $space-b2 $imp;
+		}
+
+		.rm-option {
+			dd {
+				&:nth-of-type(1) ~ dd {
+					margin:{
+						left: 25px;
+					};
+				}
+
+				i {
+					@include bgs(80%)
+				}
+
+				span {
+					margin:{
+						top: 5px;
+					};
+				}
+			}
+		}
+	}//768
+
+	@include maxh(768px) {
+		.swiper-scrollbar {
+			top: 56vw $imp;
+			left: $space-b2 $imp;
+		}
+
+		.rm-name {
+			font-size: 2.875rem;
+		}
+	}//768
+
+	@include maxw(480px) {
+		.swiper-scrollbar {
+			left: $space-b3 $imp;
+		}
+
+		.rm-name {
+			font-size: 1.25rem;
+			letter-spacing: .1rem;
+		}
+
+		.rm-option {
+			dt {
+				font-size: .875rem;
+			}
+
+			dd {
+				&:nth-of-type(1) ~ dd {
+					margin:{
+						left: 15px;
+					};
+				}
+
+				span {
+					font-size: .75rem;
+				}
+			}
+		}
+	}//480
+}//rooms
+
+/*룸 전체 보기*/
+.rm-entire {
+	@include bgc($clr1);
+
+	#container {
+		position: $rel;
+	}
+
+	.owl-carousel,
+	.rm-entire-showcase {
+		position: $rel;
+		height: 100%;
+		text-align: center;
+	}
+
+	.owl-stage-outer,
+	.owl-stage,
+	.owl-item,
+	.owl-carousel .item {
+		height: 100%;
+	}
+
+	.owl-carousel .item,
+	.swiper-slide {
+		display: block;
+	}
+
+	.swiper-button-prev,
+	.swiper-button-next {
+		top: auto;
+		bottom: 25%;
+		@include same(35px);
+		color: #222;
+		@include inline-ctrl(35px, $n, center);
+		@include bgc(#fff);
+		@include radius(50px);
+		display: none;
+	}
+
+	.swiper-button-prev {
+		left: auto;
+	}
+
+	.swiper-pagination {
+		@include pos($abs, $r: 100px $imp, $b: 100px $imp, $l: auto $imp);
+		margin: 0;
+		@include same(auto $imp);
+	}
+
+	.swiper-pagination-bullet {
+		@include wh(140px, 45px);
+		@include font(.8125rem, #fff, 500);
+		@include inline-ctrl(45px, $n, center);
+		opacity: 1;
+		@include bgc($bgc);
+		@include radius(50px);
+	}
+
+	.swiper-pagination-bullet-active {
+		color: #fff;
+		@include bgc($clr2);
+	}
+
+	.img-item {
+		position: $rel;
+		@include full;
+		@include bgs(cover $imp);
+		@include bgp(50% 50% $imp);
+
+		&::before {
+			content: "";
+			@include pos($abs, $t: 0, $l: 0);
+			@include full;
+			@include bgc(rgba(0,0,0,.5));
+		}
+	}
+
+	.txt-item {
+		@include pos($abs, $t: 50%, $l: 0);
+		width: 100%;
+		@include translateY(-50%);
+	}
+
+	.rm-name {
+		margin:{
+			top: 50px;
+		};
+	}
+
+	.rm-option {
+		dt {
+			margin:{
+				bottom: 35px;
+			};
+		}
+	}
+
+	.owl-nav {
+		@include pos($abs, $b: 160px, $l: 50%);
+		@include translateX(-50%);
+
+		button {
+			margin:{
+				right: 3px;
+				left: 3px;
+			};
+
+			&:hover {
+				span {
+					@include bgc(#fff);
+				}
+			}
+
+			span {
+				@include same(30px);
+				font-size: 22px;
+				line-height: 25px;
+				display: $ib;
+				@include bgc(rgba(255,255,255,.5));
+				@include radius(50px);
+			}
+		}
+	}
+
+	.owl-dots {
+		@include pos($abs, $b: 130px);
+		width: 100%;
+		text-align: center;
+		-webkit-tap-highlight-color: transparent;
+
+		.owl-dot {
+			display: $ib;
+			zoom: 1
+		}
+
+		.owl-dot {
+			span {
+				margin:{
+					right: 5px;
+					left: 5px;
+				};
+				@include same(6px);
+				@include bgc(rgba(255,255,255, .5));
+				display: block;
+				-webkit-backface-visibility: visible;
+				transition: opacity .2s ease;
+				border-radius: 30px;
+			}
+		}
+
+		.owl-dot.active,
+		.owl-dot:hover {
+			span {
+				@include bgc($clr2);
+			}
+		}
+
+		.owl-dot.active {
+			span {
+				width: 25px;
+			}
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(960px) {
+		.swiper-button-prev,
+		.swiper-button-next {
+			top: 47.5vw;
+			bottom: auto;
+			display: block;
+		}
+
+		.swiper-button-prev {
+			right: 65px;
+			left: auto;
+		}
+
+		.swiper-button-next {
+			right: $space-b2;
+		}
+
+		.swiper-pagination {
+			display: none;
+		}
+
+		.img-item {
+			height: 55vw;
+			@include bgp(50% 0 $imp);
+		}
+
+		.txt-item {
+			@include pos($sta, $t: auto);
+			margin:{
+				top: 50px;
+			};
+			padding:{
+				bottom: 7.5rem;
+			};
+			@include translateY(0);
+		}
+	}//960
+
+	@include maxw(768px) {
+		.swiper-button-prev,
+		.swiper-button-next {
+			top: 55vw;
+			@include same(30px, true);
+		}
+
+		.swiper-button-prev {
+			right: 60px;
+		}
+
+		.img-item {
+			height: 65vw;
+		}
+	}//768
+
+	@include maxh(768px) {
+		.swiper-button-prev,
+		.swiper-button-next {
+			top: 55vw;
+			@include same(30px, true);
+		}
+
+		.swiper-button-prev {
+			right: 60px;
+		}
+
+		.img-item {
+			height: 65vw;
+		}
+	}//768
+
+	@include maxw(480px) {
+		.swiper-button-prev,
+		.swiper-button-next {
+			@include same(25px, true);
+
+			&::after {
+				font-size: .625rem;
+			}
+		}
+
+		.swiper-button-prev {
+			right: 45px;
+		}
+
+		.swiper-button-next {
+			right: $space-b3;
+		}
+	}//480
+}//rm-entire
+
+/*각 룸 보기*/
+.rm-each {
+	position: $rel;
+
+	.page-move.prev,
+	.page-move.next {
+		@include pos($abs, $t: 49%, $z: 50);
+		color: #fff;
+		text-align: center;
+		@include translateY(-49%);
+
+		i,
+		span {
+			display: block;
+		}
+
+		i {
+			@include same(45px);
+			line-height: 45px;
+			@include bgc(rgba(0,0,0,.35));
+		}
+
+		span {
+			margin:{
+				top: 10px;
+			};
+			@include font(.8125rem, $n, 300);
+		}
+	}
+
+	.page-move.prev {
+		left: 50px;
+	}
+
+	.page-move.next {
+		right: 50px;
+	}
+
+	.contents-head {
+		position: $rel;
+		height: 100%;
+		text-align: center;
+	}
+
+	.rm-each-showcase {
+		@include pos($abs, $t: 0, $l: 0);
+		@include full;
+		@include bgc($clr1);
+
+		.swiper-slide {
+			@include bgs(cover $imp);
+			@include bgp(50% 50% $imp);
+
+			&::after {
+				content: "";
+				@include pos($abs, $t: 0, $l: 0, $z: 5);
+				@include full;
+				@include bgc(rgba(0,0,0,.5));
+			}
+		}
+
+		.swiper-button-prev,
+		.swiper-button-next {
+			z-index: 50 $imp;
+
+			&::after {
+				font-size: 1.875rem;
+			}
+		}
+
+		.swiper-button-prev {
+			left: 100px;
+		}
+
+		.swiper-button-next {
+			right: 100px;
+		}
+	}
+
+	.txt-item {
+		@include pos($rel, $t: 50%, $z: 5);
+		@include translateY(-50%);
+	}
+
+	$rm-btns-height: 65px;
+	.various-btns {
+		margin:{
+			top: 80px;
+		};
+		font-size: 0;
+
+		a {
+			@include wh(200px, $rm-btns-height);
+			@include font(1.25rem, $n, 300);
+			@include inline-ctrl($rm-btns-height, -.04rem);
+			@include ib-ctrl;
+			@include box-sdw(0,0,2px,.5);
+		}
+
+		.inquiry {
+			color: $clr;
+			@include bgc(#fff);
+		}
+
+		.booking {
+			color: #fff;
+			@include bgc(saturate($clr2, 10%));
+		}
+	}
+
+	.rm-option {
+		margin:{
+			top: 50px;
+		};
+	}
+
+	.rm-content {
+		padding:{
+			top: $content-tb-space;
+			bottom: $content-tb-space;
+		};
+	}
+
+	$rm-detail-image: 300px;
+	.rm-detail-image {
+		@include center(1400px);
+		height: $rm-detail-image + 50;
+
+		.owl-stage-outer,
+		.owl-stage,
+		.owl-item,
+		.owl-carousel .item {
+			height: 100%;
+		}
+
+		.item {
+			height: $rm-detail-image;
+			@include bgs(cover);
+			@include bgp(50% 50%);
+		}
+
+		.owl-dots {
+			@include pos($abs, $b: 0);
+			width: 100%;
+			text-align: center;
+			-webkit-tap-highlight-color: transparent;
+
+			.owl-dot {
+				display: $ib;
+				zoom: 1
+			}
+
+			.owl-dot {
+				span {
+					margin:{
+						right: 3px;
+						left: 2px;
+					};
+					@include same(5px);
+					@include bgc(darken($gray, 20%));
+					display: block;
+					-webkit-backface-visibility: visible;
+					transition: opacity .2s ease;
+					border-radius: 50px;
+				}
+			}
+
+			.owl-dot.active,
+			.owl-dot:hover {
+				span {
+					@include bgc(lighten($clr, 50%));
+				}
+			}
+
+			.owl-dot.active {
+				span {
+					width: 25px;
+				}
+			}
+		}
+	}
+
+	.info-list {
+		margin:{
+			right: auto;
+			bottom: -70px;
+			left: auto;
+		};
+		font-size: 0;
+
+		&.col-4 {
+			width: 700px;
+
+			li {
+				width: 25%;
+			}
+		}
+
+		&.col-3 {
+			width: 600px;
+
+			li {
+				width: 33.333333%;
+			}
+		}
+
+		&.col-2 {
+			width: 500px;
+
+			li {
+				width: 50%;
+			}
+		}
+
+		li {
+			margin:{
+				bottom: 70px;
+			};
+			@include font(.875rem, $n, 400);
+			@include ib-ctrl(top);
+		}
+
+		i {
+			margin:{
+				bottom: 10px;
+			};
+			text-align: center;
+			display: block;
+		}
+
+		p {
+			small {
+				margin:{
+					top: 5px;
+				};
+				@include font(.75rem, lighten($clr, 30%), 300);
+				line-height: 1.65;
+				display: block;
+			}
+		}
+	}
+
+	.etc-list {
+		margin:{
+			top: $insert-tb-space;
+		};
+		width: 570px;
+		text-align: left;
+		display: $ib;
+
+		li {
+			position: $rel;
+			padding:{
+				left: 10px;
+			};
+			@include font(.8125rem, lighten($clr, 30%), 300);
+
+			&::before {
+				content: "";
+				@include pos($abs, $t: 10px, $l: 0);
+				@include wh(5px, 1px);
+				@include ib-ctrl;
+				@include bgc(darken($gray, 18%));
+			}
+
+			&:nth-of-type(1) ~ li {
+				margin:{
+					top: 5px;
+				};
+			}
+		}
+	}
+
+	.reminders {
+		@include center(50%);
+		@include fix-after;
+
+		dl {
+			padding:{
+				top: 1.875rem;
+				right: 1.875rem;
+				bottom: 1.875rem;
+				left: 2.875rem;
+			};
+			float: left;
+			text-align: left;
+			@include bgc($gray);
+
+			&:nth-of-type(1) {
+				width: 45%;
+			}
+
+			&:nth-of-type(2) {
+				margin:{
+					left: 5%;
+				};
+				width: 50%;
+			}
+		}
+	}
+
+	.desc {
+		margin:{
+			top: 60px;
+		};
+	}
+
+	.modal {
+		@include wh(450px, 280px);
+		line-height: 1.65;
+
+		&-item {
+			padding:{
+				top: 3.4375rem;
+				bottom: 1.875rem;
+			};
+			text-align: center;
+		}
+
+		.letters {
+			font-size: 1.25rem;
+		}
+
+		.booking-btns {
+			margin:{
+				top: 50px;
+			};
+
+			a {
+				margin:{
+					right: 4px;
+					left: 4px;
+				};
+				@include wh(180px, 50px);
+				@include font(1.0625rem, #fff, 300);
+				@include inline-ctrl(50px, -.04rem);
+				display: $ib;
+			}
+
+			.nmbs-bk {
+				@include bgc(darken($gray, 25%));
+			}
+
+			.mbs-bk {
+				@include bgc($clr1);
+			}
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1480px){
+		.rm-detail-image {
+			@include wh(100%, $rm-detail-image);
+
+			.item {
+				height: $rm-detail-image - 40;
+			}
+		}
+
+		.reminders {
+			width: 65%;
+		}
+	}//1480
+
+	@include maxw(1180px) {
+		.reminders {
+			width: 80%;
+		}
+	}//1180
+
+	@include maxw(960px) {
+		.page-move.prev,
+		.page-move.next {
+			i {
+				@include same(35px);
+				line-height: 35px;
+			}
+
+			span {
+				font-size: .75rem;
+				display: none;
+			}
+		}
+
+		.page-move.prev {
+			left: 0;
+		}
+
+		.page-move.next {
+			right: 0;
+		}
+
+		.contents-head {
+			position: $rel;
+			height: 65vw;
+		}
+
+		.rm-each-showcase {
+			.swiper-slide {
+				height: 100%;
+				@include bgs(cover $imp);
+				@include bgp(50% 100% $imp);
+			}
+
+			.swiper-button-prev,
+			.swiper-button-next {
+				top: 47.5vw;
+
+				&::after {
+					font-size: 1.375rem;
+				}
+			}
+
+			.swiper-button-prev {
+				left: $space-b1;
+			}
+
+			.swiper-button-next {
+				right: $space-b1;
+			}
+		}
+
+		.txt-item {
+			@include pos($abs, $b: auto, $l: 50%, $z: 100);
+			width: 100%;
+			@include translate(-50%, 0);
+		}
+
+		.rm-name {
+			@include pos($abs, $t: 50%, $l: 50%);
+			@include translate(-50%, -50%);
+		}
+
+		.rm-option {
+			@include pos($abs, $b: auto, $l: 50%, $z: 100);
+			margin:{
+				top: 7.5vw;
+			};
+			@include translate(-50%, 0);
+		}
+
+		.various-btns {
+			@include pos($abs, $t: 28.5vw, $r: 30px);
+			margin:{
+				top: auto;
+			};
+			@include translate(0, 0);
+
+			a {
+				text-align: center;
+				@include box-sdw(0,0,0,0);
+			}
+
+			.inquiry {
+				color: #fff;
+				@include bgc(darken($clr, 10%));
+			}
+		}
+
+		.rm-content {
+			padding:{
+				top: $content-tb-space - 30;
+				bottom: $content-tb-space - 30;
+			};
+		}
+
+		.etc-list {
+			margin:{
+				top: $insert-tb-space - 30;
+			};
+		}
+	}//960
+
+	@include maxw(768px) {
+		.rm-each-showcase {
+			.swiper-button-prev,
+			.swiper-button-next {
+				&::after {
+					font-size: 1.25rem;
+				}
+			}
+
+			.swiper-button-prev {
+				left: $space-b2;
+			}
+
+			.swiper-button-next {
+				right: $space-b2;
+			}
+		}
+
+		.various-btns {
+			right: 25px;
+
+			a {
+				@include wh(165px, $rm-btns-height - 10);
+				font-size: 1.0625rem;
+				line-height: $rm-btns-height - 10;
+			}
+		}
+
+		.info-list {
+			&.col-4 {
+				width: 400px;
+
+				li {
+					width: 50%;
+				}
+			}
+		}
+
+		.reminders {
+			width: 90%;
+
+			dl {
+				width: 100% $imp;
+				float: left;
+
+				&:nth-of-type(2) {
+					margin:{
+						top: 30px;
+						left: auto;
+					};
+				}
+			}
+		}
+	}//768
+
+	@include maxh(768px) {
+		.rm-each-showcase {
+			.swiper-button-prev,
+			.swiper-button-next {
+				&::after {
+					font-size: 1.25rem;
+				}
+			}
+
+			.swiper-button-prev {
+				left: $space-b2;
+			}
+
+			.swiper-button-next {
+				right: $space-b2;
+			}
+		}
+
+		.various-btns {
+			right: 25px;
+
+			a {
+				@include wh(165px, $rm-btns-height - 10);
+				font-size: 1.0625rem;
+				line-height: $rm-btns-height - 10;
+			}
+		}
+	}//768
+
+	@include maxw(640px) {
+		.various-btns {
+			a {
+				@include wh(120px, $rm-btns-height - 20);
+				@include font(.875rem, $n, 400);
+				line-height: $rm-btns-height - 20;
+			}
+		}
+
+		.info-list {
+			margin:{
+				bottom: -50px;
+			};
+			width: 100% $imp;
+
+			li {
+				margin:{
+					bottom: 50px;
+				};
+			}
+
+			i {
+				margin:{
+					bottom: 5px;
+				};
+			}
+		}
+
+		.modal {
+			@include wh(380px, 210px);
+			line-height: 1.55;
+
+			&-item {
+				padding:{
+					top: 2.1875rem;
+					bottom: 1.25rem;
+				};
+			}
+
+			.letters {
+				font-size: 1.0625rem;
+			}
+
+			.booking-btns {
+				margin:{
+					top: 35px;
+				};
+
+				a {
+					@include wh(150px, 45px);
+					font-size: 1rem;
+					line-height: 45px;
+				}
+			}
+		}
+	}//640
+
+	@include maxw(540px) {
+		.etc-list {
+			padding:{
+				right: $space-b3;
+				left: $space-b3;
+			};
+			width: 100%;
+		}
+	}//540
+
+	@include maxw(480px) {
+		.contents-head {
+			height: 75vw;
+		}
+
+		.rm-each-showcase {
+			.swiper-button-prev,
+			.swiper-button-next {
+				top: 55vw;
+
+				&::after {
+					font-size: 1.125rem;
+				}
+			}
+		}
+
+		.rm-option {
+			margin:{
+				top: 10vw;
+			};
+		}
+
+		.various-btns {
+			top: 32.5vw;
+			right: 15px;
+		}
+
+		.info-list {
+			li {
+				padding:{
+					right: .625rem;
+					left: .625rem;
+				};
+				font-size: .8125rem;
+			}
+
+			i {
+				img {
+					max-width: 50%;
+				}
+			}
+		}
+
+		.etc-list {
+			li {
+				font-size: .75rem;
+			}
+		}
+
+		.reminders {
+			width: 95%;
+
+			dl {
+				padding:{
+					top: 1.25rem;
+					right: 1.25rem;
+					bottom: 1.25rem;
+					left: 1.875rem;
+				};
+			}
+		}
+
+		.modal {
+			@include wh(300px, 180px);
+			line-height: 1.45;
+
+			&-item {
+				padding:{
+					top: 2.1875rem;
+					bottom: 1.25rem;
+				};
+			}
+
+			.letters {
+				font-size: .9375rem;
+			}
+
+			.booking-btns {
+				margin:{
+					top: 25px;
+				};
+
+				a {
+					@include wh(110px, 40px);
+					font-size: .875rem;
+					line-height: 40px;
+				}
+			}
+		}
+	}//480
+}//rm-each
+
+
+
+/*예약 확인*/
+.bk-list,
+.bk-inquiry {
+	.contents-head {
+		&::after {
+			content: "";
+			margin:{
+				top: 30px;
+				right: auto;
+				left: auto;
+			};
+			@include wh(1px, 30px);
+			display: block;
+			@include bgc($bgc);
+			@include skew(-30, -30);
+		}
+	}
+}//...
+
+/*예약 내역*/
+.bk-list {
+	#contents {
+		width: 60%;
+	}
+
+	.list-type10 {
+		margin:{
+			top: 30px;
+		};
+	}
+
+
+
+
+	/*responsive*/
+	@include maxw(1280px) {
+		#contents {
+			width: 70%;
+		}
+	}//1280
+
+	@include maxw(1080px) {
+		#contents {
+			width: 80%;
+		}
+	}//1080
+
+	@include maxw(960px) {
+		#contents {
+			width: 100%;
+		}
+	}//960
+
+	@include maxw(768px) {
+		.list-type10 {
+			.list-head {
+				display: none;
+			}
+
+			.col {
+				padding:{
+					right: 3.125rem;
+					left: 3.125rem;
+				};
+				width: 100%;
+				font-size: .9375rem $imp;
+				display: block;
+
+				&::before {
+					margin:{
+						right: 5px;
+					};
+					@include font(.8125rem, $clr);
+				}
+
+				&:nth-of-type(1) ~ .col {
+					margin:{
+						top: 10px;
+					};
+				}
+
+				&:not(.col-6) {
+					text-align: left;
+				}
+			}
+
+			.col-1 {
+				&::before {
+					content: "예약번호 : ";
+				}
+			}
+
+			.col-2 {
+				&::before {
+					content: "예약자 : ";
+				}
+			}
+
+			.col-3 {
+				&::before {
+					content: "투숙예정일 : ";
+				}
+			}
+
+			.col-4 {
+				&::before {
+					content: "예약신청날짜 : ";
+				}
+			}
+
+			.col-5 {
+				&::before {
+					content: "진행단계 : ";
+				}
+			}
+
+			.col-6 {
+				padding:{
+					top: .625rem;
+					bottom: .625rem;
+				};
+				text-align: right;
+				@include bgc($gray);
+			}
+
+			.btn {
+				padding: .625rem .9375rem;
+				font-size: .8125rem;
+			}
+		}
+	}//768
+
+	@include maxw(480px) {
+		.list-type10 {
+			.col {
+				padding:{
+					right: 2.1875rem;
+					left: 2.1875rem;
+				};
+				font-size: .8125rem $imp;
+			}
+		}
+	}//480
+}//bk-list
+
+/*예약 내역 보기*/
+.bk-view {
+	padding:{
+		top: 1.875rem;
+		bottom: 3.125rem;
+	};
+
+	.reminders {
+		margin:{
+			top: 35px;
+		};
+		padding:{
+			top: 35px;
+		};
+		@include bdr1(top, 1px, darken($bdr-clr, 3%));
+
+		dl {
+			&:nth-of-type(1) ~ dl {
+				margin:{
+					top: 30px;
+				};
+			}
+		}
+	}
+
+	.contents-btm-btn {
+		margin:{
+			top: 35px;
+		};
+	}
+}//bk-view
+
+/*예약 자세히 보기*/
+.bk-detail {
+	@include auto;
+	padding: 3.125rem 4.0625rem;
+	width: 450px;
+	@include bgc($gray);
+	@include bdr2(top, bottom, 1px, darken($bdr-clr, 50%));
+
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		padding:{
+			right: 1.875rem;
+			left: 1.875rem;
+		};
+	}//768
+
+	@include maxw(520px) {
+		width: 100%;
+	}//520
+
+	@include maxw(480px) {
+		@include bgn;
+	}//480
+}//bk-detail
+
+/*예약 리스트*/
+.bk-detail-list {
+	li {
+		width: 100%;
+		display: table;
+
+		&:nth-of-type(1) ~ li {
+			margin:{
+				top: 20px;
+			};
+		}
+	}
+
+	.col {
+		@include tc-ctrl;
+
+		&:nth-of-type(1) {
+			width: 125px;
+			@include font(.8125rem, lighten($clr, 25%), 500);
+		}
+
+		&:nth-of-type(2) {
+			@include calc(width, '100% - 125px');
+			min-width: 180px;
+			font-size: .9375rem;
+			line-height: 1.45;
+		}
+
+		> span {
+			&:nth-of-type(1) ~ span {
+				margin:{
+					left: 10px;
+				};
+			}
+		}
+	}
+
+	.rm-option {
+		.col {
+			&:nth-of-type(2) {
+				font-size: .8125rem;
+			}
+		}
+	}
+
+	.price {
+		padding:{
+			top: 20px;
+		};
+		@include bdr1(top, 1px, darken($bdr-clr, 10%));
+
+		p {
+			&:nth-of-type(1) ~ p {
+				margin:{
+					top: 10px;
+				};
+			}
+		}
+
+		.lab {
+			margin:{
+				bottom: 3px;
+			};
+			@include ib-ctrl;
+		}
+
+		.promo-price {
+			strong {
+				margin:{
+					left: 10px;
+				};
+				color: lighten($clr, 20%);
+			}
+		}
+
+		.total-price {
+			strong {
+				font-size: 1.125rem;
+			}
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		.col {
+			&:nth-of-type(1) {
+				width: 115px;
+				font-size: .75rem;
+			}
+
+			&:nth-of-type(2) {
+				@include calc(width, '100% - 115px');
+				font-size: .8125rem;
+			}
+		}
+
+		.rm-option {
+			.col {
+				&:nth-of-type(2) {
+					font-size: .75rem;
+				}
+			}
+		}
+	}//768
+
+	@include maxw(480px) {
+		.col {
+			width: 100% $imp;
+			display: block;
+
+			&:nth-of-type(1) ~ .col {
+				margin:{
+					top: 10px;
+				};
+			}
+		}
+	}//480
+}//bk-detail
+
+
+
+/*BOOKING COMMON*/
+.bk-common {
+	.bk-ttl {
+		margin:{
+			top: 30px;
+		};
+		@include font(.9375rem, $n, 300);
+		@include inline-ctrl(1.85, $n, center);
+
+		strong {
+			@include font(1.125rem, $n, 400);
+		}
+	}
+
+	#date_picker {
+		width: 100%;
+	}
+
+	.hasDatepicker {
+		@include pos($abs $imp, $t: $bk-common-wh $imp);
+		z-index: 30;
+	}
+
+	.ui-datepicker {
+		padding: 0 0 .625rem;
+		width: 100%;
+		font-size: .625rem;
+		border-color: darken($gray, 10%);
+		@include radius(0);
+
+		.ui-datepicker-header {
+			margin:{
+				bottom: 15px;
+			};
+			padding:{
+				top: .625rem;
+				bottom: .75rem;
+			};
+			@include bgn;
+		}
+
+		.ui-datepicker-title {
+			select {
+				position: $rel;
+				margin: auto;
+				width: 80px $imp;
+				text-align: center;
+				text-align-last: center;
+				display: block;
+				@include bgn;
+				cursor: pointer;
+				border: 0;
+				-webkit-appearance: none;
+				-moz-appearance: none;
+
+				&::after {
+					content: ">";
+					@include pos($abs, $t: 0, $r: 0, $z: 50 $imp);
+					@include same(30px);
+					@include bgc(#fff);
+				}
+
+				&.ui-datepicker-month {
+					height: 40px $imp;
+					@include font(1.125rem $imp, $clr2);
+					@include bdr1(bottom, 1px, $bdr-clr);
+
+					option {
+						color: $clr;
+					}
+				}
+
+				&.ui-datepicker-year {
+					height: 25px $imp;
+				}
+			}
+
+			select::-ms-expand {
+				display: none;
+			}
+
+			option {
+				text-indent: 10px;
+				font-size: .625rem;
+				text-align: left;
+			}
+		}
+
+		td span,
+		td a {
+			padding:{
+				top: .9375rem;
+				right: .3125rem;
+				bottom: .9375rem;
+			};
+		}
+
+		.ui-datepicker-prev,
+		.ui-datepicker-next {
+			top: 38px;
+			font-weight: 300;
+			text-align: center;
+			cursor: pointer;
+
+			&:hover {
+				@include bgn;
+				border: 0;
+			}
+
+			&::before {
+				font-family: xeicon $imp;
+				font-size: 1.125rem;
+				line-height: 16px;
+			}
+		}
+
+		.ui-datepicker-prev {
+			left: .5rem;
+
+			&::before {
+				content: "\e93d";
+			}
+		}
+
+		.ui-datepicker-next {
+			right: .5rem;
+
+			&::before {
+				content: "\e940";
+			}
+		}
+
+		.ui-datepicker .ui-datepicker-prev-hover,
+		.ui-datepicker .ui-datepicker-next-hover {
+			top: 0;
+		}
+		.ui-datepicker .ui-datepicker-prev-hover {
+			left: 0;
+		}
+		.ui-datepicker .ui-datepicker-next-hover {
+			right: 0;
+		}
+	}
+
+	.ui-widget-header {
+		@include bgn;
+		border: 0;
+	}
+
+	.ui-datepicker-buttonpane {
+		padding:{
+			right: .5rem;
+			left: .5rem;
+		};
+		border: 0;
+
+		button {
+			margin:{
+				top: 5px;
+				right: auto;
+				left: auto;
+				bottom: auto;
+			};
+			padding: 0;
+			@include bgn;
+			border: 0;
+			@include radius(0);
+		}
+	}
+
+	.ui-datepicker-current {
+		@include font($n, $clr1, bold);
+	}
+
+	.ui-datepicker-close {
+		i {
+			@include font(.75rem, $n, bold);
+		}
+	}
+
+	.ui-state-default,
+	.ui-widget-content .ui-state-default,
+	.ui-widget-header .ui-state-default {
+		@include bgc($gray);
+		border: 0;
+	}
+
+	.ui-state-highlight,
+	.ui-widget-content .ui-state-highlight,
+	.ui-widget-header .ui-state-highlight {
+		@include font($n, #fff, bold);
+		@include bgc(lighten($clr2, 20%));
+	}
+
+	.date-range-selected > .ui-state-active,
+	.date-range-selected > .ui-state-default {
+		@include font($n, #fff, bold);
+		@include bgc($clr2);
+	}
+
+	.bdr-clr {
+		@include bdr(1px, darken($bdr-clr, 35%) $imp);
+	}
+
+
+
+	/*responsive*/
+	@include maxw(960px) {
+		#contents {
+			padding:{
+				right: $space-b1;
+				left: $space-b1;
+			};
+		}
+	}//960
+
+	@include maxw(768px) {
+		#contents {
+			padding:{
+				right: $space-b2;
+				left: $space-b2;
+			};
+		}
+
+		.bk-ttl {
+			font-size: .75rem;
+
+			strong {
+				font-size: .8125rem;
+			}
+		}
+
+		.hasDatepicker {
+			top: $bk-common-wh - 15 $imp;
+		}
+
+		.ui-datepicker {
+			td span,
+			td a {
+				padding:{
+					top: .625rem;
+					bottom: .625rem;
+				};
+			}
+		}
+	}//768
+
+	@include maxw(480px) {
+		#contents {
+			padding:{
+				right: $space-b3;
+				left: $space-b3;
+			};
+		}
+	}//480
+
+	@include maxw(360px) {
+		.ui-datepicker {
+			td span,
+			td a {
+				padding:{
+					top: .4375rem;
+					bottom: .4375rem;
+				};
+			}
+		}
+	}
+}//bk-common
+
+/*예약 스텝*/
+[class*='bk-step'] {
+	#contents {
+		width: 45%;
+	}
+
+	.head-title {
+		strong {
+			position: $rel;
+
+			&::after {
+				content: "";
+				@include pos($abs, $b: -10px, $l: 0);
+				@include wh(100%, 1px);
+				display: none;
+				@include bgc($bgc);
+			}
+		}
+	}
+
+	.content-container {
+		margin:{
+			top: 50px;
+		};
+	}
+
+	.bk-date > div,
+	.bk-rm-num .select-dropdown-current a {
+		&::before {
+			content: "";
+		}
+	}
+
+	.bk-date > div,
+	.bk-rm-num .select-dropdown-current a,
+	.bk-people > div {
+		&::before {
+			@include pos($abs, $t: 50%, $l: 10px);
+			@include same(30px, true);
+			@include bgs(30px);
+			@include translateY(-50%);
+		}
+	}//...
+
+	.bk-date #date_picker,
+	.bk-rm-num .select-dropdown,
+	.bk-people .wrapper,
+	.bk-rm-chk .wrapper {
+		height: $bk-common-wh;
+	}//...
+
+	.bk-date #date_picker > input,
+	.bk-rm-num .select-dropdown a,
+	.bk-people .personnel-chk h5,
+	.bk-people .select-dropdown a,
+	.bk-rm-chk .select-dropdown a,
+	.bk-rm-chk .bk-rm-name > span,
+	.bk-rm-chk .bk-rm-price {
+		line-height: $bk-common-wh - 2;
+	}//...
+
+	.bk-head {
+		margin:{
+			bottom: 45px;
+		};
+
+		.bk-ib-item {
+			&:nth-of-type(1) ~ .bk-ib-item {
+				margin:{
+					left: 5%;
+				};
+			}
+		}
+
+		.item-title {
+			margin:{
+				bottom: 10px;
+			};
+			@include font(.8125rem, $n, 300);
+			letter-spacing: -.04rem;
+		}
+	}
+
+	.bk-complete {
+		position: $rel;
+		z-index: -1;
+		@include opacity(50%, .3);
+
+		.select-dropdown {
+			dt {
+				a {
+					&::after {
+						content: none;
+					}
+				}
+			}
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1800px) {
+		#contents {
+			width: 50%;
+		}
+	}//1800
+
+	@include maxw(1680px) {
+		#contents {
+			width: 60%;
+		}
+	}//1680
+
+	@include maxw(1480px) {
+		#contents {
+			width: 70%;
+		}
+	}//1480
+
+	@include maxw(1180px) {
+		#contents {
+			width: 85%;
+		}
+
+		.bk-head {
+			.bk-ib-item {
+				&:nth-of-type(1) ~ .bk-ib-item {
+					margin:{
+						left: 2.5%;
+					};
+				}
+			}
+		}
+	}//1180
+
+	@include maxw(960px) {
+		#contents {
+			width: 75%;
+		}
+
+		.bk-head {
+			.bk-ib-item {
+				&:nth-of-type(1) ~ .bk-ib-item {
+					margin:{
+						left: auto;
+					};
+				}
+			}
+		}
+	}//960
+
+	@include maxw(768px) {
+		#contents {
+			width: 85%;
+		}
+
+		.bk-date #date_picker,
+		.bk-rm-num .select-dropdown,
+		.bk-people .wrapper,
+		.bk-rm-chk .wrapper {
+			height: $bk-common-wh - 15;
+		}
+
+		.bk-date #date_picker > input,
+		.bk-rm-num .select-dropdown a,
+		.bk-people .personnel-chk h5,
+		.bk-people .select-dropdown a,
+		.bk-rm-chk .select-dropdown a,
+		.bk-rm-chk .bk-rm-name > span,
+		.bk-rm-chk .bk-rm-price  {
+			line-height: $bk-common-wh - 17;
+		}
+	}//768
+
+	@include maxw(540px) {
+		.bk-date > div,
+		.bk-rm-num > div .select-dropdown .select-dropdown-current a,
+		.bk-people > div, {
+			&::before {
+				@include same(25px, true);
+				@include bgs(25px);
+			}
+		}
+	}//540
+
+	@include maxw(480px) {
+		.head-title {
+			strong {
+				&::after {
+					display: block;
+				}
+			}
+		}
+	}//480
+}//bk-step
+
+.bk-step1,
+.bk-step2 {
+	.contents-btm-btn {
+		margin:{
+			top: 50px;
+		};
+
+		.next {
+			width: 245px;
+			text-align: center;
+		}
+
+		i {
+			margin:{
+				left: 10px;
+			};
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		.contents-btm-btn {
+			margin:{
+				top: 40px;
+			};
+		}
+	}//768
+
+	@include maxw(480px) {
+		.contents-btm-btn {
+			margin:{
+				top: 30px;
+			};
+		}
+	}//480
+}//...
+
+.bk-step2 {
+	.opt-selected {
+		@include bdr(1px, $clr3);
+
+		.opt-select-btn {
+			@include bgc($clr3);
+		}
+	}
+}//bk-step2
+
+.bk-step3 {
+	#contents {
+		width: 25%;
+	}
+
+	.form {
+		margin:{
+			top: 50px;
+		};
+		padding: 3.125rem;
+		@include bgc(lighten($gray, .5%));
+	}
+
+	.contents-btm-btn {
+		margin:{
+			top: 50px;
+		};
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1480px) {
+		#contents {
+			width: 35%;
+		}
+	}//1480
+
+	@include maxw(1080px) {
+		#contents {
+			width: 45%;
+		}
+	}//1080
+
+	@include maxw(960px) {
+		#contents {
+			width: 55%;
+		}
+	}//960
+
+	@include maxw(768px) {
+		#contents {
+			width: 65%;
+		}
+	}//768
+
+	@include maxw(640px) {
+		#contents {
+			width: 75%;
+		}
+
+		.form {
+			padding: 3.125rem 1.875rem;
+		}
+	}//640
+
+	@include maxw(480px) {
+		#contents {
+			width: 100%;
+		}
+	}//480
+}//bk-step3
+
+
+
+/*예약 아이템 정렬*/
+.bk-ib-item {
+	float: left;
+
+	&.bk-date {
+		//width: 37.5%;
+		width: 50%;
+	}
+
+	&.bk-rm-num {
+		//width: 12.5%;
+		width: 17.5%;
+	}
+
+	&.bk-people {
+		//width: 40%;
+		width: 22.5%;
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1180px) {
+		/*
+		&.bk-date {
+			width: 37.5%;
+		}
+
+		&.bk-rm-num {
+			width: 15%;
+		}
+
+		&.bk-people {
+			width: 42.5%;
+		}
+		*/&.bk-date {
+			width: 45%;
+		}
+
+		&.bk-rm-num {
+			width: 20%;
+		}
+
+		&.bk-people {
+			width: 25%;
+		}
+	}//1180
+
+	@include maxw(960px) {
+		&.bk-date {
+			margin:{
+				bottom: 20px;
+			};
+			//width: 67.5%;
+			width: 100%;
+		}
+
+		&.bk-rm-num {
+			width: 40%;
+		}
+
+		&.bk-people {
+			margin:{
+				left: 5% $imp;
+			};
+			width: 55%;
+		}
+	}//960
+
+	/*
+	@include maxw(540px) {
+		&.bk-date {
+			width: 100%;
+		}
+
+		&.bk-rm-num {
+			margin:{
+				top: 20px;
+				left: auto $imp;
+			};
+			width: 100%;
+		}
+	}//540
+	*/
+}//bk-ib-item
+
+/*예약 날짜 선택*/
+.bk-date {
+	#date_picker {
+		position: $rel;
+
+		&::before {
+			z-index: -1;
+			@include bgi(img, calendar, png);
+		}
+
+		> input {
+			padding:{
+				right: .625rem;
+				left: 3.75rem;
+			};
+			@include wh(100%, 60px);
+			font-size: .9375rem;
+			letter-spacing: .08rem;
+			@include bgn;
+			cursor: pointer;
+
+			&:focus {
+				border-color: #000 $imp;
+				outline: 0;
+			}
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		#date_picker {
+			> input {
+				font-size: .875rem;
+			}
+		}
+	}//768
+
+	@include maxw(540px) {
+		#date_picker {
+			> input {
+				padding:{
+					left: 2.8125rem;
+				};
+			}
+		}
+	}//540
+
+	@include maxw(480px) {
+		#date_picker {
+			> input {
+				font-size: .75rem;
+			}
+		}
+	}//480
+}//bk-date
+
+/*예약 룸 개수 선택*/
+.bk-rm-num {
+	.select-dropdown {
+		a {
+			text-align: center;
+		}
+
+		dt {
+			a {
+				font-weight: 600;
+
+				&::after {
+					font-weight: normal;
+				}
+			}
+		}
+
+		.selected {
+			&::before {
+				background-image: url('../img/door_w.png');
+			}
+		}
+	}
+
+	.select-dropdown-current {
+		a {
+			position: $rel;
+
+			&::before {
+				@include bgi(img, door, png);
+			}
+		}
+	}
+}//bk-rm-num
+
+/*예약 인원 선택*/
+.bk-people {
+	> div {
+		position: $rel;
+		padding:{
+			left: 3.75rem;
+		};
+		font-size: 0;
+		text-align: right;
+
+		&::before {
+			content: "\ea04";
+			font-family: xeicon $imp;
+			@include font(1.625rem, $clr2);
+			text-align: center;
+		}
+	}
+
+	.personnel-chk {
+		@include ib-ctrl;
+		font-size: 0;
+
+		&:nth-of-type(1) ~ .personnel-chk {
+			position: $rel;
+			margin:{
+				left: 30px;
+			};
+
+			&::before {
+				content: "";
+				@include wh(1px, 100%);
+				@include pos($abs, $t: 0, $l: -21px);
+				@include bgc(lighten($bgc, 35%));
+			}
+		}
+	}
+
+	h5,
+	.select-dropdown {
+		@include ib-ctrl(top);
+	}
+
+	h5 {
+		position: $rel;
+		margin:{
+			right: 25px;
+		};
+		@include font(.70rem, lighten($clr, 45%), 500);
+		letter-spacing: -.04rem;
+
+		&::after {
+			content: "";
+			@include pos($abs, $t: 50%, $r: -20px);
+			@include wh(1px, 8px);
+			@include ib-ctrl;
+			@include bgc(lighten($bgc, 45%));
+			@include translateY(-50%);
+		}
+	}
+
+	.select-dropdown {
+		width: 70px;
+
+		a {
+			padding:{
+				left: 1.25rem;
+			};
+			text-align: left;
+		}
+
+		.selected {
+			color: $clr2;
+			@include bgn;
+
+			&::after {
+				color: $clr;
+			}
+		}
+	}
+
+	.select-dropdown-current {
+		a {
+			font-weight: 600;
+
+			&::after {
+				font-weight: normal;
+			}
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(540px) {
+		> div {
+			padding:{
+				left: 2.8125rem;
+			};
+
+			&::before {
+				font-size: 1.3125rem;
+			}
+		}
+
+		h5 {
+			margin:{
+				right: auto;
+			};
+
+			&::after {
+				content: none;
+			}
+		}
+
+		.select-dropdown {
+			width: 60px;
+
+			a {
+				padding:{
+					left: .9375rem;
+				};
+			}
+		}
+
+		.personnel-chk {
+			&:nth-of-type(1) ~ .personnel-chk {
+				margin:{
+					left: 20px;
+				};
+
+				&::before {
+					left: -16px;
+				}
+			}
+		}
+	}//540
+}//bk-people
+
+/*선택한 룸 확인*/
+.bk-rm-chk {
+	.bk-rm-img {
+		padding: 1.5625rem;
+		@include bgc(darken($gray, 2%));
+
+		img {
+			max-width: 100%
+		}
+	}
+
+	.wrapper {
+		margin:{
+			top: 10px;
+		};
+		@include bdr1(bottom, 1px, darken($bdr-clr, 30%));
+	}
+
+	.bk-rm-name,
+	.bk-rm-price {
+		width: 50%;
+		font-size: 1.5625rem;
+	}
+
+	.bk-rm-name {
+		width: 250px;
+		float: left;
+		font-family: $eng, $san;
+		font-weight: 300;
+
+		> span {
+			@include font($n, $clr2, 500);
+
+			&::before {
+				@include pos($rel, $t: 2px);
+				margin:{
+					right: .3125rem;
+				};
+			}
+		}
+	}
+
+	.select-dropdown {
+		dt a,
+		.selected {
+			@include font($n, $clr2, 500);
+
+			&::after {
+				color: $clr;
+				font-weight: normal;
+			}
+		}
+
+		.selected {
+			@include bgn;
+		}
+	}
+
+	.bk-rm-price {
+		padding:{
+			right: .9375rem;
+		};
+		float: right;
+		text-align: right;
+
+		i {
+			@include pos($rel, $t: 1px);
+			margin:{
+				right: 10px;
+			};
+		}
+
+		strong {
+			font-weight: 600;
+
+			&::after {
+				content: "원";
+				@include font(1.0625rem, $n, 300);
+				line-height: 1;
+			}
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		.bk-rm-img {
+			padding: 1.25rem;
+		}
+
+		.bk-rm-name,
+		.bk-rm-price {
+			width: auto;
+			font-size: 1.25rem;
+		}
+
+		.bk-rm-name {
+			min-width: 200px;
+		}
+
+		.bk-rm-price {
+			strong {
+				font-weight: 600;
+
+				&::after {
+					font-size: .875rem;
+				}
+			}
+		}
+	}//768
+
+	@include maxw(540px) {
+		.bk-rm-img {
+			padding: .625rem;
+		}
+
+		.bk-rm-name,
+		.bk-rm-price {
+			font-size: 1.0625rem;
+		}
+
+		.bk-rm-name {
+			min-width: 160px;
+		}
+	}//540
+
+	@include maxw(480px) {
+		.bk-rm-img {
+			padding: 0;
+		}
+
+		.wrapper {
+			margin:{
+				top: auto;
+			};
+			@include bgc(darken($clr1, 10%));
+		}
+
+		.bk-rm-name {
+			padding:{
+				left: .9375rem;
+			};
+			min-width: 130px;
+			font-size: .8125rem;
+		}
+
+		.select-dropdown {
+			dt a,
+			.selected {
+				color: #fff;
+
+				&::after {
+					color: #fff;
+				}
+			}
+
+			dd {
+				.selected {
+					color: $clr;
+				}
+			}
+		}
+
+		.bk-rm-price {
+			@include font(.8125rem, #fff);
+			color: #fff;
+
+			strong {
+				font-size: .8125rem;
+
+				&::after {
+					font-size: .75rem;
+				}
+			}
+		}
+	}//480
+}//bk-rm-chk
+
+/*룸이 없을 때*/
+.bk-no-rm {
+	.contents-btm-btn {
+		margin:{
+			top: 40px;
+		};
+
+		button,
+		a {
+			margin:{
+				top: 10px;
+			};
+			min-width: 140px;
+			@include font(.8125rem, lighten($clr, 30%));
+			letter-spacing: -.04rem;
+		}
+
+		i {
+			@include pos($rel, $t: 2px);
+			margin:{
+				right: 5px;
+			};
+			font-size: 1.0625rem;
+		}
+	}
+}//bk-no-rm
+
+/*예약 옵션 선택*/
+.bk-opt {
+	margin:{
+		bottom: 30px;
+	};
+	padding:{
+		bottom: 1.875rem;
+	};
+	border-bottom: $bdr;
+
+	.item-title {
+		margin:{
+			bottom: 15px;
+		};
+		@include font(1.25rem, $n, 500);
+		letter-spacing: .04rem;
+		text-transform: uppercase;
+
+		&::before {
+			content: "\e92b";
+			@include pos($rel, $t: -2px, $l: 0);
+			margin:{
+				right: 10px;
+			};
+			font-family: xeicon $imp;
+			@include font(1.5625rem, $clr2);
+			@include ib-ctrl;
+		}
+	}
+
+	.wrapper {
+		padding:{
+			right: 1.875rem;
+		};
+		width: 100%;
+		display: table;
+		@include bgc($gray);
+
+		&:nth-of-type(1) ~ .wrapper {
+			margin:{
+				top: 1.5625rem;
+			};
+		}
+	}
+
+	.bk-opt-img,
+	.bk-opt-txt,
+	.bk-opt-btn {
+		@include tc-ctrl;
+	}
+
+	.bk-opt-img {
+		@include same(150px);
+		@include bgp(50% 50%);
+		@include bgs(cover);
+	}
+
+	.bk-opt-txt {
+		padding: 1.875rem;
+		line-height: 1.45;
+	}
+
+	.opt-desc {
+		@include font(1.125rem, lighten($clr, 25%), 300);
+	}
+
+	.opt-num {
+		margin:{
+			top: 15px;
+		};
+
+		small,
+		strong {
+			@include ib-ctrl;
+		}
+
+		small {
+			margin:{
+				right: 10px;
+			};
+		}
+	}
+
+	.num {
+		@include font(1.5625rem, $clr3);
+	}
+
+	.price {
+		&::after {
+			content: "원";
+			@include pos($rel, $t: -1px);
+			@include font(1.0625rem, $n, 300);
+		}
+	}
+
+	.bk-opt-btn {
+		width: 100px;
+
+		input {
+			@include wh(100%, 45px);
+			color: #fff;
+			@include inline-ctrl(45px, $n, center);
+			@include bgc(lighten($clr2, 15%));
+
+			&:hover {
+				@include bgc(darken($clr2, 10%));
+			}
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(960px) {
+		.wrapper {
+			padding:{
+				right: 1.25rem;
+			};
+		}
+
+		.bk-opt-txt {
+			padding:{
+				right: 1.25rem;
+				left: 1.25rem;
+			};
+		}
+
+		.opt-desc {
+			font-size: 1rem;
+		}
+
+		.bk-opt-btn {
+			width: 70px;
+		}
+	}//960
+
+	@include maxw(768px) {
+		.wrapper {
+			padding:{
+				right: .9375rem;
+			};
+		}
+
+		.bk-opt-txt {
+			padding:{
+				right: .9375rem;
+				left: .9375rem;
+			};
+		}
+
+		.bk-opt-img {
+			@include same(120px);
+		}
+
+		.opt-desc {
+			font-size: .875rem;
+		}
+
+		.num {
+			font-size: 1.125rem;
+		}
+
+		.price {
+			&::after {
+				top: 0;
+				font-size: .8125rem;
+			}
+		}
+
+		.bk-opt-btn {
+			width: 60px;
+
+			button {
+				height: 35px;
+				font-size: .8125rem;
+				line-height: 35px;
+			}
+		}
+	}//768
+
+	@include maxw(580px) {
+		.wrapper {
+			padding:{
+				right: 0;
+			};
+		}
+
+		.bk-opt-img,
+		.bk-opt-txt,
+		.bk-opt-btn {
+			display: block;
+		}
+
+		.bk-opt-img {
+			margin:{
+				bottom: 20px;
+			};
+			@include wh(100%, 135px);
+		}
+
+		.opt-desc {
+			height: auto;
+		}
+
+		.bk-opt-btn {
+			// margin:{
+			// 	top: 20px;
+			// };
+			width: 100%;
+			text-align: right;
+		}
+	}//580
+
+	@include maxw(480px) {
+		.opt-desc {
+			font-size: .75rem;
+		}
+	}//480
+}//bk-opt
+
+
+
+/*마이페이지*/
+.mypage {
+	#contents {
+		width: 50%;
+
+		>.wrapper {
+			margin:{
+				top: 25px;
+			};
+			padding:{
+				top: 2.8125rem;
+			};
+			border-top: $bdr;
+		}
+	}
+
+	.mypage-info {
+		width: 55%;
+		float: left;
+	}
+
+	.mypage-btns {
+		margin:{
+			left: 10%;
+		};
+		width: 35%;
+		float: right;
+	}
+
+	.contents-btm-btn {
+		margin:{
+			top: 30px;
+		};
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1680px) {
+		#contents {
+			width: 60%;
+		}
+	}//1680
+
+	@include maxw(1480px) {
+		#contents {
+			width: 70%;
+		}
+	}//1480
+
+	@include maxw(1180px) {
+		#contents {
+			width: 80%;
+		}
+
+		.mypage-info {
+			width: 60%;
+		}
+
+		.mypage-btns {
+			margin:{
+				left: 5%;
+			};
+		}
+	}//1180
+
+	@include maxw(960px) {
+		#contents {
+			width: 90%;
+		}
+	}//960
+
+	@include maxw(768px) {
+		#contents {
+			width: 95%;
+		}
+
+		.mypage-info,
+		.mypage-btns {
+			width: 100% $imp;
+			float: none;
+		}
+
+		.mypage-btns {
+			margin:{
+				left: auto;
+			};
+		}
+	}//768
+}//mypage
+
+.mypage-info {
+	padding: 3.125rem;
+	@include bgc($gray);
+
+	legend {
+		margin:{
+			bottom: 25px;
+		};
+		font-size: 1.0625rem;
+		display: block;
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1180px) {
+		padding: 2.1875rem 1.875rem;
+	}//1180
+
+	@include maxw(768px) {
+		margin:{
+			top: 35px;
+		};
+
+		&.form {
+			input[type=text],
+			input[type=password] {
+				height: 50px;
+				line-height: 50px;
+			}
+		}
+	}//768
+
+	@include maxw(480px) {
+		legend {
+			@include font(.9375rem, $n, 500);
+		}
+
+		&.form {
+			input[type=text],
+			input[type=password] {
+				height: 40px;
+				line-height: 40px;
+			}
+		}
+	}//480
+}//mypage-info
+
+.mypage-btns {
+	> a {
+		display: block;
+
+		&:nth-of-type(1) ~ a {
+			margin:{
+				top: 30px;
+			};
+		}
+	}
+
+	[class^=btn-] {
+		padding: 2.1875rem 1.875rem;
+		@include font(1.5625rem, #fff, 200);
+		@include inline-ctrl($n, -.06rem, center);
+		display: block;
+
+		&:hover {
+			outline: 5px solid $clr;
+		}
+	}
+
+	.btn-bk-inquiry {
+		@include bgc($clr1);
+	}
+
+	.btn-request {
+		@include bgc($clr2);
+	}
+
+	.desc {
+		margin:{
+			top: 15px;
+		};
+		@include font(.8125rem, lighten($clr, 45%));
+		@include inline-ctrl(1.45, -.04rem, center);
+	}
+
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		padding:{
+			right: 1.875rem;
+			left: 1.875rem;
+		};
+		@include fix-after;
+
+		a {
+			width: 47.5%;
+			float: left;
+
+			&:nth-of-type(1) ~ a {
+				margin:{
+					top: auto;
+					left: 5%;
+				};
+			}
+		}
+
+		[class^=btn-] {
+			padding:{
+				top: 4vw;
+				bottom: 4vw;
+			};
+			font-size: 1.125rem;
+		}
+	}//768
+
+	@include maxw(480px) {
+		padding:{
+			right: .9375rem;
+			left: .9375rem;
+		};
+
+		[class^=btn-] {
+			@include font(.875rem, $n, 500);
+		}
+
+		.desc {
+			margin:{
+				top: 20px;
+				right: auto;
+				left: auto;
+			};
+			font-size: .75rem;
+		}
+	}//480
+}//mypage-btns
+
+
+
+/*board 공통*/
+.board-common {
+	#contents {
+		width: 960px;
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1080px) {
+		#contents {
+			padding:{
+				right: $space;
+				left: $space;
+			};
+			width: 100%;
+		}
+	}//1080
+
+	@include maxw(480px) {
+		#contents {
+			padding:{
+				right: $space-b1;
+				left: $space-b1;
+			};
+		}
+	}//480
+}//board-common
+
+/*공지사항*/
+.notice {
+	.pagination {
+		margin:{
+			top: 50px;
+		};
+	}
+
+
+
+	/*responsive*/
+	@include maxw(480px) {
+		.pagination {
+			margin:{
+				top: 30px;
+			};
+		}
+	}//480
+}//notice
+
+/*1:1문의*/
+.request {
+	.simple-info {
+		padding:{
+			top: 6.25rem;
+			right: 250px;
+			bottom: 6.25rem;
+		};
+		text-align: right;
+		@include bgc($gray);
+
+		address {
+			@include font(1.875rem, lighten($clr, 15%), 600);
+			@include inline-ctrl(1.65, -.04rem);
+		}
+
+		.hotline {
+			margin:{
+				top: 10px;
+			};
+			@include font(1.5625rem, lighten($clr, 20%), 500);
+			letter-spacing: .1rem;
+
+			&::before {
+				content: "hotline";
+				@include pos($rel, $t: -3px);
+				margin:{
+					right: 10px;
+				};
+				@include font(.75rem, $clr2);
+				display: $ib;
+			}
+		}
+	}
+
+	#contents {
+		padding:{
+			bottom: 6.25rem;
+		};
+	}
+
+	.list-type3,
+	.article-reply-view {
+		@include center(55%);
+	}
+
+	.form {
+		margin:{
+			top: -30px;
+			right: auto;
+			left: auto;
+		};
+		width: 40%;
+	}
+
+	.contents-btm-btn {
+		margin:{
+			top: 45px;
+		};
+	}
+
+	.pagination {
+		margin:{
+			top: 50px;
+		};
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1580px) {
+		.list-type3,
+		.article-reply-view {
+			width: 65%;
+		}
+	}//1580
+
+	@include maxw(1480px) {
+		.form {
+			width: 55%;
+		}
+	}//1480
+
+	@include maxw(1280px) {
+		.simple-info {
+			padding:{
+				top: 5rem;
+				right: 120px;
+				bottom: 6.25rem;
+			};
+		}
+
+		.list-type3,
+		.article-reply-view {
+			width: 75%;
+		}
+	}//1280
+
+	@include maxw(1180px) {
+		.form {
+			width: 65%;
+		}
+	}//1180
+
+	@include maxw(960px) {
+		.simple-info {
+			address {
+				font-size: 1.5625rem;
+			}
+
+			.hotline {
+				font-size: 1.25rem;
+			}
+		}
+
+		.form {
+			width: 75%;
+		}
+
+		.list-type3,
+		.article-reply-view {
+			width: 85%;
+		}
+	}//960
+
+	@include maxw(768px) {
+		.simple-info {
+			padding:{
+				top: 3.125rem;
+				right: 75px;
+				bottom: 5rem;
+			};
+
+			address {
+				font-size: 1.25rem;
+			}
+
+			.hotline {
+				font-size: .9375rem;
+
+				&::before {
+					top: 0;
+					font-size: .625rem;
+				}
+			}
+		}
+	}//768
+
+	@include maxw(480px) {
+		.simple-info {
+			padding:{
+				right: 55px;
+			};
+
+			address {
+				font-size: 1.0625rem;
+			}
+
+			.hotline {
+				font-size: .8125rem;
+			}
+		}
+
+		.pagination {
+			margin:{
+				top: 30px;
+			};
+		}
+	}//480
+}//request
+
+
+
+/*이벤트 리스트*/
+.event {
+	#contents {
+		width: 55%;
+	}
+
+	.grid-item {
+		div {
+			@include full;
+			max-width: 100% $imp;
+			overflow: hidden $imp;
+		}
+	}
+
+	.img-item {
+		width: 100%;
+
+		img {
+			@include full;
+			object-fit: cover;
+		}
+	}
+
+	.txt-item {
+		margin:{
+			top: 15px;
+		};
+	}
+
+	.article-title {
+		@include font($n, lighten($clr, 30%), 300);
+		line-height: 1.45;
+	}
+
+	.article-date {
+		margin:{
+			top: 10px;
+		};
+		padding:{
+			top: .4375rem;
+			right: .5rem;
+			bottom: .5rem;
+			left: .5rem;
+		};
+		@include font(.6875rem, lighten($clr, 25%));
+		@include inline-ctrl(1, .04rem);
+		display: $ib;
+		@include bgc(darken($gray, 3%));
+		@include radius(5px);
+	}
+
+	.pagination {
+		margin:{
+			top: 10px;
+		};
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1480px) {
+		#contents {
+			width: 60%;
+		}
+	}//1480
+
+	@include maxw(1280px) {
+		#contents {
+			width: 70%;
+		}
+
+		.article-title {
+			span {
+				max-width: 75%;
+			}
+		}
+	}//1280
+
+	@include maxw(1080px) {
+		#contents {
+			width: 75%;
+		}
+
+		.article-title {
+			span {
+				max-width: 77.5%;
+				font-size: .9375rem;
+			}
+		}
+	}//1080
+
+	@include maxw(768px) {
+		#contents {
+			width: 85%;
+		}
+
+		.article-title {
+			span {
+				font-size: .8125rem;
+			}
+		}
+	}//768
+
+	@include maxw(540px) {
+		#contents {
+			padding:{
+				right: .9375rem;
+				left: 2.1875rem;
+			};
+			width: 100%;
+		}
+	}//540
+
+	@include maxw(480px) {
+		.article-title {
+			span {
+				font-size: .75rem;
+			}
+		}
+	}//480
+}//event
+
+
+
+/*ABOUT, Food & Drinks, Facilities*/
+.info-common {
+	&.about {
+		.info-item {
+			> h4 {
+				margin:{
+					bottom: 50px;
+				};
+			}
+
+			.desc {
+				margin:{
+					bottom: 30px;
+				};
+			}
+		}
+	}
+
+	.hotel-info {
+		ul {
+			display: $ib;
+		}
+
+		li {
+			font-size: 0;
+			text-align: left;
+
+			&:nth-of-type(1) ~ li {
+				margin:{
+					top: 10px;
+				};
+			}
+		}
+
+		i,
+		p {
+			@include ib-ctrl;
+		}
+
+		p {
+			padding:{
+				left: 10px;
+			};
+			@include font(1rem, lighten($clr, 40%));
+		}
+
+		small {
+			font-size: .75rem;
+		}
+	}
+
+	.location {
+		@include center(960px);
+
+		.map {
+			@include wh(100%, 450px);
+			overflow: hidden;
+		}
+
+		.root_daum_roughmap {
+			padding: 0;
+			@include full;
+			border: 0;
+
+			.wrap_map {
+				@include auto;
+				height: 100%;
+			}
+		}
+
+		.map_border {
+			@include same(0);
+		}
+	}
+
+	.location-desc {
+		margin:{
+			top: 30px;
+		};
+
+		text-align: right;
+
+		dt {
+			margin:{
+				bottom: 10px;
+			};
+		}
+
+		dd {
+			@include font(.875rem, $n, 300);
+
+			&:nth-of-type(1) ~ dd {
+				margin:{
+					top: 5px;
+				};
+			}
+		}
+
+		strong {
+			font-weight: 400;
+
+			&::after {
+				content: ":";
+				margin:{
+					right: 3px;
+					left: 3px;
+				};
+			}
+		}
+
+		span {
+			color: lighten($clr, 40%);
+		}
+	}
+
+	.surrounding {
+		@include center(900px);
+
+		> div {
+			@include fix-after;
+		}
+
+		a {
+			margin:{
+				bottom: 0;
+			};
+			@include same(300px);
+			float: left;
+		}
+
+		figure {
+			img {
+				max-width: 100%;
+				font-size: 0;
+			}
+		}
+
+		figcaption {
+			margin:{
+				top: -80px;
+			};
+			height: 80px;
+			@include font($n, #fff, 300);
+		}
+	}
+
+	&.fnd {
+		.info-item {
+			> h4 {
+				margin:{
+					bottom: 35px;
+				};
+			}
+		}
+	}
+
+	.cafe-info {
+		p {
+			font-size: .875rem;
+		}
+
+		strong {
+			font-weight: 400;
+
+			&::after {
+				content: ":";
+				margin:{
+					right: 3px;
+					left: 3px;
+				};
+			}
+		}
+
+		span {
+			color: lighten($clr, 35%);
+		}
+	}
+
+
+
+	/*responsive*/
+	@include maxw(1080px) {
+		.location,
+		.surrounding {
+			padding:{
+				right: $space;
+				left: $space;
+			};
+			width: 100%;
+		}
+
+		.surrounding {
+			> div {
+				@include center(600px);
+				text-align: center;
+			}
+
+			figure {
+				@include full;
+
+				img {
+					@include full;
+					object-fit: cover;
+				}
+			}
+		}
+	}//1080
+
+	@include maxw(960px) {
+		.location {
+			.map {
+				height: 50vw $imp;
+			}
+		}
+	}//960
+
+	@include maxw(768px) {
+		.hotel-info {
+			padding:{
+				right: $space-b2;
+				left: $space-b2;
+			};
+
+			i {
+				width: 45px;
+			}
+
+			p {
+				@include calc(width, '100% - 45px');
+				font-size: .875rem;
+			}
+		}
+
+		.location,
+		.surrounding {
+			padding:{
+				right: $space-b2;
+				left: $space-b2;
+			};
+		}
+
+		.location-desc {
+			dd {
+				font-size: .8125rem;
+			}
+		}
+
+		.surrounding {
+			> div {
+				width: 300px;
+			}
+
+			a {
+				height: 200px;
+
+				&:nth-of-type(1) ~ a {
+					margin:{
+						top: 20px;
+					};
+				}
+			}
+		}
+	}//768
+
+	@include maxw(640px) {
+		.cafe-info {
+			p {
+				font-size: .8125rem;
+			}
+		}
+	}//640
+
+	@include maxw(480px) {
+		.hotel-info {
+			li {
+				&:nth-of-type(1) ~ li {
+					margin:{
+						top: 15px;
+					};
+					padding:{
+						top: 15px;
+					};
+					border-top: $bdr;
+				}
+			}
+
+			p {
+				@include font(.75rem, darken($clr, 10%));
+			}
+
+			small {
+				color: lighten($clr, 40%);
+			}
+		}
+
+		.location-desc {
+			dt {
+				font-weight: 500;
+			}
+
+			dd {
+				font-size: .75rem;
+			}
+		}
+
+		.cafe-info {
+			p {
+				font-size: .75rem;
+			}
+		}
+	}//480
+}//info-common
+
+.facilities {
+	#contents {
+		@include center(700px)
+	}
+
+	.item {
+		@include fix-after;
+
+		&:nth-child(odd) {
+			figure {
+				float: left;
+				text-align: right;
+			}
+
+			article {
+				padding:{
+					left: 30px;
+				};
+				float: right;
+				text-align: left;
+			}
+		}
+
+		&:nth-child(even) {
+			figure {
+				float: right;
+				text-align: left;
+			}
+
+			article {
+				padding:{
+					right: 30px;
+				};
+				float: left;
+				text-align: right;
+			}
+		}
+
+		&:nth-of-type(1) ~ .item {
+			margin:{
+				top: 120px;
+			};
+		}
+
+		article {
+			width: 350px;
+		}
+
+		figure {
+			width: 350px;
+
+			img {
+				max-width: 100%;
+			}
+		}
+
+		h4 {
+			margin:{
+				bottom: 35px;
+			};
+			@include font(1.25rem, $n, 500);
+			letter-spacing: -.04rem;
+
+			&:nth-of-type(1) ~ h4 {
+				margin:{
+					top: 35px;
+				};
+			}
+		}
+
+		.letters,
+		ul {
+			font-weight: 300;
+		}
+
+		.letters {
+			@include font(.875rem, lighten($clr, 35%));
+			@include inline-ctrl(1.85, -.04rem);
+		}
+
+		ul {
+			font-size: 0;
+		}
+
+		li {
+			padding:{
+				top: .3125rem;
+				bottom: .3125rem;
+			};
+
+			> div {
+				font-size: .8125rem;
+				@include ib-ctrl(top);
+			}
+
+			.lab {
+				letter-spacing: -.06rem;
+
+				&::after {
+					content: ":";
+					margin:{
+						right: 8px;
+						left: 3px;
+					};
+				}
+			}
+
+			> div:not(.lab) {
+				color: lighten($clr, 25%);
+
+				p {
+					&:nth-of-type(1) ~ p {
+						margin:{
+							top: 10px;
+						};
+					}
+				}
+			}
+		}
+	}
+
+
+
+	.insert-top-space {
+		margin:{
+			top: 25px;
+		};
+	}
+
+
+
+	/*responsive*/
+	@include maxw(768px) {
+		#contents {
+			padding:{
+				right: $space-b1;
+				left: $space-b1;
+			};
+			width: 100%;
+		}
+
+		.item {
+			article {
+				width: 60%;
+			}
+
+			figure {
+				width: 40%;
+			}
+
+			h4 {
+				margin:{
+					bottom: 25px;
+				};
+				font-size: 1.125rem;
+			}
+
+			.letters {
+				font-size: .8125rem;
+			}
+
+			li {
+				> div {
+					font-size: .75rem;
+				}
+			}
+		}
+	}//768
+
+	@include maxw(640px) {
+		.item {
+			@include center(250px);
+
+			&:nth-of-type(1) ~ .item {
+				margin:{
+					top: 80px;
+				};
+			}
+
+			article,
+			figure {
+				padding:{
+					right: 0 $imp;
+					left: 0 $imp;
+				};
+				width: 100%;
+				float: none;
+				text-align: left $imp;
+			}
+
+			article {
+				margin:{
+					top: 20px;
+				};
+			}
+		}
+	}//640
+
+	@include maxw(480px) {
+		.item {
+			&:nth-of-type(1) ~ .item {
+				margin:{
+					top: 50px;
+				};
+			}
+
+			h4 {
+				margin:{
+					bottom: 15px;
+				};
+				font-size: 1.0625rem;
+			}
+		}
+	}//480
+}//facilitiesvv

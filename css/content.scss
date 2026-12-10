@@ -1,0 +1,321 @@
+@import "variables";
+
+/*
+===================
+===================
+portfolio
+===================
+===================
+*/
+.pub {
+  &::before {
+    content: "i am \A Good \A Enough";
+    @include pst($fix, $t: 60%, $l: -1.25rem, $z: -1);
+    font-family: $shri;
+    @include fshc(8rem, 0.8, darken($lcr, 3%));
+    white-space: pre;
+    transform: translateY(-60%);
+  }
+
+  .folio-list,
+  .outfit-list {
+    margin: {
+      right: -60px;
+      left: -60px;
+    }
+  }
+
+  .folio-list {
+    margin: {
+      top: 3rem;
+    }
+
+    figure {
+      max-height: 380px;
+      font-size: 0;
+      overflow: hidden;
+      border: 1px solid #f6f6f6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      flex-shrink: 0;
+      display: block;
+      object-fit: cover;
+      object-position: center center;
+    }
+
+    .caption {
+      margin: {
+        top: 1rem;
+      }
+      @include fwshc(300, 0.9rem, 1.45, $cr);
+
+      span {
+        @include fwc(400, #000);
+      }
+    }
+  }
+
+  .outfit-list {
+    .swiper-wrapper {
+      align-items: center;
+    }
+    .swiper-slide {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        object-position: center center;
+      }
+    }
+  }
+
+  .ps {
+    margin: {
+      top: 7.5rem;
+    }
+    padding: {
+      right: 1.5rem;
+      left: 1.5rem;
+    }
+    font-weight: 900;
+    @include fshc(3rem, 1, lighten($cr, 20%));
+    @include spc(-0.28rem, 0.15rem);
+    text-align: center;
+  }
+
+  #footer {
+    text-align: center;
+  }
+
+  .swiper-scrollbar {
+    top: 0;
+    right: $side-space + 30px;
+    left: auto $imp;
+    width: 15% $imp;
+  }
+
+  .swiper-container-horizontal > .swiper-scrollbar {
+    height: 5px;
+  }
+
+  .swiper-pagination-progressbar,
+  .swiper-pagination-progressbar-fill {
+    overflow: hidden;
+  }
+
+  //break
+  @include maxw(1480px) {
+    .swiper-scrollbar {
+      right: $side-space - 50px;
+      width: 30% $imp;
+    }
+  } //1480
+
+  @include maxw(1280px) {
+    .swiper-scrollbar {
+      right: $side-space - 80px;
+    }
+  } //1280
+
+  @include maxw(1080px) {
+    .ps {
+      font-size: 2.5rem;
+      @include spc(-0.18rem, 0.08rem);
+    }
+  } //1080
+
+  @include maxw(768px) {
+    .ps {
+      font-size: 5.5vw;
+      @include spc(-0.12rem, 0.06rem);
+    }
+
+    .swiper-scrollbar {
+      right: $side-space - 120px;
+    }
+  } //768
+
+  @include maxw(480px) {
+    &::before {
+      font-size: 25vw;
+    }
+  } //480
+
+  @include maxw(360px) {
+    &::before {
+      top: 55%;
+    }
+
+    .ps {
+      font-size: 22px;
+    }
+  } //360
+}
+
+.contents-head {
+  margin: {
+    bottom: 2.5rem;
+  }
+  padding: {
+    right: $side-space;
+    left: $side-space;
+  }
+  @include wh(100%, $hdr-space);
+  text-align: center;
+  display: table;
+
+  > div {
+    @include tc-ctrl(bottom);
+  }
+
+  .ttl {
+    font-family: $shri;
+    @include fshc(3.5rem, 1, $cr);
+    white-space: nowrap;
+  }
+
+  .lead {
+    margin: {
+      top: 0.75rem;
+    }
+    @include fws(300, 0.75rem);
+    word-break: keep-all;
+  }
+
+  //break
+  @include maxw(1080px) {
+    padding: {
+      right: $side-space - 75px;
+      left: $side-space - 75px;
+    }
+    height: $hdr-space - 40px;
+
+    .ttl {
+      font-size: 2.5rem;
+    }
+  } //1080
+
+  @include maxw(768px) {
+    padding: {
+      right: $side-space - 100px;
+      left: $side-space - 100px;
+    }
+    height: $hdr-space - 60px;
+
+    .ttl {
+      font-size: 2rem;
+    }
+
+    .lead {
+      margin: {
+        top: 5px;
+      }
+    }
+  } //768
+
+  @include maxw(480px) {
+    padding: {
+      right: $side-space - 125px;
+      left: $side-space - 125px;
+    }
+    height: $hdr-space - 80px;
+
+    .ttl {
+      font-size: 20px;
+    }
+
+    .lead {
+      margin: {
+        top: 3px;
+      }
+    }
+  } //480
+
+  @include maxw(360px) {
+    padding: {
+      right: $side-space - 150px;
+      left: $side-space - 150px;
+    }
+    height: $hdr-space - 100px;
+  } //360
+}
+
+/*
+===================
+===================
+PUBLISHING
+===================
+===================
+*/
+.publishing {
+  .item {
+    > a {
+      padding: 2.5rem;
+      min-height: 250px;
+      display: block;
+
+      &:hover {
+        .types,
+        .title {
+          color: rgba($mcr, 0.45);
+        }
+      }
+    }
+
+    span {
+      display: block;
+    }
+  }
+
+  .types {
+    margin: {
+      bottom: 1rem;
+    }
+    font-family: $shri;
+    @include fshc(2rem, 1, $cr);
+  }
+
+  .title {
+    @include fsh(0.9rem, 1.15rem);
+  }
+
+  //break
+  @include maxw(1080px) {
+    .item {
+      > a {
+        padding: {
+          right: 2rem;
+          left: 2rem;
+        }
+        min-height: 22.5vw;
+      }
+    }
+
+    .types {
+      font-size: 1.5rem;
+    }
+
+    .title {
+      font-size: 15px;
+    }
+  } //1080
+
+  @include maxw(480px) {
+    .types {
+      font-size: 1.25rem;
+    }
+
+    .title {
+      font-size: 12px;
+    }
+  } //480
+}

@@ -1,0 +1,570 @@
+@charset "utf-8";
+@import 'variables';
+
+
+
+.nav-modal {
+	//**************************************************media
+	@media screen and (max-width: 992px) {
+    .company-info {
+      color: #fff;
+      display: block $imp;
+    }
+	}//992
+}//nav-modal
+
+
+/*showcase*/
+.showcase {
+	position: $rel;
+	padding-right: 50px;
+	padding-left: 50px;
+	min-height: 100vh;
+	@include bgc(#000);
+
+	.txt-slide {
+		@include po($rel, $n, $n, 1);
+		width: 100%;
+		min-height: 100vh;
+
+		.slide {
+			@include po($abs, 0, 0);
+			@include wh(100%, 100%);
+			@include prefix(justify-content, center, webkit ms);
+			overflow: hidden;
+		}
+
+		.slide-content {
+			@include po($rel, 50%, 50%);
+			color: #fff;
+			text-align: center;
+			@include translate(-50%, -50%);
+
+			h1 {
+				@include font($SCD, 3.5rem, rgba(255,255,255,.85), 100);
+				text-transform: uppercase;
+			}
+
+			h2 {
+				margin-top: 2rem;
+				@include fon(1.5rem, rgba(255,255,255,.85), 600);
+				text-transform: uppercase;
+			}
+
+			p {
+				margin-top: 1.5rem;
+				@include font($barlow, $n, rgba(255,255,255,.85), 300);
+				letter-spacing: .03rem $imp;
+
+				a {
+					position: $rel;
+					color: #b6483d;
+					text-decoration: none;
+
+					&:hover::after {
+						width: 180px;
+					}
+
+					&::after {
+						content: "";
+						@include pos($abs, $btm: -3px, $left: 0);
+						@include wh(0, 1px);
+						@include bgc($main-clr);
+						display: block;
+						@include trst(all, .5s);
+					}
+				}
+			}
+
+			ul {
+				li {
+					display: $ib;
+
+					p {
+						position: $rel;
+
+						&::after {
+							content: "";
+							margin: 0 20px;
+							@include wh(8px, 8px);
+							@include bgc(#fff);
+							display: $ib;
+							@include radius(50%);
+						}
+					}
+
+					&:last-of-type p::after {
+						display: none;
+					}
+				}
+			}
+
+			button {
+				margin-top: 30px;
+				@include wh(100px, 100px);
+				@include fon($n, .9rem, #fff);
+				@include let(100px, $n, center);
+				@include bgc($main-clr);
+				@include radius(50%);
+				cursor: pointer;
+				@include trst(all, .5s);
+
+				&:hover {
+					color: #b6483d;
+					@include bgc(#fff);
+				}
+			}
+		}//slide-content
+	}//txt-slide
+
+	.slide.slide-a {
+		z-index: 400;
+
+		h1 {
+			letter-spacing: -.3rem;
+
+			&:nth-of-type(2) {
+				margin-top: .8rem;
+			}
+		}
+
+		p {
+			letter-spacing: -.08rem;
+		}
+
+		.slide-a-child {
+			opacity: 0;
+			@include translateY(50px);
+			@include trst(all, 1s);
+
+			&.is-visible {
+				opacity: 1;
+				@include translateY(0);
+			}
+		}
+	}//slide.slide-a
+
+	.slide.slide-b {
+		z-index: 300;
+
+		h1 {
+			letter-spacing: -.3rem;
+
+			&:nth-of-type(2) {
+				margin-top: .8rem;
+			}
+		}
+
+		p {
+			letter-spacing: -.08rem;
+		}
+
+		h2 {
+			@include translateX(50px);
+		}
+
+		p:first-of-type {
+			margin-bottom: 20px;
+			@include translateX(-50px);
+		}
+
+		p:last-of-type {
+			@include translateX(50px);
+		}
+
+		.slide-b-child {
+			opacity: 0;
+			@include trst(all, 1s);
+
+			&.is-visible {
+				opacity: 1;
+				@include translateX(0);
+			}
+		}
+	}//slide.slide-b
+
+	.slide.slide-c {
+		z-index: 200;
+
+		h1 {
+			letter-spacing: -.3rem;
+
+			&:nth-of-type(2) {
+				margin-top: .8rem;
+			}
+		}
+
+		p {
+			letter-spacing: -.08rem;
+		}
+
+		.slide-c-child {
+			opacity: 0;
+			-webkit-transition: all 1s cubic-bezier(0.25, 0.25, 0.23, 1.405);
+			transition: all 1s cubic-bezier(0.25, 0.25, 0.23, 1.405);
+			@include scale(0.5);
+
+			&.is-visible {
+				opacity: 1;
+				@include scale(1);
+			}
+		}
+	}//slide.slide-c
+
+	.slide.slide-d {
+		z-index: 100;
+
+		h1 {
+			@include font($barlow, 5rem, $n, 800);
+		}
+
+		.slide-d-child {
+			opacity: 0;
+			@include trst(all, 1s);
+			@include translateY(-50px);
+
+			&.is-visible {
+				opacity: 1;
+				@include translateY(0);
+			}
+		}
+
+		button.slide-d-child {
+			@include translateY(50px);
+		}
+	}//slide.slide-d
+
+
+
+	.btns {
+		@include pos($abs, $top: 50%, $right: 5%, $z: 3);
+		width: 210px;
+		@include translate(-5%, -50%);
+
+		.shortcut {
+			.btn {
+				padding: 5px 20px 7px;
+				@include font($titi, 1.15rem, #fff, 300);
+				text-transform: uppercase;
+				letter-spacing: .1rem;
+				display: block;
+
+				&:hover {
+					margin-left: 5px;
+					color: $main-clr $imp;
+					@include trst(all, .3s, ease);
+				}
+			}//btn
+		}//shortcut
+
+        .white-box {
+            position: $sta;
+            margin-top: .5625rem;
+            margin-bottom: .5625rem;
+            @include font($titi, 1.15rem, #fff $imp, 300);
+            letter-spacing: 0 $imp;
+            @include bdr(5px, #fff);
+        }//white-box
+
+		.company-info {
+			margin-top: 2.5rem;
+
+			&::before {
+				content: "";
+				margin-bottom: 15px;
+				margin-left: 20px;
+				@include wh(1px, 100px);
+				@include bgc(rgba(255,255,255,.2));
+				display: block;
+			}
+
+			.btn {
+				padding-left: 20px;
+				padding-right: 50px;
+				height: 35px;
+				display: $ib;
+				@include bg(img/main, arr_down_white_, png, $no 100% 0);
+
+				&:hover {
+					@include bg(img/main, arr_down_white, png, $no 100% 0);
+
+					em {
+						color: $main-clr $imp;
+						@include trst(color, .3s, ease);
+					}
+				}
+
+				> span {
+					color: #fff;
+					text-align: right;
+					text-transform: uppercase;
+					display: $ib;
+
+					em {
+						display: block;
+					}
+
+					.desc-txt {
+						@include fon(.6rem, #999, 700);
+						letter-spacing: .06rem;
+					}
+
+					.content-txt {
+						margin-top: 7px;
+						@include fon(1rem, $n, 600);
+						letter-spacing: 1px;
+					}
+				}
+			}//btn
+		}//company-info
+	}//btns
+
+	& + #footer {
+		z-index: 3;
+	}
+}//showcase
+
+//**************************************************media
+.showcase {
+	@media screen and (max-width: 1280px) {
+		.txt-slide {
+			.slide {
+				@include prefix(justify-content, left, webkit ms);
+			}
+
+			.slide-content {
+				margin: inherit;
+				text-align: left;
+			}
+		}
+	}//1280
+
+	@media screen and (min-width: 993px) {
+		#buntBtn {
+			margin-top: 2rem;
+			margin-left: 3px;
+			padding: 10px 15px 10px 18px;
+			@include font($titi, .75rem, rgba(255,255,255,.45));
+			text-transform: uppercase;
+			letter-spacing: .1rem;
+			cursor: pointer;
+			@include bgc(rgba(0,0,0,.25));
+			@include radius(50px);
+			border: none;
+
+			&:hover {
+				color: $main-clr;
+			}
+		}//buntBtn
+	}
+
+	@media screen and (max-width: 992px) {
+		.txt-slide {
+			min-height: inherit;
+
+			.slide {
+				@include prefix(justify-content, center, webkit ms);
+			}
+
+			.slide-content {
+				top: 30%;
+				left: 0;
+				text-align: center;
+				@include translate(0, 0);
+			}
+		}
+
+		.btns {
+			top: auto;
+          right: 50px;
+          bottom: 200px;
+          left: 50px;
+			width: auto;
+			line-height: 1.8rem;
+			text-align: center;
+			@include translate(0, 0);
+
+			.btn {
+				@include dv($ib $imp, middle $imp);
+			}
+
+			.shortcut {
+				margin-right: 1rem;
+				@include dv;
+
+				.btn:not(.white-box) {
+                    padding: 0;
+
+					&:nth-of-type(1) {
+						margin-right: 1rem;
+					}
+
+                    &:nth-of-type(3) {
+						margin-left: 1rem;
+					}
+				}//btn
+
+                .btn {
+                    &:hover {
+						margin-left: 0;
+					}
+                }//btn
+			}//shortcut
+
+			.company-info {
+				margin-top: 0;
+				margin-right: 1rem;
+				@include dv;
+
+				&::before {
+					@include po($rel, .5rem);
+					margin-left: 0;
+					margin-right: 1rem;
+					@include wh(50px, 1px);
+					@include dv;
+				}
+
+				.btn {
+					margin-top: 0;
+					padding-right: 0;
+					padding-left: 0;
+					height: auto;
+					@include bgn;
+
+					&:hover {
+						@include bgn;
+					}
+
+					> span {
+						text-align: left;
+						vertical-align: middle;
+
+						.desc-txt {
+							margin-top: 0;
+							@include font($titi, 1rem, #fff, 300);
+						}
+
+						.content-txt {
+							display: none;
+						}
+					}
+				}
+			}//company-info
+
+			#buntBtn {
+				display: none;
+			}//buntBtn
+		}//btns
+
+        & + #footer {
+            .info,
+            address {
+                display: none;
+            }
+        }
+	}//992
+
+	@media (max-width: 768px) {
+		padding-right: 30px;
+		padding-left: 30px;
+
+		.txt-slide {
+			.slide-content {
+				h1 {
+					font-size: 2.5rem;
+				}
+			}
+		}//txt-slide
+
+		.slide-c-child {
+			display: block $imp;
+		}
+
+		p::after {
+			display: none $imp;
+		}
+
+		/*
+		button.replay {
+			width: 80px $imp;
+			height: 80px $imp;
+			line-height: 80px $imp;
+			font-size: 14px $imp;
+		}
+
+		a:hover::after {
+			width: 140px $imp;
+		}
+		*/
+
+		.slide.slide-a,
+		.slide.slide-b,
+		.slide.slide-c {
+			h1 {
+				letter-spacing: -.15rem;
+			}
+		}
+
+		.slide.slide-d {
+			h1 {
+				font-size: 3.5rem;
+			}
+		}
+	}//768
+
+    @media screen and (max-height: 640px) {
+        min-height: 640px;
+    }//640
+
+	@media screen and (max-width: 540px) {
+		.btns {
+			.company-info {
+				margin-top: .625rem;
+				display: block;
+
+				&::before {
+					content: none;
+				}
+			}
+		}//btn
+
+		.txt-slide {
+			.slide-content {
+				h1 {
+					font-size: 1.7rem;
+				}
+			}
+		}//txt-slide
+
+		.slide.slide-d {
+			h1 {
+				font-size: 2.7rem;
+			}
+		}
+	}//540
+
+    @media screen and (max-width: 480px) {
+        .btns {
+            .shortcut {
+                .btn {
+                    margin-right: 0 $imp;
+                    margin-left: 0 $imp;
+                    width: 60%;
+                }//btn
+            }//shortcut
+        }
+    }
+}//showcase
+
+
+
+
+
+//**************************************************media
+.bunt-video-wrapper {
+	@media screen and (max-width: 992px) {
+		.cover {
+      @include bg(vod, whale, jpg);
+		}
+	}
+}//bunt-video-wrapper

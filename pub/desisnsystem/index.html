@@ -1,0 +1,1082 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SunQ Desktop UI Guidelines</title>
+<meta name="description" content="SunQ Desktop UI Guidelines">
+<link rel="stylesheet" href="fonts/pretendard.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js"></script>
+
+  </head>
+
+  <body>
+    <header class="site-header">
+  <div class="wrapper">
+    <h1>
+      <a class="site-logo" href="index.html" aria-label="SunQ Desktop Design System Home">
+        <span>SunQ Desktop Design System</span>
+      </a>
+    </h1>
+    <nav class="site-nav" aria-label="Main navigation">
+      
+        <a href="index.html#color">Color</a>
+      
+        <a href="index.html#typography">Typography</a>
+      
+        <a href="index.html#layout">Layout</a>
+      
+        <a href="index.html#shape">Shape</a>
+      
+        <a href="index.html#elevation">Elevation</a>
+      
+        <a href="component.html">Component</a>
+      
+    </nav>
+  </div>
+</header>
+
+
+    <main id="main" class="main">
+      <section class="section section--hero">
+        <p class="section-eyebrow">SunQ Desktop</p>
+        <h2 class="section-title">
+          SunQ<br>
+          Design System ver.1
+        </h2>
+        <p class="section-desc">
+          This design system is a guide for front-end developer.
+        </p>
+      </section>
+
+      <section class="section section--color" id="color">
+        <header class="section-head">
+          <p class="section-eyebrow">01. Color</p>
+          <h2 class="section-title">Color Palette & Roles</h2>
+        </header>
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">Primary & Secondary & Accent</h3>
+          </header>
+          <div class="article-content">
+            <ul class="color-swatch">
+              <li class="color-swatch__primary">
+                <div class="color-swatch__sample">Primary</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-primary</dt>
+                  <dd>#019d80</dd>
+                  <dd>주요 BUTTON, 핵심 TEXT, Brand Anchor1</dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-primary, 0부터
+                      100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">40</li>
+                      <li class="color-swatch__scale">60</li>
+                    </ul>
+
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-primary, 0부터
+                      100까지, 0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">40, 0.5</li>
+                      <li class="color-swatch__alpha">60, 0.5</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+
+              <li class="color-swatch__secondary">
+                <div class="color-swatch__sample">Secondary</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-secondary</dt>
+                  <dd>#377cf6</dd>
+                  <dd>보조 BUTTON, Sub Contents, Supporting UI</dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-secondary,
+                      0부터 100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">30</li>
+                      <li class="color-swatch__scale">70</li>
+                    </ul>
+
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-secondary,
+                      0부터 100까지, 0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">30, 0.5</li>
+                      <li class="color-swatch__alpha">70, 0.5</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+
+              <li class="color-swatch__accent">
+                <div class="color-swatch__sample"><span>Accent</span></div>
+                <dl class="color-swatch__example">
+                  <dt>$color-accent</dt>
+                  <dd>#0bb6c5</dd>
+                  <dd>강조 요소, 상태 표현, Point Highlight</dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-accent, 0부터
+                      100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">20</li>
+                      <li class="color-swatch__scale">80</li>
+                    </ul>
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-accent, 0부터
+                      100까지, 0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">20, 0.5</li>
+                      <li class="color-swatch__alpha">80, 0.5</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">Gray & Neutral & Black, White</h3>
+          </header>
+          <div class="article-content">
+            <ul class="color-swatch">
+              <li class="color-swatch__gray">
+                <div class="color-swatch__sample">Gray</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-gray</dt>
+                  <dd>#adb5bd</dd>
+                  <dd>text, icon, background, border, divider 등</dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-gray, 0부터
+                      100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">40</li>
+                      <li class="color-swatch__scale">60</li>
+                    </ul>
+
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-gray, 0부터
+                      100까지, 0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">40, 0.5</li>
+                      <li class="color-swatch__alpha">60, 0.5</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+
+              <li class="color-swatch__neutral">
+                <div class="color-swatch__sample">Neutral</div>
+                <dl class="color-swatch__example">
+                  <dt>$bg-neutral</dt>
+                  <dd>#283556</dd>
+                  <dd>background, surface 등</dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>bg-neutral&#40;lightest,
+                      lighter, light, soft, default, dark, darker, darkest&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">30</li>
+                      <li class="color-swatch__scale">70</li>
+                    </ul>
+
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>bg-neutral&#40;default,
+                      0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">light, 0.3</li>
+                      <li class="color-swatch__alpha">darker, 0.7</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+
+              <li class="color-swatch__black">
+                <div class="color-swatch__sample">
+                  <span>Base(Black) & Alpha</span>
+                </div>
+                <dl class="color-swatch__example">
+                  <dt>$alpha-base</dt>
+                  <dd>#111111</dd>
+                  <dd>Text, Icon, Border, Overlay, Foreground</dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>$alpha-base /
+                      tone&#40;$alpha-base, 1&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">0</li>
+                      <li class="color-swatch__scale">100</li>
+                    </ul>
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$alpha-base, 0부터
+                      100까지, 0.1부터 10까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">0.2</li>
+                      <li class="color-swatch__alpha">0.8</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+
+              <li class="color-swatch__white">
+                <div class="color-swatch__sample">
+                  <span>White & Alpha</span>
+                </div>
+                <dl class="color-swatch__example">
+                  <dt>$alpha-inverse</dt>
+                  <dd>#f7f8f9</dd>
+                  <dd>Surface, Inverse Text, Highlight, Overlay, Background</dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>$alpha-inverse /
+                      tone&#40;$alpha-inverse, 1&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">0</li>
+                      <li class="color-swatch__scale">100</li>
+                    </ul>
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-white, 0부터
+                      100까지, 0.1부터 10까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">0.1</li>
+                      <li class="color-swatch__alpha">0.9</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">Graphic</h3>
+          </header>
+          <div class="article-content">
+            <ul class="color-swatch">
+              <li class="color-swatch__violet">
+                <div class="color-swatch__sample">Violet</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-violet</dt>
+                  <dd>#7b5ae2</dd>
+                  <dd>
+                    Chart, Legend Calendar, Statistics, Map, Illustration 등
+                  </dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-violet, 0부터
+                      100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">40</li>
+                      <li class="color-swatch__scale">60</li>
+                    </ul>
+
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-violet, 0부터
+                      100까지, 0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">40</li>
+                      <li class="color-swatch__alpha">60</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+              <li class="color-swatch__orange">
+                <div class="color-swatch__sample">Orange</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-violet</dt>
+                  <dd>#ff5927</dd>
+                  <dd>
+                    Chart, Legend Calendar, Statistics, Map, Illustration 등
+                  </dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-orange, 0부터
+                      100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">30</li>
+                      <li class="color-swatch__scale">70</li>
+                    </ul>
+
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-orange, 0부터
+                      100까지, 0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">30</li>
+                      <li class="color-swatch__alpha">70</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+              <li class="color-swatch__yellow">
+                <div class="color-swatch__sample">Yellow</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-violet</dt>
+                  <dd>#ffaa00</dd>
+                  <dd>
+                    Chart, Legend Calendar, Statistics, Map, Illustration 등
+                  </dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-yellow, 0부터
+                      100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">20</li>
+                      <li class="color-swatch__scale">80</li>
+                    </ul>
+
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-yellow, 0부터
+                      100까지, 0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">20</li>
+                      <li class="color-swatch__alpha">80</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+              <li class="color-swatch__red">
+                <div class="color-swatch__sample">Red</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-violet</dt>
+                  <dd>#fc556f</dd>
+                  <dd>
+                    Chart, Legend Calendar, Statistics, Map, Illustration 등
+                  </dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-red, 0부터
+                      100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">10</li>
+                      <li class="color-swatch__scale">90</li>
+                    </ul>
+
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-red, 0부터
+                      100까지, 0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">10</li>
+                      <li class="color-swatch__alpha">90</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+              <li class="color-swatch__blue">
+                <div class="color-swatch__sample">Blue</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-violet</dt>
+                  <dd>#4e66ee</dd>
+                  <dd>
+                    Chart, Legend Calendar, Statistics, Map, Illustration 등
+                  </dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-blue, 0부터
+                      100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">40</li>
+                      <li class="color-swatch__scale">60</li>
+                    </ul>
+
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-blue, 0부터
+                      100까지, 0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">40</li>
+                      <li class="color-swatch__alpha">60</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+              <li class="color-swatch__green">
+                <div class="color-swatch__sample">Green</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-violet</dt>
+                  <dd>#3fd370</dd>
+                  <dd>
+                    Chart, Legend Calendar, Statistics, Map, Illustration 등
+                  </dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-green, 0부터
+                      100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">30</li>
+                      <li class="color-swatch__scale">70</li>
+                    </ul>
+
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-green, 0부터
+                      100까지, 0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">30</li>
+                      <li class="color-swatch__alpha">70</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+              <li class="color-swatch__purple">
+                <div class="color-swatch__sample">Purple</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-violet</dt>
+                  <dd>#f745da</dd>
+                  <dd>
+                    Chart, Legend Calendar, Statistics, Map, Illustration 등
+                  </dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-purple, 0부터
+                      100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">30</li>
+                      <li class="color-swatch__scale">70</li>
+                    </ul>
+
+                    <p class="kicker">
+                      <strong>Alpha</strong><br>tone&#40;$color-purple, 0부터
+                      100까지, 0.1부터 1까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__alpha">30</li>
+                      <li class="color-swatch__alpha">70</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">Status Color</h3>
+          </header>
+          <div class="article-content">
+            <ul class="color-swatch">
+              <li class="color-swatch__danger">
+                <div class="color-swatch__sample">Danger</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-status-danger</dt>
+                  <dd>ff5c5d</dd>
+                  <dd>
+                    Chart, Legend Calendar, Statistics, Map, Illustration 등
+                  </dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-status-danger,
+                      0부터 100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">40</li>
+                      <li class="color-swatch__scale">60</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+              <li class="color-swatch__warning">
+                <div class="color-swatch__sample">Warning</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-status-danger</dt>
+                  <dd>#ecad01</dd>
+                  <dd>
+                    Chart, Legend Calendar, Statistics, Map, Illustration 등
+                  </dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-status-warning, 0부터 100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">40</li>
+                      <li class="color-swatch__scale">60</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+              <li class="color-swatch__success">
+                <div class="color-swatch__sample">success</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-status-success</dt>
+                  <dd>#42dd73</dd>
+                  <dd>
+                    Chart, Legend Calendar, Statistics, Map, Illustration 등
+                  </dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-status-success, 0부터 100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">40</li>
+                      <li class="color-swatch__scale">60</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+              <li class="color-swatch__information">
+                <div class="color-swatch__sample">information</div>
+                <dl class="color-swatch__example">
+                  <dt>$color-status-information</dt>
+                  <dd>#0b6eff</dd>
+                  <dd>
+                    Chart, Legend Calendar, Statistics, Map, Illustration 등
+                  </dd>
+                  <dd class="color-swatch__variant">
+                    <p class="kicker">
+                      <strong>Scale</strong><br>tone&#40;$color-status-information, 0부터
+                      100까지&#41;
+                    </p>
+                    <ul class="color-swatch__variant-list">
+                      <li class="color-swatch__scale">40</li>
+                      <li class="color-swatch__scale">60</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section class="section section--typography" id="typography">
+        <header class="section-head">
+          <p class="section-eyebrow">02. Typography</p>
+          <h2 class="section-title">Typography Rules</h2>
+        </header>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">Typography Scale</h3>
+          </header>
+
+          <div class="guide">
+            <p class="guide-content">
+              font-family: Pretendard<br>
+              @include typo&#40;display, xxxlarge, xxxxlarge, extrabold,
+              600&#41;;
+            </p>
+            <p class="guide-helper">
+              활용1. group, 최소사이즈, 최대사이즈, weight, line-height<br>
+              활용2. group, 기본사이즈<br>
+              사이즈를 하나만 쓰거나 중간 중간 값이 없을 경우 null 처리,
+              font-weight, line-height가 없을 때는 아예 삭제 가능
+            </p>
+          </div>
+
+          <div class="article-content">
+            <dl class="typography-scale">
+              <div class="typography-scale__display">
+                <dt>1. Display</dt>
+                <dd class="xxsmall">xxsmall</dd>
+                <dd class="xsmall">xsmall</dd>
+                <dd class="small">small</dd>
+                <dd class="medium">medium</dd>
+                <dd class="large">large</dd>
+                <dd class="xlarge">xlarge</dd>
+                <dd class="xxlarge">xxlarge</dd>
+                <dd class="xxxlarge">xxxlarge</dd>
+                <dd class="xxxxlarge">xxxxlarge</dd>
+              </div>
+
+              <div class="typography-scale__heading">
+                <dt>2. Heading</dt>
+                <dd class="xxxsmall">xxxsmall</dd>
+                <dd class="xxsmall">xxsmall</dd>
+                <dd class="xsmall">xsmall</dd>
+                <dd class="small">small</dd>
+                <dd class="medium">medium</dd>
+                <dd class="large">large</dd>
+                <dd class="xlarge">xlarge</dd>
+                <dd class="xxlarge">xxlarge</dd>
+              </div>
+
+              <div class="typography-scale__body">
+                <dt>3. Body</dt>
+                <dd class="xxxxsmall">xxxxsmall</dd>
+                <dd class="xxxsmall">xxxsmall</dd>
+                <dd class="xxsmall">xxsmall</dd>
+                <dd class="xsmall">xsmall</dd>
+                <dd class="small">small</dd>
+                <dd class="medium">medium</dd>
+                <dd class="large">large</dd>
+                <dd class="xlarge">xlarge</dd>
+                <dd class="xxlarge">xxlarge</dd>
+                <dd class="xxxlarge">xxxlarge</dd>
+                <dd class="xxxxlarge">xxxxlarge</dd>
+              </div>
+
+              <div class="typography-scale__label">
+                <dt>4. Label</dt>
+                <dd class="xxxxsmall">xxxxsmall</dd>
+                <dd class="xxxsmall">xxxsmall</dd>
+                <dd class="xxsmall">xxsmall</dd>
+                <dd class="xsmall">xsmall</dd>
+                <dd class="small">small</dd>
+                <dd class="medium">medium</dd>
+                <dd class="large">large</dd>
+                <dd class="xlarge">xlarge</dd>
+                <dd class="xxlarge">xxlarge</dd>
+                <dd class="xxxlarge">xxxlarge</dd>
+                <dd class="xxxxlarge">xxxxlarge</dd>
+              </div>
+
+              <div class="typography-scale__navigation">
+                <dt>5. Navigation</dt>
+                <dd class="title-small">tab-small</dd>
+                <dd class="title-medium">tab-medium</dd>
+                <dd class="title-large">tab-large</dd>
+                <dd class="depth-small">depth-small</dd>
+                <dd class="depth-medium">depth-medium</dd>
+                <dd class="tab-small">tab-small</dd>
+                <dd class="tab-medium">tab-medium</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">font-weight</h3>
+          </header>
+
+          <div class="guide">
+            <p class="guide-content">font-weight: weight(semibold);</p>
+            <p class="guide-helper">
+              thin, extralight, light, regular, medium, semibold, bold,
+              extrabold, black
+            </p>
+          </div>
+
+          <div class="article-content">
+            <dl class="fontweight-scale">
+              <div class="fontweight-scale__thin">
+                <dt>1. thin</dt>
+                <dd class="thin">thinthinthin</dd>
+              </div>
+              <div class="fontweight-scale__extralight">
+                <dt>2. extralight</dt>
+                <dd class="extralight">extralightextralightextralight</dd>
+              </div>
+              <div class="fontweight-scale__light">
+                <dt>3. light</dt>
+                <dd class="light">lightlightlight</dd>
+              </div>
+              <div class="fontweight-scale__regular">
+                <dt>4. regular</dt>
+                <dd class="regular">regularregularregular</dd>
+              </div>
+              <div class="fontweight-scale__medium">
+                <dt>5. medium</dt>
+                <dd class="medium">mediummediummedium</dd>
+              </div>
+              <div class="fontweight-scale__semibold">
+                <dt>6. semibold</dt>
+                <dd class="semibold">semiboldsemiboldsemibold</dd>
+              </div>
+              <div class="fontweight-scale__bold">
+                <dt>7. bold</dt>
+                <dd class="bold">boldbold</dd>
+              </div>
+              <div class="fontweight-scale__extrabold">
+                <dt>8. extrabold</dt>
+                <dd class="extrabold">extraboldextraboldextrabold</dd>
+              </div>
+              <div class="fontweight-scale__black">
+                <dt>9. black</dt>
+                <dd class="black">blackblackblack</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">line-height</h3>
+          </header>
+
+          <div class="guide">
+            <p class="guide-content">line-height: lh(100);</p>
+            <p class="guide-helper">100, 120, 140, 160, 180</p>
+          </div>
+
+          <div class="article-content">
+            <dl class="lineheight-scale">
+              <div class="lineheight-scale__num100">
+                <dt>100</dt>
+                <dd class="num100">100백<br>백100</dd>
+              </div>
+              <div class="lineheight-scale__num120">
+                <dt>120</dt>
+                <dd class="num120">120백이십<br>백이십120</dd>
+              </div>
+              <div class="lineheight-scale__num140">
+                <dt>140</dt>
+                <dd class="num140">140백사십<br>백사십140</dd>
+              </div>
+              <div class="lineheight-scale__num160">
+                <dt>160</dt>
+                <dd class="num160">160백육십<br>백육십160</dd>
+              </div>
+              <div class="lineheight-scale__num180">
+                <dt>180</dt>
+                <dd class="num180">180백팔십<br>백팔십180</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">letter-spacing</h3>
+          </header>
+
+          <div class="guide">
+            <p class="guide-content">
+              letter-spacing: ls;<br>
+              letter-spacing: ls(lsm6);
+            </p>
+            <p class="guide-helper">
+              lsm8, lsm6, lsm4, lsz, lsp4, lsp6, lsp8<br>
+              lsm: letter spacing minus<br>
+              lsz: letter spacing zero<br>
+              lsp: letter spacing plus
+            </p>
+          </div>
+
+          <div class="article-content">
+            <dl class="letterspacing-scale">
+              <div class="letterspacing-scale__lsm8">
+                <dt>lsm8</dt>
+                <dd class="lsm8">lsm8lsm8lsm8</dd>
+              </div>
+              <div class="letterspacing-scale__lsm6">
+                <dt>lsm6</dt>
+                <dd class="lsm6">lsm6lsm6lsm6</dd>
+              </div>
+              <div class="letterspacing-scale__lsm4">
+                <dt>lsm4</dt>
+                <dd class="lsm4">lsm4lsm4lsm4</dd>
+              </div>
+              <div class="letterspacing-scale__lsz">
+                <dt>lsz</dt>
+                <dd class="ls0">lszlszlsz</dd>
+              </div>
+              <div class="letterspacing-scale__lsp4">
+                <dt>lsp4</dt>
+                <dd class="lsp4">lsp4lsp4lsp4</dd>
+              </div>
+              <div class="letterspacing-scale__lsp6">
+                <dt>lsp6</dt>
+                <dd class="lsp6">lsp6lsp6lsp6</dd>
+              </div>
+              <div class="letterspacing-scale__lsp8">
+                <dt>lsp8</dt>
+                <dd class="lsp8">lsp8lsp8lsp8</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+      </section>
+
+      <section class="section section--layout" id="layout">
+        <header class="section-head">
+          <p class="section-eyebrow">03. Layout</p>
+          <h2 class="section-title">Layout</h2>
+        </header>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">Spacing System</h3>
+          </header>
+
+          <div class="guide">
+            <p class="guide-content">Property: space(0부터 32)</p>
+            <p class="guide-helper">
+              활용: Padding, Margin, Gap, Grid Gutter, Section Spacing,
+              Container Padding, Button, Input 등의 Height
+            </p>
+          </div>
+
+          <div class="article-content">
+            <header class="item-head">
+              <h4 class="item-title">
+                Spacing은 4px 단위를 기준으로 설계, 0~128px 범위의 토큰.
+              </h4>
+              <div class="item-desc">
+                &#40;토큰이 없는 숫자의 경우 직접 숫자를 입력하여
+                예외처리합니다.&#41;
+              </div>
+            </header>
+
+            <ul class="spacing-scale">
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num4"></div>
+                <div class="spacing-scale-label">4px</div>
+              </li>
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num8"></div>
+                <div class="spacing-scale-label">8px</div>
+              </li>
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num12"></div>
+                <div class="spacing-scale-label">12px</div>
+              </li>
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num16"></div>
+                <div class="spacing-scale-label">16px</div>
+              </li>
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num20"></div>
+                <div class="spacing-scale-label">20px</div>
+              </li>
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num24"></div>
+                <div class="spacing-scale-label">24px</div>
+              </li>
+              <li class="spacing-scale-item gap">skip</li>
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num48"></div>
+                <div class="spacing-scale-label">48px</div>
+              </li>
+              <li class="spacing-scale-item gap">skip</li>
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num56"></div>
+                <div class="spacing-scale-label">56px</div>
+              </li>
+              <li class="spacing-scale-item gap">skip</li>
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num64"></div>
+                <div class="spacing-scale-label">64px</div>
+              </li>
+              <li class="spacing-scale-item gap">skip</li>
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num72"></div>
+                <div class="spacing-scale-label">72px</div>
+              </li>
+              <li class="spacing-scale-item gap">skip</li>
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num96"></div>
+                <div class="spacing-scale-label">96px</div>
+              </li>
+              <li class="spacing-scale-item gap">skip</li>
+              <li class="spacing-scale-item">
+                <div class="spacing-scale-sample num128"></div>
+                <div class="spacing-scale-label">128px</div>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">버튼에 활용</h3>
+          </header>
+
+          <div class="article-content">
+            <ul class="spacing-scale__sample">
+              <li class="spacing-scale__sample-item xsmall">
+                <button class="button">button xsmall</button>
+              </li>
+              <li class="spacing-scale__sample-item small">
+                <button class="button">button small</button>
+              </li>
+              <li class="spacing-scale__sample-item medium">
+                <button class="button">button medium</button>
+              </li>
+              <li class="spacing-scale__sample-item large">
+                <button class="button">button large</button>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section class="section section--shape" id="shape">
+        <header class="section-head">
+          <p class="section-eyebrow">04. Shape</p>
+          <h2 class="section-title">Shape</h2>
+        </header>
+
+        <div class="guide">
+          <p class="guide-content">border-radius: radius(small);</p>
+          <p class="guide-helper">
+            small, medium, large, xlarge, xxlarge, xxxlarge, xxxxlarge, max 활용
+          </p>
+        </div>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">Radius</h3>
+          </header>
+
+          <div class="article-content">
+            <ul class="radius-scale">
+              <li class="radius-scale__item">
+                <div class="radius-scale__sample xsmall"></div>
+                <div class="radius-scale__label">2px</div>
+              </li>
+              <li class="radius-scale__item">
+                <div class="radius-scale__sample small"></div>
+                <div class="radius-scale__label">4px</div>
+              </li>
+              <li class="radius-scale__item">
+                <div class="radius-scale__sample medium"></div>
+                <div class="radius-scale__label">6px</div>
+              </li>
+              <li class="radius-scale__item">
+                <div class="radius-scale__sample large"></div>
+                <div class="radius-scale__label">8px</div>
+              </li>
+              <li class="radius-scale__item">
+                <div class="radius-scale__sample xlarge"></div>
+                <div class="radius-scale__label">10px</div>
+              </li>
+              <li class="radius-scale__item">
+                <div class="radius-scale__sample xxlarge"></div>
+                <div class="radius-scale__label">12px</div>
+              </li>
+              <li class="radius-scale__item">
+                <div class="radius-scale__sample xxxlarge"></div>
+                <div class="radius-scale__label">18px</div>
+              </li>
+              <li class="radius-scale__item">
+                <div class="radius-scale__sample xxxxlarge"></div>
+                <div class="radius-scale__label">24px</div>
+              </li>
+              <li class="radius-scale__item">
+                <div class="radius-scale__sample max"></div>
+                <div class="radius-scale__label">9999px</div>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">Border</h3>
+          </header>
+
+          <div class="article-content">
+            <ul class="border-scale">
+              <li class="border-scale__item">
+                <div class="border-scale__sample num1"></div>
+                <div class="border-scale__label">1px</div>
+              </li>
+              <li class="border-scale__item">
+                <div class="border-scale__sample num2"></div>
+                <div class="border-scale__label">2px</div>
+              </li>
+              <li class="border-scale__item">
+                <div class="border-scale__sample num4"></div>
+                <div class="border-scale__label">4px</div>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section class="section section--elevation" id="elevation">
+        <header class="section-head">
+          <p class="section-eyebrow">05. Elevation</p>
+          <h2 class="section-title">Elevation</h2>
+        </header>
+
+        <div class="guide">
+          <p class="guide-content">
+            box-shadow: shadow(strong);<br>
+            background-color: overlay(medium);
+          </p>
+          <p class="guide-helper">
+            light, medium, strong 세 가지 단계로 나누어 활용
+          </p>
+        </div>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">Shadow</h3>
+          </header>
+
+          <div class="article-content">
+            <ul class="shadow-scale">
+              <li class="shadow-scale__item">
+                <div class="shadow-scale__sample light"></div>
+                <div class="shadow-scale__label">Light</div>
+              </li>
+              <li class="shadow-scale__item">
+                <div class="shadow-scale__sample medium"></div>
+                <div class="shadow-scale__label">Medium</div>
+              </li>
+              <li class="shadow-scale__item">
+                <div class="shadow-scale__sample strong"></div>
+                <div class="shadow-scale__label">Strong</div>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="article">
+          <header class="article-head">
+            <h3 class="article-title">Overlay</h3>
+            <p class="article-desc">Modal</p>
+          </header>
+
+          <div class="article-content">
+            <ul class="overlay-scale">
+              <li class="overlay-scale__item">
+                <div class="overlay-scale__sample light"></div>
+                <div class="overlay-scale__label">Light</div>
+              </li>
+              <li class="overlay-scale__item">
+                <div class="overlay-scale__sample medium"></div>
+                <div class="overlay-scale__label">Medium</div>
+              </li>
+              <li class="overlay-scale__item">
+                <div class="overlay-scale__sample strong"></div>
+                <div class="overlay-scale__label">Strong</div>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+  <span>Rec's Innovation/MOANA</span>
+</footer>
+
+  </body>
+</html>

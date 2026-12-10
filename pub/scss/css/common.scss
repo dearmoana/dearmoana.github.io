@@ -1,0 +1,158 @@
+@import 'variables';
+
+
+
+/*COMMON*/
+html {
+	font-size: 20px;
+
+
+
+	/*BREAK*/
+	@include maxw(1680px) {
+		font-size: 19px;
+	}//1680
+
+	@include maxw(1480px) {
+		font-size: 18px;
+	}//1480
+
+	@include maxw(1280px) {
+		font-size: 17px;
+	}//1280
+
+	@include maxw(1080px) {
+		font-size: 16px;
+	}//1080
+
+	@include maxw(768px) {
+		font-size: 15px;
+	}//768
+}
+
+
+
+body {
+	font-family: $eng, $notos;
+	color: $tcr;
+	line-height: 1.5;
+	word-break: keep-all;
+}//body
+
+/*
+===================
+===================
+COMMON
+===================
+===================
+*/
+.invisible {
+	font-size: 0;
+}//invisible
+
+.hidden {
+	display: none $imp;
+}//hidden
+
+.contents-tb-space {
+	padding:{
+		top: 80px;
+		bottom: 80px;
+	};
+
+
+
+	/*BREAK*/
+	@include maxw(1080px) {
+		padding:{
+			top: 8vw;
+			bottom: 8vw;
+		};
+	}//1080
+}//contents-tb-space
+
+.contents-top-space {
+	padding:{
+		top: 80px;
+	};
+
+
+
+	/*BREAK*/
+	@include maxw(1080px) {
+		padding:{
+			top: 8vw;
+		};
+	}//1080
+}//contents-top-space
+
+.contents-btm-space {
+	padding:{
+		bottom: 80px;
+	};
+
+
+
+	/*BREAK*/
+	@include maxw(1080px) {
+		padding:{
+			bottom: 8vw;
+		};
+	}//1080
+}//contents-btm-space
+
+.bothside-space {
+	/*BREAK*/
+	@include maxw(1080px) {
+		padding:{
+			right: $space-b1 $imp;
+			left: $space-b1 $imp;
+		};
+	}//1080
+
+	@include maxw(768px) {
+		padding:{
+			right: $space-b2 $imp;
+			left: $space-b2 $imp;
+		};
+	}//768
+
+	@include maxw(480px) {
+		padding:{
+			right: $space-b3 $imp;
+			left: $space-b3 $imp;
+		};
+	}//480
+}//bothside-space
+
+
+
+/*
+===================
+===================
+HEADER
+===================
+===================
+*/
+#header {
+
+}//header
+
+
+
+/*
+===================
+===================
+FOOTER
+===================
+===================
+*/
+#footer {
+	padding: {
+		top: 1.5rem;
+		bottom: 1.5rem;
+	};
+	@include font(10px, #fff);
+	letter-spacing: .06rem;
+	text-align: center;
+}//footer
