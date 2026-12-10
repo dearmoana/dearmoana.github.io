@@ -1,1 +1,75 @@
-.grid{margin-right:-1.5%;margin-left:-1.5%;width:auto !important}.grid-item{margin-right:1.5%;margin-bottom:1.5625rem;margin-left:1.5%;width:30.333333%}.grid--counting .grid-item:before{content:none}@media screen and (max-width: 1280px){.grid{margin-right:-2.5%;margin-left:-2.5%}.grid-item{margin-right:2.5%;margin-left:2.5%;width:45%}}@media screen and (max-width: 768px){.grid{margin-right:-2%;margin-left:-2%}.grid-item{margin-right:2%;margin-left:2%;width:46%}}
+/*by. threeBLAB*/
+/*********************font*/
+/******************************modify*/
+/*********************responsive*/
+/*********************color setting*/
+/*border*/
+/*background*/
+/*background*/
+/**********************border color*/
+/**************************variable*/
+/**************************mixin*/
+/**************************layout*/
+/**************************position*/
+/*********************vender prefix*/
+/*********************display*/
+/*********************border*/
+/*********************border-radius*/
+/*********************text*/
+/*shadow*/
+/*********************background*/
+/*********************table*/
+/*********************opacity*/
+/*********************media query*/
+/*********************css3 move*/
+/*transition*/
+/*transform*/
+/*rotate*/
+/*scale*/
+/*translate*/
+/*translateX*/
+/*translateY*/
+/*skew*/
+/*transform origin*/
+/*animation*/
+/*by. bellatrix*/
+.grid {
+  margin-right: -1.5%;
+  margin-left: -1.5%;
+  width: auto !important;
+}
+
+.grid-item {
+  margin-right: 1.5%;
+  margin-bottom: 1.5625rem;
+  margin-left: 1.5%;
+  width: 30.333333%;
+}
+
+.grid--counting .grid-item:before {
+  content: none;
+}
+
+/*responsive*/
+@media screen and (max-width: 1280px) {
+  .grid {
+    margin-right: -2.5%;
+    margin-left: -2.5%;
+  }
+  .grid-item {
+    margin-right: 2.5%;
+    margin-left: 2.5%;
+    width: 45%;
+  }
+}
+@media screen and (max-width: 768px) {
+  .grid {
+    margin-right: -2%;
+    margin-left: -2%;
+  }
+  .grid-item {
+    margin-right: 2%;
+    margin-left: 2%;
+    width: 46%;
+  }
+}

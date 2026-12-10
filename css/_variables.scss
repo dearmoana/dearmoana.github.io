@@ -3,102 +3,80 @@
 
 
 
-//font
-$eng: "barlow";
+// Font families
+$font-family-barlow-label: "barlow";
 //$gs: "GmarketSans", "Malgun Gothic", "맑은 고딕", sans-serif;
-$notos: "Noto Sans KR", "AppleGothic", sans-serif;
+$font-family-noto-sans-kr: "Noto Sans KR", "AppleGothic", sans-serif;
 //$malgun: "Malgun Gothic", "맑은 고딕", sans-serif;
 //$nanumMJ: "Nanum Myeongjo", sans-serif;
-$black: "Black Han Sans", sans-serif;
-//$nanumSR: #{$eng}, "NanumSquareRound", sans-serif;
-$shri: "Shrikhand", cursive;
+$font-family-black-han-sans: "Black Han Sans", sans-serif;
+//$nanumSR: #{$font-family-barlow-label}, "NanumSquareRound", sans-serif;
+$font-family-shrikhand: "Shrikhand", cursive;
 //$poppi: "Poppins", sans-serif;
-//$ns: #{$eng}, "NanumSquare", "AppleGothic", sans-serif;
-$barlow: "Barlow", sans-serif;
-//$shri: "Shrikhand", cursive;
+//$ns: #{$font-family-barlow-label}, "NanumSquare", "AppleGothic", sans-serif;
+$font-family-barlow: "Barlow", sans-serif;
+//$font-family-shrikhand: "Shrikhand", cursive;
 //$nunito: "Nunito", sans-serif;
 
-//modify
-$width: 1050px;
-$hdr-space: 160px;
-$contents-space: 80px;
-$side-space: 220px;
+// Layout dimensions
+$content-max-width: 1050px;
+$header-desktop-size: 160px;
+$section-spacing: 80px;
+$page-side-offset: 220px;
 
-//color setting
-$cr: #333;
-$mcr: #53479d;
-$scr: #d060a5;
-$bcr: #e6e6e6;
-$dcr: #222;
-$lcr: #f2f3f7;
-$blue: #253fa6;
+// Color palette
+$color-text: #333;
+$color-brand: #53479d;
+$color-accent-pink: #d060a5;
+$color-border: #e6e6e6;
+$color-dark-surface: #222;
+$color-muted-surface: #f2f3f7;
+$color-skills-accent: #253fa6;
 
-//border color
-$bdr: 1px solid $bcr;
-
-//variable
-$rel: relative;
-$abs: absolute;
-$fix: fixed;
-$sta: static;
-$imp: !important;
-$trans: transparent;
-$no: no-repeat;
-$rx: repeat-x;
-$ry: repeat-y;
-$ib: inline-block;
-$n: null;
-$s: solid;
-$sans: sans-serif;
-$minw: min-width;
-$maxw: max-width;
-$minh: min-height;
-$maxh: max-height;
+// Default border
+$default-border: 1px solid $color-border;
 
 //layout
-@mixin auto {
+@mixin center-with-auto-margins {
 	margin:{
 		right: auto;
 		left: auto;
 	};
 }
 
-@mixin center($w: $width) {
+@mixin center-with-max-width($max-width: $content-max-width) {
 	margin:{
 		right: auto;
 		left: auto;
 	};
-	max-width: $w;
+	max-width: $max-width;
 }
 
-@mixin full {
+@mixin fill-container {
 	width: 100%;
 	height: 100%;
 }
 
-@mixin wh($w, $h) {
-	width: $w;
-	height: $h;
+@mixin size($width, $height) {
+	width: $width;
+	height: $height;
 }
 
-@mixin same($value, $lh: false) {
-	width: $value;
-	height: $value;
+@mixin square-size($size, $match-line-height: false) {
+	width: $size;
+	height: $size;
 
-	@if $lh {
-		line-height: $value;
+	@if $match-line-height {
+		line-height: $size;
 	}
 }
 
 @mixin calc($property, $expression) {
-	#{$property}: -moz-calc(#{$expression});
-	#{$property}: -o-calc(#{$expression});
-	#{$property}: -webkit-calc(#{$expression});
 	#{$property}: calc(#{$expression});
 }
 
-@mixin fix-after {
-	&:after {
+@mixin clearfix {
+	&::after {
 		content: "";
 		clear: both;
 		display: block;
@@ -106,33 +84,33 @@ $maxh: max-height;
 }
 
 //position
-@mixin pst($position, $t: null, $r: null, $b: null, $l: null, $z: null) {
+@mixin position-element($position, $top: null, $right: null, $bottom: null, $left: null, $z-index: null) {
 	position: $position;
-	top: $t;
-	right: $r;
-	bottom: $b;
-	left: $l;
-	z-index: $z;
+	top: $top;
+	right: $right;
+	bottom: $bottom;
+	left: $left;
+	z-index: $z-index;
 }
 
-@mixin xycenter($position, $t: null, $l: null, $z: null) {
+@mixin center-positioned-element($position, $top: null, $left: null, $z-index: null) {
 	position: $position;
-	top: $t;
-	left: $l;
-	z-index: $z;
+	top: $top;
+	left: $left;
+	z-index: $z-index;
 	white-space: nowrap;
 
-	@if $l == 50% and $t == 50%{
+	@if $left == 50% and $top == 50%{
 		@include translate(-50%, -50%);
-	}@else if $l == 50%{
-		@include translateX(-50%);
-	}@else if $t == 50%{
-		@include translateY(-50%);
+	}@else if $left == 50%{
+		@include translate-x(-50%);
+	}@else if $top == 50%{
+		@include translate-y(-50%);
 	}
 }
 
-//vender prefix
-@mixin prefix($property, $value, $prefixes: ()) {
+// Vendor prefixes
+@mixin with-vendor-prefixes($property, $value, $prefixes: ()) {
 	@each $prefix in $prefixes {
 		#{'-' + $prefix + '-' + $property}: $value;
 	}
@@ -141,164 +119,159 @@ $maxh: max-height;
 }
 
 //display
-@mixin ib-ctrl($vertical: middle) {
+@mixin inline-block-align($vertical-align: middle) {
 	display: inline-block;
-	vertical-align: $vertical;
+	vertical-align: $vertical-align;
 }
 
-@mixin tc-ctrl($vertical: middle) {
+@mixin table-cell-align($vertical-align: middle) {
 	display: table-cell;
-	vertical-align: $vertical;
+	vertical-align: $vertical-align;
 }
 
 //border
-@mixin bdr($w: 1px, $c: $bcr) {
-	border: $w solid $c;
+@mixin solid-border($width: 1px, $color: $color-border) {
+	border: $width solid $color;
 }
 
-@mixin bdr-ctrl($w: 1px, $c: $bcr) {
+@mixin solid-border-properties($width: 1px, $color: $color-border) {
 	border:{
-		width: $w;
+		width: $width;
 		style: solid;
-		color: $c;
+		color: $color;
 	};
 }
 
-@mixin bdr1($d, $w: 1px, $c: $bcr) {
-	border-#{$d}: $w solid $c;
+@mixin solid-border-on-side($side, $width: 1px, $color: $color-border) {
+	border-#{$side}: $width solid $color;
 }
 
-@mixin bdr2($d1, $d2, $w: 1px, $c: $bcr) {
-	border-#{$d1}: $w solid $c;
-	border-#{$d2}: $w solid $c;
+@mixin solid-border-on-two-sides($first-side, $second-side, $width: 1px, $color: $color-border) {
+	border-#{$first-side}: $width solid $color;
+	border-#{$second-side}: $width solid $color;
 }
 
-@mixin bdr3($d1, $d2, $d3, $w: 1px, $c: $bcr) {
-	border-#{$d1}: $w solid $c;
-	border-#{$d2}: $w solid $c;
-	border-#{$d3}: $w solid $c;
+@mixin solid-border-on-three-sides($first-side, $second-side, $third-side, $width: 1px, $color: $color-border) {
+	border-#{$first-side}: $width solid $color;
+	border-#{$second-side}: $width solid $color;
+	border-#{$third-side}: $width solid $color;
 }
 
 //font: font-style, font-variant, font-weight, font-size/line-height, font-family;
-@mixin fsh($size: null, $height: null) {
+@mixin font-size-and-line-height($size: null, $line-height: null) {
 	font-size: $size;
-	line-height: $height;
+	line-height: $line-height;
 }
 
-@mixin fws($weight: null, $size: null) {
+@mixin font-weight-and-size($weight: null, $size: null) {
 	font-weight: $weight;
 	font-size: $size;
 }
 
-@mixin fwc($weight: null, $color: null) {
+@mixin font-weight-and-color($weight: null, $color: null) {
 	font-weight: $weight;
 	color: $color;
 }
 
-@mixin fsc($size: null, $color: null) {
+@mixin font-size-and-color($size: null, $color: null) {
 	font-size: $size;
 	color: $color;
 }
 
-@mixin fwsh($weight: null, $size: null, $height: null) {
+@mixin font-weight-size-and-line-height($weight: null, $size: null, $line-height: null) {
 	font-weight: $weight;
 	font-size: $size;
-	line-height: $height;
+	line-height: $line-height;
 }
 
-@mixin fshc($size: null, $height: null, $color: null) {
+@mixin font-size-line-height-and-color($size: null, $line-height: null, $color: null) {
 	font-size: $size;
-	line-height: $height;
+	line-height: $line-height;
 	color: $color;
 }
 
-@mixin fwhc($weight: null, $height: null, $color: null) {
+@mixin font-weight-line-height-and-color($weight: null, $line-height: null, $color: null) {
 	font-weight: $size;
-	line-height: $height;
+	line-height: $line-height;
 	color: $color;
 }
 
-@mixin fwshc($weight: null, $size: null, $height: null, $color: null) {
+@mixin font-weight-size-line-height-and-color($weight: null, $size: null, $line-height: null, $color: null) {
 	font-weight: $weight;
 	font-size: $size;
-	line-height: $height;
+	line-height: $line-height;
 	color: $color;
 }
 
-@mixin fwsc($weight: null, $size: null, $color: null) {
+@mixin font-weight-size-and-color($weight: null, $size: null, $color: null) {
 	font-weight: $weight;
 	font-size: $size;
 	color: $color;
 }
 
-@mixin spc($letter: null, $word: null) {
-	letter-spacing: $letter;
-	word-spacing: $word;
+@mixin letter-and-word-spacing($letter-spacing: null, $word-spacing: null) {
+	letter-spacing: $letter-spacing;
+	word-spacing: $word-spacing;
 }
 
-@mixin word-cut {
+@mixin truncate-single-line {
 	text-overflow: ellipsis;
 	overflow: hidden;
 	white-space: nowrap;
 }
 
-@mixin post-cut($mxh, $line) {
-	max-height: $mxh;
+@mixin truncate-multiple-lines($max-height, $line-count) {
+	max-height: $max-height;
 	vertical-align: top;
 	display: -webkit-box;
-	display: -ms-flexbox;
-	display: box;
 	overflow: hidden;
 	text-overflow: ellipsis;
 	word-break: keep-all;
 	-webkit-box-orient: vertical;
-	-webkit-line-clamp: $line;
+	-webkit-line-clamp: $line-count;
 }
 
 @mixin word-break {
-	white-space: pre-wrap; // CSS3
-	white-space: -moz-pre-wrap; // Mozilla, since 1999
-	white-space: -pre-wrap; // Opera 4-6
-	white-space: -o-pre-wrap; // Opera 7
-	word-wrap: break-all; // Internet Explorer 5.5+
+	white-space: pre-wrap;
+	word-break: break-all;
 }
 
 //shadow
-@mixin txt-sdw($v1: 1px, $v2: 1px, $v3: 2px, $v4: .35) {
-	text-shadow: $v1 $v2 $v3 rgba(0,0,0,$v4);
+@mixin text-shadow($offset-x: 1px, $offset-y: 1px, $blur-radius: 2px, $alpha: .35) {
+	text-shadow: $offset-x $offset-y $blur-radius rgb(0 0 0 / $alpha);
 }
 
-@mixin box-sdw($v1: 5px, $v2: 5px, $v3: 15px, $v4: .1) {
-	box-shadow: $v1 $v2 $v3 rgba(0,0,0,$v4);
+@mixin box-shadow($offset-x: 5px, $offset-y: 5px, $blur-radius: 15px, $alpha: .1) {
+	box-shadow: $offset-x $offset-y $blur-radius rgb(0 0 0 / $alpha);
 }
 
 //background
-@mixin bgi($folder, $img: file, $type: jpg, $re: no-repeat) {
-	background: url(../#{$folder}/#{$img}.#{$type}) $re;
+@mixin background-image-from-path($folder, $filename: file, $extension: jpg, $repeat: no-repeat) {
+	background: url(../#{$folder}/#{$filename}.#{$extension}) $repeat;
 }
 
-@mixin bgc($clr) {
-	background-color: $clr;
+@mixin background-color($color) {
+	background-color: $color;
 }
 
-@mixin bgp($pos) {
-	background-position: $pos;
+@mixin background-position($position) {
+	background-position: $position;
 }
 
-@mixin bgs($size) {
+@mixin background-size($size) {
 	background-size: $size;
 }
 
-@mixin bgn {
+@mixin clear-background {
 	background: none;
 }
 
-@mixin bgr {
-	background-repeat: $no;
+@mixin background-no-repeat {
+	background-repeat: no-repeat;
 }
 
 //table
-@mixin table {
+@mixin fixed-table-layout {
 	border-spacing: 0;
 	border-collapse: collapse;
 	table-layout: fixed;
@@ -307,30 +280,30 @@ $maxh: max-height;
 
 //opacity
 @mixin opacity($value1, $value2) {
-	filter: alpha(opacity=$value1); opacity: $value2;
+	opacity: $value2;
 }
 
 //media query
-@mixin maxw($break, $query: screen) {
-	@media #{$query} and (max-width: #{$break}) {
+@mixin media-max-width($breakpoint, $media-type: screen) {
+	@media #{$media-type} and (max-width: #{$breakpoint}) {
 		@content;
 	}
 }
 
-@mixin maxh($break, $query: screen) {
-	@media #{$query} and (max-height: #{$break}) {
+@mixin media-max-height($breakpoint, $media-type: screen) {
+	@media #{$media-type} and (max-height: #{$breakpoint}) {
 		@content;
 	}
 }
 
-@mixin minw($break, $query: screen) {
-	@media #{$query} and (min-width: #{$break}) {
+@mixin media-min-width($breakpoint, $media-type: screen) {
+	@media #{$media-type} and (min-width: #{$breakpoint}) {
 		@content;
 	}
 }
 
-@mixin minh($break, $query: screen) {
-	@media #{$query} and (min-height: #{$break}) {
+@mixin media-min-height($breakpoint, $media-type: screen) {
+	@media #{$media-type} and (min-height: #{$breakpoint}) {
 		@content;
 	}
 }
@@ -343,65 +316,43 @@ $maxh: max-height;
 //transition-delay
 //transition: property duration timing-function delay;
 
-@mixin tra($property, $duration, $timing, $delay: null) {
-	-moz-transition: $property $duration $timing $delay;
-	-o-transition: $property $duration $timing $delay;
-	-webkit-transition: $property $duration $timing $delay;
+@mixin transition-property-with-timing($property, $duration, $timing, $delay: null) {
 	transition: $property $duration $timing $delay;
 }
 
 @mixin transition-property($property) {
-	-moz-transition-property: $property;
-	-o-transition-property: $property;
-	-webkit-transition-property: $property;
 	transition-property: $property;
 }
 
 @mixin transition-duration($duration) {
-	-moz-transition-duration: $duration;
-	-o-transition-duration: $duration;
-	-webkit-transition-duration: $duration;
 	transition-duration: $duration;
 }
 
 @mixin transition-timing-function($timing) {
-	-moz-transition-timing-function: $timing;
-	-o-transition-timing-function: $timing;
-	-webkit-transition-timing-function: $timing;
 	transition-timing-function: $timing;
 }
 
 @mixin transition-delay($delay) {
-	-moz-transition-delay: $delay;
-	-o-transition-delay: $delay;
-	-webkit-transition-delay: $delay;
 	transition-delay: $delay;
 }
 
 @mixin transition($transition) {
-	-moz-transition: $transition;
-	-o-transition: $transition;
-	-webkit-transition: $transition;
 	transition: $transition;
 }
 
 /*transform*/
 @mixin transform($transforms) {
-	-moz-transform: $transforms;
-	-o-transform: $transforms;
-	-ms-transform: $transforms;
-	-webkit-transform: $transforms;
 	transform: $transforms;
 }
 
 /*rotate*/
-@mixin rotate($deg) {
-	@include transform(rotate(#{$deg}deg));
+@mixin rotate($degrees) {
+	@include transform(rotate(#{$degrees}deg));
 }
 
 /*scale*/
 @mixin scale($scale) {
-	 @include transform(scale($scale));
+	@include transform(scale($scale));
 }
 
 /*translate*/
@@ -410,12 +361,12 @@ $maxh: max-height;
 }
 
 /*translateX*/
-@mixin translateX($x) {
+@mixin translate-x($x) {
 	@include transform(translateX($x));
 }
 
 /*translateY*/
-@mixin translateY($y) {
+@mixin translate-y($y) {
 	@include transform(translateY($y));
 }
 
@@ -426,10 +377,6 @@ $maxh: max-height;
 
 /*transform origin*/
 @mixin transform-origin($origin) {
-	moz-transform-origin: $origin;
-	-o-transform-origin: $origin;
-	-ms-transform-origin: $origin;
-	-webkit-transform-origin: $origin;
 	transform-origin: $origin;
 }
 
@@ -442,81 +389,50 @@ $maxh: max-height;
 //animation-play-state
 //animation-timing-function
 //animation-fill-mode
-//animation: name duration timing-function delay iteration-count dierction;
+//animation: name duration timing-function delay iteration-count direction;
 
-@mixin ani($name, $duration, $timing, $delay: null, $count: null, $direction: null) {
-	-moz-animation: $name $duration $timing $delay $count $direction;
-	-o-animation: $name $duration $timing $delay $count $direction;
-	-webkit-animation: $name $duration $timing $delay $count $direction;
-	animation: $name $duration $timing $delay $count $direction;
+@mixin animation-with-timing($name, $duration, $timing, $delay: null, $iteration-count: null, $direction: null) {
+	animation: $name $duration $timing $delay $iteration-count $direction;
 }
 
 @mixin keyframes($name) {
-	@-o-keyframes #{$name} { @content };
-	@-moz-keyframes #{$name} { @content };
-	@-webkit-keyframes #{$name} { @content };
-	@keyframes #{$name} { @content };
+	@keyframes #{$name} {
+		@content;
+	}
 }
 
 @mixin animation-name($name...) {
-	-o-animation-name: #{$name};
-	-moz-animation-name: #{$name};
-	-webkit-animation-name: #{$name};
 	animation-name: #{$name};
 }
 
 @mixin animation-duration($duration...) {
-	-o-animation-duration: $duration;
-	-moz-animation-duration: $duration;
-	-webkit-animation-duration: $duration;
 	animation-duration: $duration;
 }
 
 @mixin animation-timing-function($timing...) {
-	-o-animation-timing-function: $timing;
-	-moz-animation-timing-function: $timing;
-	-webkit-animation-timing-function: $timing;
 	animation-timing-function: $timing;
 }
 
 @mixin animation-delay($delay...) {
-	-o-animation-delay: #{$delay};
-	-moz-animation-delay: #{$delay};
-	-webkit-animation-delay: #{$delay};
 	animation-delay: #{$delay};
 }
 
 @mixin animation-iteration-count($count...) {
-	-o-animation-iteration-count: $count;
-	-moz-animation-iteration-count: $count;
-	-webkit-animation-iteration-count: $count;
 	animation-iteration-count: $count;
 }
 
 @mixin animation-direction($direction...) {
-	-o-animation-direction: $direction;
-	-moz-animation-direction: $direction;
-	-webkit-animation-direction: $direction;
 	animation-direction: $direction;
 }
 
 @mixin animation-fill-mode($fill...) {
-	-o-animation-fill-mode: $fill;
-	-moz-animation-fill-mode: $fill;
-	-webkit-animation-fill-mode: $fill;
 	animation-fill-mode: $fill;
 }
 
 @mixin animation-play-state($state...) {
-	-o-animation-play-state: $state;
-	-moz-animation-play-state: $state;
-	-webkit-animation-play-state: $state;
 	animation-play-state: $state;
 }
 
 @mixin animation($animation...) {
-	-o-animation: $animation;
-	-moz-animation: $animation;
-	-webkit-animation: $animation;
 	animation: $animation;
 }

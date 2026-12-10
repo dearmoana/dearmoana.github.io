@@ -1,4 +1,5 @@
-@import "variables";
+@use "sass:color";
+@use "variables" as *;
 
 /*
 ===================
@@ -10,9 +11,9 @@ portfolio
 .pub {
   &::before {
     content: "i am \A Good \A Enough";
-    @include pst($fix, $t: 60%, $l: -1.25rem, $z: -1);
-    font-family: $shri;
-    @include fshc(8rem, 0.8, darken($lcr, 3%));
+    @include position-element(fixed, $top: 60%, $left: -1.25rem, $z-index: -1);
+    font-family: $font-family-shrikhand;
+    @include font-size-line-height-and-color(8rem, 0.8, color.adjust($color-muted-surface, $lightness: -3%));
     white-space: pre;
     transform: translateY(-60%);
   }
@@ -53,10 +54,10 @@ portfolio
       margin: {
         top: 1rem;
       }
-      @include fwshc(300, 0.9rem, 1.45, $cr);
+      @include font-weight-size-line-height-and-color(300, 0.9rem, 1.45, $color-text);
 
       span {
-        @include fwc(400, #000);
+        @include font-weight-and-color(400, #000);
       }
     }
   }
@@ -86,9 +87,9 @@ portfolio
       right: 1.5rem;
       left: 1.5rem;
     }
-    font-weight: 900;
-    @include fshc(3rem, 1, lighten($cr, 20%));
-    @include spc(-0.28rem, 0.15rem);
+    font-weight: 200;
+    @include font-size-line-height-and-color(3rem, 1, color.adjust($color-text, $lightness: 20%));
+    @include letter-and-word-spacing(-0.28rem, 0.15rem);
     text-align: center;
   }
 
@@ -98,9 +99,9 @@ portfolio
 
   .swiper-scrollbar {
     top: 0;
-    right: $side-space + 30px;
-    left: auto $imp;
-    width: 15% $imp;
+    right: $page-side-offset + 30px;
+    left: auto !important;
+    width: 15% !important;
   }
 
   .swiper-container-horizontal > .swiper-scrollbar {
@@ -113,44 +114,44 @@ portfolio
   }
 
   //break
-  @include maxw(1480px) {
+  @include media-max-width(1480px) {
     .swiper-scrollbar {
-      right: $side-space - 50px;
-      width: 30% $imp;
+      right: $page-side-offset - 50px;
+      width: 30% !important;
     }
   } //1480
 
-  @include maxw(1280px) {
+  @include media-max-width(1280px) {
     .swiper-scrollbar {
-      right: $side-space - 80px;
+      right: $page-side-offset - 80px;
     }
   } //1280
 
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     .ps {
       font-size: 2.5rem;
-      @include spc(-0.18rem, 0.08rem);
+      @include letter-and-word-spacing(-0.18rem, 0.08rem);
     }
   } //1080
 
-  @include maxw(768px) {
+  @include media-max-width(768px) {
     .ps {
       font-size: 5.5vw;
-      @include spc(-0.12rem, 0.06rem);
+      @include letter-and-word-spacing(-0.12rem, 0.06rem);
     }
 
     .swiper-scrollbar {
-      right: $side-space - 120px;
+      right: $page-side-offset - 120px;
     }
   } //768
 
-  @include maxw(480px) {
+  @include media-max-width(480px) {
     &::before {
       font-size: 25vw;
     }
   } //480
 
-  @include maxw(360px) {
+  @include media-max-width(360px) {
     &::before {
       top: 55%;
     }
@@ -166,20 +167,20 @@ portfolio
     bottom: 2.5rem;
   }
   padding: {
-    right: $side-space;
-    left: $side-space;
+    right: $page-side-offset;
+    left: $page-side-offset;
   }
-  @include wh(100%, $hdr-space);
+  @include size(100%, $header-desktop-size);
   text-align: center;
   display: table;
 
   > div {
-    @include tc-ctrl(bottom);
+    @include table-cell-align(bottom);
   }
 
   .ttl {
-    font-family: $shri;
-    @include fshc(3.5rem, 1, $cr);
+    font-family: $font-family-shrikhand;
+    @include font-size-line-height-and-color(3.5rem, 1, $color-text);
     white-space: nowrap;
   }
 
@@ -187,29 +188,29 @@ portfolio
     margin: {
       top: 0.75rem;
     }
-    @include fws(300, 0.75rem);
+    @include font-weight-and-size(300, 0.75rem);
     word-break: keep-all;
   }
 
   //break
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     padding: {
-      right: $side-space - 75px;
-      left: $side-space - 75px;
+      right: $page-side-offset - 75px;
+      left: $page-side-offset - 75px;
     }
-    height: $hdr-space - 40px;
+    height: $header-desktop-size - 40px;
 
     .ttl {
       font-size: 2.5rem;
     }
   } //1080
 
-  @include maxw(768px) {
+  @include media-max-width(768px) {
     padding: {
-      right: $side-space - 100px;
-      left: $side-space - 100px;
+      right: $page-side-offset - 100px;
+      left: $page-side-offset - 100px;
     }
-    height: $hdr-space - 60px;
+    height: $header-desktop-size - 60px;
 
     .ttl {
       font-size: 2rem;
@@ -222,12 +223,12 @@ portfolio
     }
   } //768
 
-  @include maxw(480px) {
+  @include media-max-width(480px) {
     padding: {
-      right: $side-space - 125px;
-      left: $side-space - 125px;
+      right: $page-side-offset - 125px;
+      left: $page-side-offset - 125px;
     }
-    height: $hdr-space - 80px;
+    height: $header-desktop-size - 80px;
 
     .ttl {
       font-size: 20px;
@@ -240,12 +241,12 @@ portfolio
     }
   } //480
 
-  @include maxw(360px) {
+  @include media-max-width(360px) {
     padding: {
-      right: $side-space - 150px;
-      left: $side-space - 150px;
+      right: $page-side-offset - 150px;
+      left: $page-side-offset - 150px;
     }
-    height: $hdr-space - 100px;
+    height: $header-desktop-size - 100px;
   } //360
 }
 
@@ -266,7 +267,7 @@ PUBLISHING
       &:hover {
         .types,
         .title {
-          color: rgba($mcr, 0.45);
+          color: color.change($color-brand, $alpha: 0.45);
         }
       }
     }
@@ -280,16 +281,16 @@ PUBLISHING
     margin: {
       bottom: 1rem;
     }
-    font-family: $shri;
-    @include fshc(2rem, 1, $cr);
+    font-family: $font-family-shrikhand;
+    @include font-size-line-height-and-color(2rem, 1, $color-text);
   }
 
   .title {
-    @include fsh(0.9rem, 1.15rem);
+    @include font-size-and-line-height(0.9rem, 1.15rem);
   }
 
   //break
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     .item {
       > a {
         padding: {
@@ -309,7 +310,7 @@ PUBLISHING
     }
   } //1080
 
-  @include maxw(480px) {
+  @include media-max-width(480px) {
     .types {
       font-size: 1.25rem;
     }

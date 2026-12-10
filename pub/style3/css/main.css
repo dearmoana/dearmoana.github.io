@@ -1,1 +1,490 @@
-@media screen and (max-width: 992px){.nav-modal .company-info{color:#fff;display:block !important}}.showcase{position:relative;padding-right:50px;padding-left:50px;min-height:100vh;background-color:#000}.showcase .txt-slide{position:relative;z-index:1;width:100%;min-height:100vh}.showcase .txt-slide .slide{position:absolute;top:0;left:0;width:100%;height:100%;-webkit-justify-content:center;-ms-justify-content:center;justify-content:center;overflow:hidden}.showcase .txt-slide .slide-content{position:relative;top:50%;left:50%;color:#fff;text-align:center;-moz-transform:translate(-50%, -50%);-o-transform:translate(-50%, -50%);-ms-transform:translate(-50%, -50%);-webkit-transform:translate(-50%, -50%);transform:translate(-50%, -50%)}.showcase .txt-slide .slide-content h1{font-family:"SCD","Malgun Gothic","맑은 고딕",sans-serif;font-size:3.5rem;color:rgba(255,255,255,0.85);font-weight:100;text-transform:uppercase}.showcase .txt-slide .slide-content h2{margin-top:2rem;font-size:1.5rem;color:rgba(255,255,255,0.85);font-weight:600;text-transform:uppercase}.showcase .txt-slide .slide-content p{margin-top:1.5rem;font-family:"Barlow",sans-serif;color:rgba(255,255,255,0.85);font-weight:300;letter-spacing:0.03rem !important}.showcase .txt-slide .slide-content p a{position:relative;color:#b6483d;text-decoration:none}.showcase .txt-slide .slide-content p a:hover::after{width:180px}.showcase .txt-slide .slide-content p a::after{content:"";position:absolute;bottom:-3px;left:0;width:0;height:1px;background-color:#da635b;display:block;-moz-transition:all .5s;-o-transition:all .5s;-webkit-transition:all .5s;transition:all .5s}.showcase .txt-slide .slide-content ul li{display:inline-block}.showcase .txt-slide .slide-content ul li p{position:relative}.showcase .txt-slide .slide-content ul li p::after{content:"";margin:0 20px;width:8px;height:8px;background-color:#fff;display:inline-block;-weckit-border-radius:50%;-moz-border-radius:50%;border-radius:50%}.showcase .txt-slide .slide-content ul li:last-of-type p::after{display:none}.showcase .txt-slide .slide-content button{margin-top:30px;width:100px;height:100px;color:.9rem;font-weight:#fff;line-height:100px;text-align:center;background-color:#da635b;-weckit-border-radius:50%;-moz-border-radius:50%;border-radius:50%;cursor:pointer;-moz-transition:all .5s;-o-transition:all .5s;-webkit-transition:all .5s;transition:all .5s}.showcase .txt-slide .slide-content button:hover{color:#b6483d;background-color:#fff}.showcase .slide.slide-a{z-index:400}.showcase .slide.slide-a h1{letter-spacing:-.3rem}.showcase .slide.slide-a h1:nth-of-type(2){margin-top:.8rem}.showcase .slide.slide-a p{letter-spacing:-.08rem}.showcase .slide.slide-a .slide-a-child{opacity:0;-moz-transform:translateY(50px);-o-transform:translateY(50px);-ms-transform:translateY(50px);-webkit-transform:translateY(50px);transform:translateY(50px);-moz-transition:all 1s;-o-transition:all 1s;-webkit-transition:all 1s;transition:all 1s}.showcase .slide.slide-a .slide-a-child.is-visible{opacity:1;-moz-transform:translateY(0);-o-transform:translateY(0);-ms-transform:translateY(0);-webkit-transform:translateY(0);transform:translateY(0)}.showcase .slide.slide-b{z-index:300}.showcase .slide.slide-b h1{letter-spacing:-.3rem}.showcase .slide.slide-b h1:nth-of-type(2){margin-top:.8rem}.showcase .slide.slide-b p{letter-spacing:-.08rem}.showcase .slide.slide-b h2{-moz-transform:translateX(50px);-o-transform:translateX(50px);-ms-transform:translateX(50px);-webkit-transform:translateX(50px);transform:translateX(50px)}.showcase .slide.slide-b p:first-of-type{margin-bottom:20px;-moz-transform:translateX(-50px);-o-transform:translateX(-50px);-ms-transform:translateX(-50px);-webkit-transform:translateX(-50px);transform:translateX(-50px)}.showcase .slide.slide-b p:last-of-type{-moz-transform:translateX(50px);-o-transform:translateX(50px);-ms-transform:translateX(50px);-webkit-transform:translateX(50px);transform:translateX(50px)}.showcase .slide.slide-b .slide-b-child{opacity:0;-moz-transition:all 1s;-o-transition:all 1s;-webkit-transition:all 1s;transition:all 1s}.showcase .slide.slide-b .slide-b-child.is-visible{opacity:1;-moz-transform:translateX(0);-o-transform:translateX(0);-ms-transform:translateX(0);-webkit-transform:translateX(0);transform:translateX(0)}.showcase .slide.slide-c{z-index:200}.showcase .slide.slide-c h1{letter-spacing:-.3rem}.showcase .slide.slide-c h1:nth-of-type(2){margin-top:.8rem}.showcase .slide.slide-c p{letter-spacing:-.08rem}.showcase .slide.slide-c .slide-c-child{opacity:0;-webkit-transition:all 1s cubic-bezier(0.25, 0.25, 0.23, 1.405);transition:all 1s cubic-bezier(0.25, 0.25, 0.23, 1.405);-moz-transform:scale(.5);-o-transform:scale(.5);-ms-transform:scale(.5);-webkit-transform:scale(.5);transform:scale(.5)}.showcase .slide.slide-c .slide-c-child.is-visible{opacity:1;-moz-transform:scale(1);-o-transform:scale(1);-ms-transform:scale(1);-webkit-transform:scale(1);transform:scale(1)}.showcase .slide.slide-d{z-index:100}.showcase .slide.slide-d h1{font-family:"Barlow",sans-serif;font-size:5rem;font-weight:800}.showcase .slide.slide-d .slide-d-child{opacity:0;-moz-transition:all 1s;-o-transition:all 1s;-webkit-transition:all 1s;transition:all 1s;-moz-transform:translateY(-50px);-o-transform:translateY(-50px);-ms-transform:translateY(-50px);-webkit-transform:translateY(-50px);transform:translateY(-50px)}.showcase .slide.slide-d .slide-d-child.is-visible{opacity:1;-moz-transform:translateY(0);-o-transform:translateY(0);-ms-transform:translateY(0);-webkit-transform:translateY(0);transform:translateY(0)}.showcase .slide.slide-d button.slide-d-child{-moz-transform:translateY(50px);-o-transform:translateY(50px);-ms-transform:translateY(50px);-webkit-transform:translateY(50px);transform:translateY(50px)}.showcase .btns{position:absolute;top:50%;right:5%;z-index:3;width:210px;-moz-transform:translate(-5%, -50%);-o-transform:translate(-5%, -50%);-ms-transform:translate(-5%, -50%);-webkit-transform:translate(-5%, -50%);transform:translate(-5%, -50%)}.showcase .btns .shortcut .btn{padding:5px 20px 7px;font-family:"Titillium Web",sans-serif;font-size:1.15rem;color:#fff;font-weight:300;text-transform:uppercase;letter-spacing:.1rem;display:block}.showcase .btns .shortcut .btn:hover{margin-left:5px;color:#da635b !important;-moz-transition:all .3s ease;-o-transition:all .3s ease;-webkit-transition:all .3s ease;transition:all .3s ease}.showcase .btns .white-box{position:static;margin-top:.5625rem;margin-bottom:.5625rem;font-family:"Titillium Web",sans-serif;font-size:1.15rem;color:#fff !important;font-weight:300;letter-spacing:0 !important;border-width:5px;border-style:solid;border-color:#fff}.showcase .btns .company-info{margin-top:2.5rem}.showcase .btns .company-info::before{content:"";margin-bottom:15px;margin-left:20px;width:1px;height:100px;background-color:rgba(255,255,255,0.2);display:block}.showcase .btns .company-info .btn{padding-left:20px;padding-right:50px;height:35px;display:inline-block;background:url(../img/main/arr_down_white_.png) no-repeat 100% 0}.showcase .btns .company-info .btn:hover{background:url(../img/main/arr_down_white.png) no-repeat 100% 0}.showcase .btns .company-info .btn:hover em{color:#da635b !important;-moz-transition:color .3s ease;-o-transition:color .3s ease;-webkit-transition:color .3s ease;transition:color .3s ease}.showcase .btns .company-info .btn>span{color:#fff;text-align:right;text-transform:uppercase;display:inline-block}.showcase .btns .company-info .btn>span em{display:block}.showcase .btns .company-info .btn>span .desc-txt{font-size:.6rem;color:#999;font-weight:700;letter-spacing:.06rem}.showcase .btns .company-info .btn>span .content-txt{margin-top:7px;font-size:1rem;font-weight:600;letter-spacing:1px}.showcase+#footer{z-index:3}@media screen and (max-width: 1280px){.showcase .txt-slide .slide{-webkit-justify-content:left;-ms-justify-content:left;justify-content:left}.showcase .txt-slide .slide-content{margin:inherit;text-align:left}}@media screen and (min-width: 993px){.showcase #buntBtn{margin-top:2rem;margin-left:3px;padding:10px 15px 10px 18px;font-family:"Titillium Web",sans-serif;font-size:.75rem;color:rgba(255,255,255,0.45);text-transform:uppercase;letter-spacing:.1rem;cursor:pointer;background-color:rgba(0,0,0,0.25);-weckit-border-radius:50px;-moz-border-radius:50px;border-radius:50px;border:none}.showcase #buntBtn:hover{color:#da635b}}@media screen and (max-width: 992px){.showcase .txt-slide{min-height:inherit}.showcase .txt-slide .slide{-webkit-justify-content:center;-ms-justify-content:center;justify-content:center}.showcase .txt-slide .slide-content{top:30%;left:0;text-align:center;-moz-transform:translate(0, 0);-o-transform:translate(0, 0);-ms-transform:translate(0, 0);-webkit-transform:translate(0, 0);transform:translate(0, 0)}.showcase .btns{top:auto;right:50px;bottom:200px;left:50px;width:auto;line-height:1.8rem;text-align:center;-moz-transform:translate(0, 0);-o-transform:translate(0, 0);-ms-transform:translate(0, 0);-webkit-transform:translate(0, 0);transform:translate(0, 0)}.showcase .btns .btn{display:inline-block !important;vertical-align:middle !important}.showcase .btns .shortcut{margin-right:1rem;display:inline-block;vertical-align:middle}.showcase .btns .shortcut .btn:not(.white-box){padding:0}.showcase .btns .shortcut .btn:not(.white-box):nth-of-type(1){margin-right:1rem}.showcase .btns .shortcut .btn:not(.white-box):nth-of-type(3){margin-left:1rem}.showcase .btns .shortcut .btn:hover{margin-left:0}.showcase .btns .company-info{margin-top:0;margin-right:1rem;display:inline-block;vertical-align:middle}.showcase .btns .company-info::before{position:relative;top:.5rem;margin-left:0;margin-right:1rem;width:50px;height:1px;display:inline-block;vertical-align:middle}.showcase .btns .company-info .btn{margin-top:0;padding-right:0;padding-left:0;height:auto;background:none}.showcase .btns .company-info .btn:hover{background:none}.showcase .btns .company-info .btn>span{text-align:left;vertical-align:middle}.showcase .btns .company-info .btn>span .desc-txt{margin-top:0;font-family:"Titillium Web",sans-serif;font-size:1rem;color:#fff;font-weight:300}.showcase .btns .company-info .btn>span .content-txt{display:none}.showcase .btns #buntBtn{display:none}.showcase+#footer .info,.showcase+#footer address{display:none}}@media (max-width: 768px){.showcase{padding-right:30px;padding-left:30px}.showcase .txt-slide .slide-content h1{font-size:2.5rem}.showcase .slide-c-child{display:block !important}.showcase p::after{display:none !important}.showcase .slide.slide-a h1,.showcase .slide.slide-b h1,.showcase .slide.slide-c h1{letter-spacing:-.15rem}.showcase .slide.slide-d h1{font-size:3.5rem}}@media screen and (max-height: 640px){.showcase{min-height:640px}}@media screen and (max-width: 540px){.showcase .btns .company-info{margin-top:.625rem;display:block}.showcase .btns .company-info::before{content:none}.showcase .txt-slide .slide-content h1{font-size:1.7rem}.showcase .slide.slide-d h1{font-size:2.7rem}}@media screen and (max-width: 480px){.showcase .btns .shortcut .btn{margin-right:0 !important;margin-left:0 !important;width:60%}}@media screen and (max-width: 992px){.bunt-video-wrapper .cover{background:url(../vod/whale.jpg) no-repeat}}
+@charset "UTF-8";
+/*by. threeBLAB*/
+@media screen and (max-width: 992px) {
+  .nav-modal .company-info {
+    color: #fff;
+    display: block !important;
+  }
+}
+
+/*showcase*/
+.showcase {
+  position: relative;
+  padding-right: 50px;
+  padding-left: 50px;
+  min-height: 100vh;
+  background-color: #000;
+}
+.showcase .txt-slide {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: 100vh;
+}
+.showcase .txt-slide .slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -ms-justify-content: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.showcase .txt-slide .slide-content {
+  position: relative;
+  top: 50%;
+  left: 50%;
+  color: #fff;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+.showcase .txt-slide .slide-content h1 {
+  font-family: "SCD", "Malgun Gothic", "맑은 고딕", sans-serif;
+  font-size: 3.5rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 100;
+  text-transform: uppercase;
+}
+.showcase .txt-slide .slide-content h2 {
+  margin-top: 2rem;
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.showcase .txt-slide .slide-content p {
+  margin-top: 1.5rem;
+  font-family: "Barlow", sans-serif;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 300;
+  letter-spacing: 0.03rem !important;
+}
+.showcase .txt-slide .slide-content p a {
+  position: relative;
+  color: #b6483d;
+  text-decoration: none;
+}
+.showcase .txt-slide .slide-content p a:hover::after {
+  width: 180px;
+}
+.showcase .txt-slide .slide-content p a::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: #da635b;
+  display: block;
+  transition: all 0.5s;
+}
+.showcase .txt-slide .slide-content ul li {
+  display: inline-block;
+}
+.showcase .txt-slide .slide-content ul li p {
+  position: relative;
+}
+.showcase .txt-slide .slide-content ul li p::after {
+  content: "";
+  margin: 0 20px;
+  width: 8px;
+  height: 8px;
+  background-color: #fff;
+  display: inline-block;
+  -weckit-border-radius: 50%;
+  border-radius: 50%;
+}
+.showcase .txt-slide .slide-content ul li:last-of-type p::after {
+  display: none;
+}
+.showcase .txt-slide .slide-content button {
+  margin-top: 30px;
+  width: 100px;
+  height: 100px;
+  color: 0.9rem;
+  font-weight: #fff;
+  line-height: 100px;
+  text-align: center;
+  background-color: #da635b;
+  -weckit-border-radius: 50%;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+.showcase .txt-slide .slide-content button:hover {
+  color: #b6483d;
+  background-color: #fff;
+}
+.showcase .slide.slide-a {
+  z-index: 400;
+}
+.showcase .slide.slide-a h1 {
+  letter-spacing: -0.3rem;
+}
+.showcase .slide.slide-a h1:nth-of-type(2) {
+  margin-top: 0.8rem;
+}
+.showcase .slide.slide-a p {
+  letter-spacing: -0.08rem;
+}
+.showcase .slide.slide-a .slide-a-child {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s;
+}
+.showcase .slide.slide-a .slide-a-child.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.showcase .slide.slide-b {
+  z-index: 300;
+}
+.showcase .slide.slide-b h1 {
+  letter-spacing: -0.3rem;
+}
+.showcase .slide.slide-b h1:nth-of-type(2) {
+  margin-top: 0.8rem;
+}
+.showcase .slide.slide-b p {
+  letter-spacing: -0.08rem;
+}
+.showcase .slide.slide-b h2 {
+  transform: translateX(50px);
+}
+.showcase .slide.slide-b p:first-of-type {
+  margin-bottom: 20px;
+  transform: translateX(-50px);
+}
+.showcase .slide.slide-b p:last-of-type {
+  transform: translateX(50px);
+}
+.showcase .slide.slide-b .slide-b-child {
+  opacity: 0;
+  transition: all 1s;
+}
+.showcase .slide.slide-b .slide-b-child.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+.showcase .slide.slide-c {
+  z-index: 200;
+}
+.showcase .slide.slide-c h1 {
+  letter-spacing: -0.3rem;
+}
+.showcase .slide.slide-c h1:nth-of-type(2) {
+  margin-top: 0.8rem;
+}
+.showcase .slide.slide-c p {
+  letter-spacing: -0.08rem;
+}
+.showcase .slide.slide-c .slide-c-child {
+  opacity: 0;
+  transition: all 1s cubic-bezier(0.25, 0.25, 0.23, 1.405);
+  transform: scale(0.5);
+}
+.showcase .slide.slide-c .slide-c-child.is-visible {
+  opacity: 1;
+  transform: scale(1);
+}
+.showcase .slide.slide-d {
+  z-index: 100;
+}
+.showcase .slide.slide-d h1 {
+  font-family: "Barlow", sans-serif;
+  font-size: 5rem;
+  font-weight: 800;
+}
+.showcase .slide.slide-d .slide-d-child {
+  opacity: 0;
+  transition: all 1s;
+  transform: translateY(-50px);
+}
+.showcase .slide.slide-d .slide-d-child.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.showcase .slide.slide-d button.slide-d-child {
+  transform: translateY(50px);
+}
+.showcase .btns {
+  position: absolute;
+  top: 50%;
+  right: 5%;
+  z-index: 3;
+  width: 210px;
+  transform: translate(-5%, -50%);
+}
+.showcase .btns .shortcut .btn {
+  padding: 5px 20px 7px;
+  font-family: "Titillium Web", sans-serif;
+  font-size: 1.15rem;
+  color: #fff;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  display: block;
+}
+.showcase .btns .shortcut .btn:hover {
+  margin-left: 5px;
+  color: #da635b !important;
+  transition: all 0.3s ease;
+}
+.showcase .btns .white-box {
+  position: static;
+  margin-top: 0.5625rem;
+  margin-bottom: 0.5625rem;
+  font-family: "Titillium Web", sans-serif;
+  font-size: 1.15rem;
+  color: #fff !important;
+  font-weight: 300;
+  letter-spacing: 0 !important;
+  border-width: 5px;
+  border-style: solid;
+  border-color: #fff;
+}
+.showcase .btns .company-info {
+  margin-top: 2.5rem;
+}
+.showcase .btns .company-info::before {
+  content: "";
+  margin-bottom: 15px;
+  margin-left: 20px;
+  width: 1px;
+  height: 100px;
+  background-color: rgba(255, 255, 255, 0.2);
+  display: block;
+}
+.showcase .btns .company-info .btn {
+  padding-left: 20px;
+  padding-right: 50px;
+  height: 35px;
+  display: inline-block;
+  background: url(../img/main/arr_down_white_.png) no-repeat 100% 0;
+}
+.showcase .btns .company-info .btn:hover {
+  background: url(../img/main/arr_down_white.png) no-repeat 100% 0;
+}
+.showcase .btns .company-info .btn:hover em {
+  color: #da635b !important;
+  transition: color 0.3s ease;
+}
+.showcase .btns .company-info .btn > span {
+  color: #fff;
+  text-align: right;
+  text-transform: uppercase;
+  display: inline-block;
+}
+.showcase .btns .company-info .btn > span em {
+  display: block;
+}
+.showcase .btns .company-info .btn > span .desc-txt {
+  font-size: 0.6rem;
+  color: #999;
+  font-weight: 700;
+  letter-spacing: 0.06rem;
+}
+.showcase .btns .company-info .btn > span .content-txt {
+  margin-top: 7px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+.showcase + #footer {
+  z-index: 3;
+}
+
+@media screen and (max-width: 1280px) {
+  .showcase .txt-slide .slide {
+    -ms-justify-content: left;
+    justify-content: left;
+  }
+  .showcase .txt-slide .slide-content {
+    margin: inherit;
+    text-align: left;
+  }
+}
+@media screen and (min-width: 993px) {
+  .showcase #buntBtn {
+    margin-top: 2rem;
+    margin-left: 3px;
+    padding: 10px 15px 10px 18px;
+    font-family: "Titillium Web", sans-serif;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.45);
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0.25);
+    -weckit-border-radius: 50px;
+    border-radius: 50px;
+    border: none;
+  }
+  .showcase #buntBtn:hover {
+    color: #da635b;
+  }
+}
+@media screen and (max-width: 992px) {
+  .showcase .txt-slide {
+    min-height: inherit;
+  }
+  .showcase .txt-slide .slide {
+    -ms-justify-content: center;
+    justify-content: center;
+  }
+  .showcase .txt-slide .slide-content {
+    top: 30%;
+    left: 0;
+    text-align: center;
+    transform: translate(0, 0);
+  }
+  .showcase .btns {
+    top: auto;
+    right: 50px;
+    bottom: 200px;
+    left: 50px;
+    width: auto;
+    line-height: 1.8rem;
+    text-align: center;
+    transform: translate(0, 0);
+  }
+  .showcase .btns .btn {
+    display: inline-block !important;
+    vertical-align: middle !important;
+  }
+  .showcase .btns .shortcut {
+    margin-right: 1rem;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .showcase .btns .shortcut .btn:not(.white-box) {
+    padding: 0;
+  }
+  .showcase .btns .shortcut .btn:not(.white-box):nth-of-type(1) {
+    margin-right: 1rem;
+  }
+  .showcase .btns .shortcut .btn:not(.white-box):nth-of-type(3) {
+    margin-left: 1rem;
+  }
+  .showcase .btns .shortcut .btn:hover {
+    margin-left: 0;
+  }
+  .showcase .btns .company-info {
+    margin-top: 0;
+    margin-right: 1rem;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .showcase .btns .company-info::before {
+    position: relative;
+    top: 0.5rem;
+    margin-left: 0;
+    margin-right: 1rem;
+    width: 50px;
+    height: 1px;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .showcase .btns .company-info .btn {
+    margin-top: 0;
+    padding-right: 0;
+    padding-left: 0;
+    height: auto;
+    background: none;
+  }
+  .showcase .btns .company-info .btn:hover {
+    background: none;
+  }
+  .showcase .btns .company-info .btn > span {
+    text-align: left;
+    vertical-align: middle;
+  }
+  .showcase .btns .company-info .btn > span .desc-txt {
+    margin-top: 0;
+    font-family: "Titillium Web", sans-serif;
+    font-size: 1rem;
+    color: #fff;
+    font-weight: 300;
+  }
+  .showcase .btns .company-info .btn > span .content-txt {
+    display: none;
+  }
+  .showcase .btns #buntBtn {
+    display: none;
+  }
+  .showcase + #footer .info,
+  .showcase + #footer address {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  .showcase {
+    padding-right: 30px;
+    padding-left: 30px;
+  }
+  .showcase .txt-slide .slide-content h1 {
+    font-size: 2.5rem;
+  }
+  .showcase .slide-c-child {
+    display: block !important;
+  }
+  .showcase p::after {
+    display: none !important;
+  }
+  .showcase {
+    /*
+    button.replay {
+    	width: 80px $imp;
+    	height: 80px $imp;
+    	line-height: 80px $imp;
+    	font-size: 14px $imp;
+    }
+
+    a:hover::after {
+    	width: 140px $imp;
+    }
+    */
+  }
+  .showcase .slide.slide-a h1,
+  .showcase .slide.slide-b h1,
+  .showcase .slide.slide-c h1 {
+    letter-spacing: -0.15rem;
+  }
+  .showcase .slide.slide-d h1 {
+    font-size: 3.5rem;
+  }
+}
+@media screen and (max-height: 640px) {
+  .showcase {
+    min-height: 640px;
+  }
+}
+@media screen and (max-width: 540px) {
+  .showcase .btns .company-info {
+    margin-top: 0.625rem;
+    display: block;
+  }
+  .showcase .btns .company-info::before {
+    content: none;
+  }
+  .showcase .txt-slide .slide-content h1 {
+    font-size: 1.7rem;
+  }
+  .showcase .slide.slide-d h1 {
+    font-size: 2.7rem;
+  }
+}
+@media screen and (max-width: 480px) {
+  .showcase .btns .shortcut .btn {
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+    width: 60%;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .bunt-video-wrapper .cover {
+    background: url(../vod/whale.jpg) no-repeat;
+  }
+}

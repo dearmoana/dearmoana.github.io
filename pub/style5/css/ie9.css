@@ -1,1 +1,37 @@
-.select{padding-right:inherit;padding-left:inherit;background:none;background-color:#fff}
+/*by. threeBLAB*/
+/*********************font*/
+/******************************modify*/
+/*********************responsive*/
+/*********************color setting*/
+/**********************border color*/
+/**************************variable*/
+/**************************mixin*/
+/**************************layout*/
+/**************************position*/
+/*********************vender prefix*/
+/*********************display*/
+/*********************border*/
+/*********************border-radius*/
+/*********************text*/
+/*shadow*/
+/*********************background*/
+/*********************table*/
+/*********************opacity*/
+/*********************media query*/
+/*********************css3 move*/
+/*transition*/
+/*transform*/
+/*rotate*/
+/*scale*/
+/*translate*/
+/*translateX*/
+/*translateY*/
+/*skew*/
+/*transform origin*/
+/*animation*/
+.select {
+  padding-right: inherit;
+  padding-left: inherit;
+  background: none;
+  background-color: #fff;
+}

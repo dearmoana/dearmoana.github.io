@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Sass: Watch portfolio styles",
+      "type": "shell",
+      "command": "npx",
+      "windows": {
+        "command": "npx.cmd"
+      },
+      "args": [
+        "--yes",
+        "--prefer-offline",
+        "--package=sass@1.100.0",
+        "sass",
+        "--watch",
+        "--no-source-map",
+        "--style=compressed",
+        "css/common.scss:css/common.css",
+        "css/content.scss:css/content.css",
+        "css/style.scss:css/style.css"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": [],
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
+    }
+  ]
+}

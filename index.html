@@ -1,80 +1,13 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="ko">
   <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover"
-    />
-    <meta name="title" content="Iam Eunsil" id="IamEunsil" />
-    <meta name="description" content="Iam Eunsil" />
-    <meta name="keywords" content="Iam Eunsil" />
-    <meta property="og:site_name" content="IamEunsil" />
-    <meta property="og:title" content="IamEunsil" />
-    <meta property="og:url" content="http://iammoana.dothome.co.kr" />
-    <meta property="og:type" content="website" />
-    <meta property="og:description" content="IamEunsil" />
-    <meta
-      property="og:image"
-      content="http://iammoana.dothome.co.kr/img/about_cover.webp"
-    />
-    <title>IamEunsil</title>
-    <!--CSS-->
-    <link rel="stylesheet" href="fonts/pretendard.css" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Shrikhand&display=swap"
-    />
-    <link rel="stylesheet" href="fonts/xeicon.min.css" />
-    <link rel="stylesheet" href="lib/swiper/swiper-bundle.min.css" />
-    <link rel="stylesheet" href="lib/lightgallery/lightgallery.css" />
-    <link rel="stylesheet" href="css/common.css" />
-    <link rel="stylesheet" href="css/style.css" />
-
-    <!--SCRIPT-->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="js/bundle.min.js"></script>
+    <script src="inc/head.js" data-page="home"></script>
   </head>
   <body class="idx">
     <div id="preloader">
       <div id="loader"></div>
     </div>
-    <header id="header">
-      <h1 class="head-logo">
-        <a href="./"
-          ><span
-            >i am<br />
-            Eunsil</span
-          ></a
-        >
-      </h1>
-
-      <section class="nav">
-        <h2 class="hidden">Navigation</h2>
-        <button type="button" class="nav-open-btn">
-          <i class="xi-bars"></i>
-        </button>
-        <nav class="nav-contents">
-          <h3 class="nav-ttl">
-            <a href="./"
-              >i am<br />
-              eunsil</a
-            >
-          </h3>
-          <button type="button" class="nav-close-btn">
-            <i class="xi-close-thin"></i>
-          </button>
-          <ul class="nav-list">
-            <li class="current"><a href="#home" title="Home">Home</a></li>
-            <li><a href="#portfolio" title="Portfolio">Portfolio</a></li>
-            <li><a href="#whatido" title="Skills">What I Do</a></li>
-            <li><a href="#about" title="About">About</a></li>
-            <li><a href="#contact" title="Contact">Contact</a></li>
-          </ul>
-        </nav>
-      </section>
-    </header>
+    <script src="inc/header.js" data-menu="home"></script>
 
     <main>
       <section id="home" class="section intro">
@@ -83,7 +16,7 @@
         </h3>
         <p class="iam">I am Eunsil.</p>
         <p class="letter">
-          <span>실무경력 <em>18</em>년차, 관심사가 다양한 디자이너</span><br />
+          <span>실무경력 <em>19</em>년차, 관심사가 다양한 디자이너</span><br />
           다양한 것에 호기심이 많아 관찰하고 분석하는 과정을 즐깁니다.<br />
           어떤 것이든 마음을 빼앗기는 순간, 끝을 볼 때까지 깊이 파고드는
           편입니다. 탐색의 순간이 가장 즐겁습니다.<br />
@@ -111,8 +44,9 @@
               설계가 가능합니다.</strong
             ><br />
             <strong
-              >Adobe(Firefly), ChatGPT, Canva AI 등 생성형 AI를 활용해 기획,
-              시안 제작, 이미지 보정 등 작업 전반의 효율을 높였으며,</strong
+              >Adobe(Firefly), ChatGPT, Claude 등 생성형 AI를 활용해 기획,
+              디자인 시스템, 시안 제작, 이미지 생성 및 보정 등 작업 전반의
+              효율을 높였으며,</strong
             ><br />
             오랜 경력만큼 꾸준히 사용할 수 있는 작업물을 다수 보유하고 있습니다.
           </h4>
@@ -370,12 +304,7 @@
         </div>
       </section>
     </main>
-    <footer id="footer">
-      <div class="guide">
-        본 사이트는 ie9를 포함, 하위 버전은 지원하지 않습니다.
-      </div>
-      <div class="copyright">© Copyright iamEunsil 2021.</div>
-    </footer>
+    <script src="inc/footer.js"></script>
 
     <script src="lib/swiper/swiper-bundle.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/simple-parallax-js@5.0.2/dist/simpleParallax.min.js"></script>

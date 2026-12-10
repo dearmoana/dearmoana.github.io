@@ -1,1 +1,89 @@
-@media screen and (max-width: 1919px){.mCSB_container{height:100% !important}}main{width:100%;height:100%;background-color:#1c3c36}main #container,main #contents{height:100%}@media screen and (max-height: 768px){#container{min-height:768px}}@media screen and (max-height: 480px){#container{min-height:480px}}.visual{height:1080px !important;overflow:hidden}.visual .slick-slider{height:100%}.visual .slick-slider div{height:100%}.visual .slick-slider .slick-slide div div{position:relative;background-size:cover;background-position:50% 50%}.visual .slick-arrow{display:none !important}@media screen and (max-width: 1919px){.visual{height:100% !important}}
+@charset "UTF-8";
+/*by. threeBLAB*/
+/*********************font*/
+/******************************modify*/
+/*********************responsive*/
+/*********************color setting*/
+/**********************border color*/
+/**************************variable*/
+/**************************mixin*/
+/**************************layout*/
+/**************************position*/
+/*********************vender prefix*/
+/*********************display*/
+/*********************border*/
+/*********************border-radius*/
+/*********************text*/
+/*shadow*/
+/*********************background*/
+/*********************table*/
+/*********************opacity*/
+/*********************media query*/
+/*********************css3 move*/
+/*transition*/
+/*transform*/
+/*rotate*/
+/*scale*/
+/*translate*/
+/*translateX*/
+/*translateY*/
+/*skew*/
+/*transform origin*/
+/*animation*/
+/*responsive*/
+@media screen and (max-width: 1919px) {
+  .mCSB_container {
+    height: 100% !important;
+  }
+}
+main {
+  width: 100%;
+  height: 100%;
+  background-color: #1c3c36;
+}
+main #container,
+main #contents {
+  height: 100%;
+}
+
+#container {
+  /*responsive*/
+}
+@media screen and (max-height: 768px) {
+  #container {
+    min-height: 768px;
+  }
+}
+@media screen and (max-height: 480px) {
+  #container {
+    min-height: 480px;
+  }
+}
+
+/*비주얼 영역*/
+.visual {
+  height: 1080px !important;
+  overflow: hidden;
+}
+.visual .slick-slider {
+  height: 100%;
+}
+.visual .slick-slider div {
+  height: 100%;
+}
+.visual .slick-slider .slick-slide div div {
+  position: relative;
+  background-size: cover;
+  background-position: 50% 50%;
+}
+.visual .slick-arrow {
+  display: none !important;
+}
+.visual {
+  /*responsive*/
+}
+@media screen and (max-width: 1919px) {
+  .visual {
+    height: 100% !important;
+  }
+}

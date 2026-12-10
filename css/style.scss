@@ -1,4 +1,5 @@
-@import "variables";
+@use "sass:color";
+@use "variables" as *;
 
 // main {
 //   width: 100%;
@@ -27,22 +28,22 @@ INDEX
   .section.portfolio .section-head,
   #footer {
     padding: {
-      right: $side-space - 110px;
-      left: $side-space;
+      right: $page-side-offset - 110px;
+      left: $page-side-offset;
     }
   }
 
   .section:not(.intro):not(.contact) {
     .section-head {
       .ttl {
-        color: $scr;
+        color: $color-accent-pink;
       }
     }
   }
 
   .section:not(.intro) {
     margin: {
-      top: $contents-space;
+      top: $section-spacing;
     }
 
     .section-head {
@@ -55,14 +56,14 @@ INDEX
         margin: {
           bottom: 1.5rem;
         }
-        @include wh(1px, 4rem);
+        @include size(1px, 4rem);
         display: block;
-        @include bgc($cr);
+        @include background-color($color-text);
       }
 
       .ttl {
         font-size: 2rem;
-        font-family: $shri;
+        font-family: $font-family-shrikhand;
         line-height: 1.15;
       }
 
@@ -70,19 +71,19 @@ INDEX
         margin: {
           top: 0.75rem;
         }
-        @include fwsh(300, 0.8rem, 1.85);
+        @include font-weight-size-and-line-height(300, 0.8rem, 1.85);
       }
     }
   }
 
   .underline {
-    position: $rel;
+    position: relative;
 
     &::after {
       content: "";
-      @include pst($abs, $b: -4px, $l: 50%, $z: -1);
-      @include wh(100%, 2px);
-      @include bgc($cr);
+      @include position-element(absolute, $bottom: -4px, $left: 50%, $z-index: -1);
+      @include size(100%, 2px);
+      @include background-color($color-text);
       transform: translateX(-50%);
     }
   }
@@ -98,7 +99,7 @@ INDEX
   }
 
   //break
-  @include maxw(1180px) {
+  @include media-max-width(1180px) {
     .folio-list {
       .img-item {
         height: 18vw;
@@ -106,24 +107,24 @@ INDEX
     }
   } //1180
 
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     .section:not(.portfolio),
     .section.portfolio .section-head,
     #footer {
       padding: {
-        right: $side-space - 130px;
-        left: $side-space - 80px;
+        right: $page-side-offset - 130px;
+        left: $page-side-offset - 80px;
       }
     }
 
     .section:not(.intro) {
       margin: {
-        top: $contents-space - 30;
+        top: $section-spacing - 30;
       }
     }
   } //1080
 
-  @include maxw(960px) {
+  @include media-max-width(960px) {
     .folio-list {
       .img-item {
         height: 30vw;
@@ -131,19 +132,19 @@ INDEX
     }
   } //960
 
-  @include maxw(768px) {
+  @include media-max-width(768px) {
     .section:not(.portfolio),
     .section.portfolio .section-head,
     #footer {
       padding: {
-        right: $side-space - 190px;
-        left: $side-space - 105px;
+        right: $page-side-offset - 190px;
+        left: $page-side-offset - 105px;
       }
     }
 
     .section:not(.intro) {
       margin: {
-        top: $contents-space - 50;
+        top: $section-spacing - 50;
       }
 
       .section-head {
@@ -158,18 +159,18 @@ INDEX
     }
   } //768
 
-  @include maxw(480px) {
+  @include media-max-width(480px) {
     .section:not(.portfolio),
     .section.portfolio .section-head {
       padding: {
-        right: $side-space - 200px;
-        left: $side-space - 125px;
+        right: $page-side-offset - 200px;
+        left: $page-side-offset - 125px;
       }
     }
 
     #footer {
       padding: {
-        right: $side-space - 200px;
+        right: $page-side-offset - 200px;
         left: 20px;
       }
     }
@@ -200,12 +201,12 @@ INDEX
     }
   } //480
 
-  @include maxw(360px) {
+  @include media-max-width(360px) {
     .section:not(.portfolio),
     .section.portfolio .section-head,
     #footer {
       padding: {
-        left: $side-space - 145px;
+        left: $page-side-offset - 145px;
       }
     }
   } //360
@@ -226,17 +227,17 @@ intro
 
   .section-head,
   .iam {
-    @include fsh(9rem, 1);
-    font-family: $shri;
-    color: $mcr;
+    @include font-size-and-line-height(9rem, 1);
+    font-family: $font-family-shrikhand;
+    color: $color-brand;
     letter-spacing: 0.25rem;
     white-space: nowrap;
     transition: 0.15s;
 
     &:hover {
-      color: rgba($mcr, 0);
+      color: color.change($color-brand, $alpha: 0);
       -webkit-text-stroke-width: 1px;
-      -webkit-text-stroke-color: rgba($mcr, 1);
+      -webkit-text-stroke-color: $color-brand;
     }
   }
 
@@ -244,8 +245,8 @@ intro
     margin: {
       top: 0.75rem;
     }
-    @include fwsh(300, 0.8rem, 1.85);
-    @include spc(-0.06rem, 0.1rem);
+    @include font-weight-size-and-line-height(300, 0.8rem, 1.85);
+    @include letter-and-word-spacing(-0.06rem, 0.1rem);
 
     span {
       margin: {
@@ -255,7 +256,7 @@ intro
       font-weight: 900;
       line-height: 1;
       letter-spacing: -0.1rem;
-      display: $ib;
+      display: inline-block;
 
       em {
         font-family: inherit;
@@ -266,28 +267,28 @@ intro
   }
 
   //break
-  @include maxw(1680px) {
+  @include media-max-width(1680px) {
     .section-head,
     .iam {
       font-size: 8.5rem;
     }
   } //1680
 
-  @include maxw(1480px) {
+  @include media-max-width(1480px) {
     .section-head,
     .iam {
       font-size: 7.5rem;
     }
   } //1480
 
-  @include maxw(1280px) {
+  @include media-max-width(1280px) {
     .section-head,
     .iam {
       font-size: 6rem;
     }
   } //1280
 
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     padding: {
       top: 6.5rem;
     }
@@ -298,7 +299,7 @@ intro
     }
   } //1080
 
-  @include maxw(768px) {
+  @include media-max-width(768px) {
     .section-head,
     .iam {
       letter-spacing: 0.05rem;
@@ -313,7 +314,7 @@ intro
     }
   } //768
 
-  @include maxw(480px) {
+  @include media-max-width(480px) {
     padding: {
       top: 4rem;
     }
@@ -347,7 +348,7 @@ portfolio
       bottom: 1.5rem;
     }
     overflow: hidden;
-    @include bgc($lcr);
+    @include background-color($color-muted-surface);
     border-radius: 15px;
     box-shadow:
       15px 15px 50px #dadbde,
@@ -362,13 +363,13 @@ portfolio
         left: 2rem;
       }
       display: block;
-      @include bgc(#fff);
+      @include background-color(#fff);
     }
   }
 
   .img-item {
     img {
-      @include full;
+      @include fill-container;
       object-fit: cover;
       display: block;
       border: 1px solid #f6f6f6;
@@ -386,7 +387,7 @@ portfolio
     }
 
     > strong {
-      @include fsc(0.9rem, $cr);
+      @include font-size-and-color(0.9rem, $color-text);
       letter-spacing: 0.15rem;
       text-transform: uppercase;
     }
@@ -401,7 +402,7 @@ portfolio
   }
 
   //break
-  @include maxw(1280px) {
+  @include media-max-width(1280px) {
     .item {
       a {
         padding: {
@@ -422,7 +423,7 @@ what i do
 ===================
 ===================
 */
-$whatido-use: 4rem;
+$skill-pill-height: 4rem;
 .whatido {
   .list {
     margin: {
@@ -453,7 +454,7 @@ $whatido-use: 4rem;
       bottom: 1.25rem;
     }
     width: 100%;
-    color: $blue;
+    color: $color-skills-accent;
 
     &::before {
       content: "-";
@@ -468,7 +469,7 @@ $whatido-use: 4rem;
       bottom: 1.5rem;
     }
     min-width: calc(33.333333% - 30px);
-    height: $whatido-use;
+    height: $skill-pill-height;
     border-radius: 50px;
     background-color: #fff;
     border: 1px solid #ccc;
@@ -476,7 +477,7 @@ $whatido-use: 4rem;
 
     &:hover {
       > span {
-        color: $blue;
+        color: $color-skills-accent;
       }
     }
 
@@ -485,20 +486,20 @@ $whatido-use: 4rem;
         right: 2.5rem;
         left: 2.5rem;
       }
-      @include fws(600, 0.9rem);
-      line-height: $whatido-use;
-      color: $cr;
+      @include font-weight-and-size(600, 0.9rem);
+      line-height: $skill-pill-height;
+      color: $color-text;
       letter-spacing: 0.06rem;
       text-transform: uppercase;
       display: block;
     }
 
     i {
-      @include pst($rel, $t: -2px);
+      @include position-element(relative, $top: -2px);
       margin: {
         right: 0.5rem;
       }
-      @include ib-ctrl;
+      @include inline-block-align;
 
       &.xi-code {
         font-size: 2.25rem;
@@ -520,7 +521,7 @@ $whatido-use: 4rem;
   }
 
   //break
-  @include maxw(1280px) {
+  @include media-max-width(1280px) {
     .item {
       > span {
         padding: {
@@ -531,7 +532,7 @@ $whatido-use: 4rem;
     }
   } //1280
 
-  @include maxw(768px) {
+  @include media-max-width(768px) {
     .list {
       margin: {
         right: -10px;
@@ -564,7 +565,7 @@ $whatido-use: 4rem;
         bottom: 1rem;
       }
       min-width: calc(33.333333% - 20px);
-      height: $whatido-use - 0.5rem;
+      height: $skill-pill-height - 0.5rem;
 
       > span {
         padding: {
@@ -572,7 +573,7 @@ $whatido-use: 4rem;
           left: 1.5rem;
         }
         font-size: 0.75rem;
-        line-height: $whatido-use - 0.5rem;
+        line-height: $skill-pill-height - 0.5rem;
       }
 
       i {
@@ -592,7 +593,7 @@ $whatido-use: 4rem;
     }
   } //768
 
-  @include maxw(480px) {
+  @include media-max-width(480px) {
     .list {
       margin: {
         right: -5px;
@@ -610,10 +611,10 @@ $whatido-use: 4rem;
 
     .item {
       min-width: calc(33.333333% - 10px);
-      height: $whatido-use - 1rem;
+      height: $skill-pill-height - 1rem;
 
       > span {
-        line-height: $whatido-use - 1rem;
+        line-height: $skill-pill-height - 1rem;
       }
 
       i {
@@ -633,12 +634,12 @@ $whatido-use: 4rem;
     }
   } //480
 
-  @include maxw(360px) {
+  @include media-max-width(360px) {
     .item {
-      height: $whatido-use - 1.5rem;
+      height: $skill-pill-height - 1.5rem;
 
       > span {
-        line-height: $whatido-use - 1.5rem;
+        line-height: $skill-pill-height - 1.5rem;
       }
     }
   } //360
@@ -663,11 +664,11 @@ about
   }
 
   .about-ttl {
-    @include fwsh(800, 6.5rem, 1);
+    @include font-weight-size-and-line-height(800, 6.5rem, 1);
     text-transform: uppercase;
 
     i {
-      @include pst($rel, $t: 10px);
+      @include position-element(relative, $top: 10px);
       margin: {
         right: -0.5rem;
         left: -0.5rem;
@@ -677,30 +678,30 @@ about
 
   .about-cover figcaption,
   .images span {
-    @include pst($abs, $l: -65px, $z: 10);
+    @include position-element(absolute, $left: -65px, $z-index: 10);
     padding: {
       right: 1.5rem;
       left: 1.5rem;
     }
     height: 25px;
-    @include fwshc(300, 12px, 25px, #fff);
+    @include font-weight-size-line-height-and-color(300, 12px, 25px, #fff);
     letter-spacing: 0.1rem;
-    @include bgc(#000);
+    @include background-color(#000);
   }
 
   .about-cover {
-    position: $rel;
+    position: relative;
     max-width: 560px;
 
     &::after {
       content: "";
-      @include pst($abs, $t: 0, $l: 0, $z: 5);
-      @include full;
-      @include bgc(rgba(0, 0, 0, 0.15));
+      @include position-element(absolute, $top: 0, $left: 0, $z-index: 5);
+      @include fill-container;
+      @include background-color(rgb(0 0 0 / 0.15));
     }
 
     img {
-      @include full;
+      @include fill-container;
       object-fit: cover;
       display: block;
     }
@@ -722,7 +723,7 @@ about
       margin: {
         top: -6.5rem;
       }
-      @include fix-after;
+      @include clearfix;
 
       > div {
         float: right;
@@ -738,14 +739,14 @@ about
     margin: {
       bottom: 1.25rem;
     }
-    font-family: $shri;
-    @include fshc(1.25rem, 1.15, $cr);
+    font-family: $font-family-shrikhand;
+    @include font-size-line-height-and-color(1.25rem, 1.15, $color-text);
     display: block;
   }
 
   .content {
-    @include fwsh(300, 0.85rem, 1.85);
-    @include spc(-0.06rem, 0.15rem);
+    @include font-weight-size-and-line-height(300, 0.85rem, 1.85);
+    @include letter-and-word-spacing(-0.06rem, 0.15rem);
     //text-align: justify;
     word-break: keep-all;
 
@@ -764,7 +765,7 @@ about
   }
 
   .images {
-    position: $rel;
+    position: relative;
     margin: {
       top: 1.5rem;
     }
@@ -782,7 +783,7 @@ about
   }
 
   //break
-  @include maxw(1680px) {
+  @include media-max-width(1680px) {
     .about-ttl {
       font-size: 5.5rem;
     }
@@ -792,7 +793,7 @@ about
     }
   } //1680
 
-  @include maxw(1480px) {
+  @include media-max-width(1480px) {
     .about-ttl {
       font-size: 4.75rem;
 
@@ -806,7 +807,7 @@ about
     }
   } //1480
 
-  @include maxw(1280px) {
+  @include media-max-width(1280px) {
     .about-ttl {
       font-size: 4.5rem;
 
@@ -820,7 +821,7 @@ about
     }
   } //1280
 
-  @include maxw(1180px) {
+  @include media-max-width(1180px) {
     .about-ttl {
       font-size: 4rem;
 
@@ -843,7 +844,7 @@ about
     }
   } //1180
 
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     .about-ttl {
       font-size: 6vw;
 
@@ -864,7 +865,7 @@ about
     }
   } //1080
 
-  @include maxw(960px) {
+  @include media-max-width(960px) {
     .list-item {
       > div {
         max-width: 32.5vw;
@@ -872,7 +873,7 @@ about
     }
   } //960
 
-  @include maxw(768px) {
+  @include media-max-width(768px) {
     .about-ttl {
       i {
         margin: {
@@ -891,7 +892,7 @@ about
         left: 1.25rem;
       }
       height: 20px;
-      @include fsh(10px, 20px);
+      @include font-size-and-line-height(10px, 20px);
     }
 
     .about-cover {
@@ -923,7 +924,7 @@ about
     }
   } //768
 
-  @include maxw(640px) {
+  @include media-max-width(640px) {
     .list {
       margin: {
         top: -11vw;
@@ -932,7 +933,7 @@ about
 
     .list-item {
       margin: {
-        top: 2.5rem $imp;
+        top: 2.5rem !important;
       }
 
       &:nth-child(even) {
@@ -953,7 +954,7 @@ about
     }
   } //640
 
-  @include maxw(480px) {
+  @include media-max-width(480px) {
     .about-cover {
       figcaption {
         bottom: 1.5rem;
@@ -965,7 +966,7 @@ about
     }
   } //480
 
-  @include maxw(360px) {
+  @include media-max-width(360px) {
     .about-ttl,
     .about-cover,
     .list-item > div {
@@ -1026,11 +1027,11 @@ contact
 */
 .contact {
   margin: {
-    top: $contents-space + 50;
+    top: $section-spacing + 50;
   }
   padding: {
-    top: $contents-space;
-    bottom: $contents-space;
+    top: $section-spacing;
+    bottom: $section-spacing;
   }
 
   .info {
@@ -1055,8 +1056,8 @@ contact
         }
         height: 80px;
         line-height: 1.25;
-        @include tc-ctrl;
-        @include bgc(#fff);
+        @include table-cell-align;
+        @include background-color(#fff);
         border: 1px solid #ccc;
         border-radius: 6px;
       }
@@ -1064,26 +1065,26 @@ contact
   }
 
   .lab {
-    @include fwsh(600, 12px, 1);
+    @include font-weight-size-and-line-height(600, 12px, 1);
     text-transform: uppercase;
   }
 
   .content {
-    @include fwsh(300, 0.75rem, 1);
+    @include font-weight-size-and-line-height(300, 0.75rem, 1);
   }
 
   .ps {
     margin: {
       top: 5rem;
     }
-    @include fwsc(300, 1.8rem, lighten($cr, 5%));
-    @include spc(-0.15rem, 0.15rem);
+    @include font-weight-size-and-color(300, 1.8rem, color.adjust($color-text, $lightness: 5%));
+    @include letter-and-word-spacing(-0.15rem, 0.15rem);
     white-space: nowrap;
 
     p {
       &::before,
       &::after {
-        @include ib-ctrl;
+        @include inline-block-align;
       }
 
       &::before {
@@ -1096,7 +1097,7 @@ contact
 
       &::after {
         content: "\275E";
-        @include pst($rel, $t: -5px);
+        @include position-element(relative, $top: -5px);
         margin: {
           left: 0.25rem;
         }
@@ -1105,7 +1106,7 @@ contact
   }
 
   //break
-  @include maxw(1480px) {
+  @include media-max-width(1480px) {
     .info {
       li {
         width: 27%;
@@ -1137,7 +1138,7 @@ contact
     }
   } //1480
 
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     .info {
       width: 310px;
 
@@ -1178,14 +1179,14 @@ contact
     }
   } //1080
 
-  @include maxw(768px) {
+  @include media-max-width(768px) {
     padding: {
       top: 2.5rem;
       bottom: 2.5rem;
     }
   } //768
 
-  @include maxw(480px) {
+  @include media-max-width(480px) {
     padding: {
       top: 2rem;
       bottom: 2rem;
@@ -1233,7 +1234,7 @@ contact
     }
   } //480
 
-  @include maxw(360px) {
+  @include media-max-width(360px) {
     .info {
       width: 200px;
       letter-spacing: 0;

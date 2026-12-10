@@ -1,1 +1,659 @@
-#main{margin-top:250px;width:100%;min-height:580px;overflow-x:hidden}@media screen and (max-width: 960px){#main{margin-top:150px}}.introduction .txt-item h4,.introduction .history-container h4,.introduction .img-item figcaption,.blog .contents-ttl,.introduction .img-item p{font-family:"Barlow","GmarketSans",sans-serif}.introduction .contents-ttl{font-size:1.25rem;font-weight:300;text-align:center}.introduction .txt-item,.introduction .history-container{margin-right:auto;margin-left:auto;width:50%}.introduction .txt-item h4,.introduction .history-container h4{margin-bottom:1.25rem;font-size:1.5rem;font-weight:500;text-transform:uppercase}.introduction .txt-item h4::before,.introduction .history-container h4::before{content:"";margin-right:.75rem;margin-left:-40px;width:25px;height:3px;display:inline-block;vertical-align:middle;background-color:#46bfb3}.introduction .txt-item,.introduction .history-container{margin-top:5rem}.introduction .img-item{margin-top:12.5rem;width:100%;height:450px;text-align:center;display:table;background-color:#454545}.introduction .img-item img{margin-top:-7.5rem}.introduction .img-item figcaption{margin-top:1.75rem;font-size:2.25rem;color:#fff;font-weight:600;line-height:1.25;letter-spacing:-.15rem;word-spacing:.15rem}.introduction .img-item figcaption span::before,.introduction .img-item figcaption span::after{margin-right:.5rem;margin-left:.5rem}.introduction .img-item figcaption span::before{content:"\275B"}.introduction .img-item figcaption span::after{content:"\275C"}.introduction .history{display:flex}.introduction .history li{margin-right:-1px;margin-bottom:-1px;padding:1.5rem;width:33.333333%;border:1px solid #e8e8e8}.introduction .history h5{margin-bottom:.75rem;font-size:1.25rem}.introduction .history figure{margin-bottom:1.5rem}.introduction .history figure img{max-width:100%}.introduction .history p{font-size:.9rem;word-break:break-all}@media screen and (max-width: 960px){.introduction .txt-item,.introduction .history-container{width:75%}}@media screen and (max-width: 768px){.introduction .txt-item,.introduction .history-container{width:85%}.introduction .txt-item h4::before,.introduction .history-container h4::before{margin-left:-35px}.introduction .img-item{height:50vw}.introduction .img-item img{margin-top:-17.5vw;max-width:27.5vw}.introduction .img-item figcaption{margin-top:7.5vw}}@media screen and (max-width: 640px){.introduction .img-item figcaption{font-size:1.5rem;letter-spacing:-.04rem}.introduction .img-item figcaption span::before,.introduction .img-item figcaption span::after{margin-right:.25rem;margin-left:.25rem}.introduction .history{flex-flow:row wrap}.introduction .history li{padding:1.25rem .75rem;width:50%}}.blog .contents-head{margin-bottom:2.5rem;display:flex}.blog .contents-ttl,.blog .category{flex:1}.blog .contents-ttl{font-size:2rem;color:#3a6e68;font-weight:300;line-height:1}.blog .contents-ttl span{display:inline-block;vertical-align:middle}.blog .contents-ttl span::before{content:"";margin-right:.75rem;width:25px;height:3px;display:inline-block;vertical-align:middle;background-color:#46bfb3}.blog .category{text-align:right;font-size:0}.blog .category li{margin-left:-1px;padding-right:.75rem;padding-left:.75rem;min-width:70px;font-size:.9rem;color:#959595;line-height:45px;letter-spacing:-.04rem;text-align:center;display:inline-block;vertical-align:middle;cursor:pointer;border:1px solid #e8e8e8}.blog .category li:hover,.blog .category li.on{color:#fff;background-color:#3a6e68}.blog .atc-view{margin-right:auto;margin-left:auto;width:1200px}@media screen and (max-width: 1280px){.blog .atc-view{padding-right:50px;padding-left:50px;width:100%}}@media screen and (max-width: 1080px){.blog .category li{min-width:80px;line-height:40px}.blog .atc-view{padding-right:35px;padding-left:35px}}@media screen and (max-width: 768px){.blog .contents-head{flex-flow:row wrap}.blog .contents-ttl,.blog .category{width:100% !important;flex:auto}.blog .category{margin-top:1.25rem;border-top:1px solid #e8e8e8}.blog .category li{margin-top:-1px}}@media screen and (max-width: 640px){.blog .atc-view{padding-right:25px;padding-left:25px}}@media screen and (max-width: 480px){.blog .atc-view{padding-right:15px;padding-left:15px}}.privacy .ic,.terms .ic,.email-collect .ic{margin-bottom:1.5rem}.privacy .ic i,.terms .ic i,.email-collect .ic i{font-size:2.5rem}.privacy #contents,.terms #contents,.email-collect #contents{margin-right:auto;margin-left:auto;width:1000px;font-weight:300}.privacy h3,.terms h3,.email-collect h3{font-size:1.25rem}.privacy h3 span,.terms h3 span,.email-collect h3 span{position:relative;display:inline-block}.privacy h3 span::after,.terms h3 span::after,.email-collect h3 span::after{content:"";position:absolute;bottom:-5px;left:0;width:100%;height:3px;background-color:#454545}.privacy a span::after,.terms a span::after,.email-collect a span::after{content:"\e980";position:relative;top:1px;margin-left:3px;font-family:xeicon !important;font-size:.7rem}.privacy .top-contents,.terms .top-contents,.email-collect .top-contents{margin-top:1.75rem}.privacy .top-contents p,.terms .top-contents p,.email-collect .top-contents p{font-size:.8rem;line-height:1.75}.privacy .top-contents p:nth-of-type(1) ~ p,.terms .top-contents p:nth-of-type(1) ~ p,.email-collect .top-contents p:nth-of-type(1) ~ p{margin-top:1.75rem}.privacy .rules-date,.terms .rules-date,.email-collect .rules-date{padding:1rem 1.5rem;font-size:.7rem;color:#555;line-height:1.65;text-align:right;background-color:#f7f8f9}.privacy dl,.terms dl,.email-collect dl{margin-top:3rem;border-top:2px solid dimgray}.privacy .accordion-title,.privacy .accordion-content,.terms .accordion-title,.terms .accordion-content,.email-collect .accordion-title,.email-collect .accordion-content{padding-right:1.75rem;padding-left:1.75rem}.privacy .accordion-title,.terms .accordion-title,.email-collect .accordion-title{width:100%;height:60px;display:table;cursor:pointer;border-bottom:1px solid #e8e8e8}.privacy .accordion-title::after,.terms .accordion-title::after,.email-collect .accordion-title::after{width:10%;font-family:xeicon !important;font-size:.65rem;text-align:right;display:table-cell;vertical-align:middle;-moz-transition:all .3s ease;-o-transition:all .3s ease;-webkit-transition:all .3s ease;transition:all .3s ease}.privacy .accordion-title span,.terms .accordion-title span,.email-collect .accordion-title span{padding-left:1.25rem;width:90%;font-size:.8rem;text-indent:-22px;line-height:1.45;display:table-cell;vertical-align:middle}.privacy .accordion-title:not(.active)::after,.terms .accordion-title:not(.active)::after,.email-collect .accordion-title:not(.active)::after{content:"\e936"}.privacy .accordion-title.active,.terms .accordion-title.active,.email-collect .accordion-title.active{color:#46bfb3}.privacy .accordion-title.active::after,.terms .accordion-title.active::after,.email-collect .accordion-title.active::after{content:"\e930"}.privacy .accordion-content,.terms .accordion-content,.email-collect .accordion-content{border-bottom:1px solid #e8e8e8}.privacy .accordion-content:after,.terms .accordion-content:after,.email-collect .accordion-content:after{content:"";clear:both;display:block}.privacy .content,.terms .content,.email-collect .content{padding-top:2.25rem;padding-bottom:2.25rem;font-size:.7rem;font-weight:300;line-height:1.65}.privacy .main,.terms .main,.email-collect .main{font-weight:500}.privacy .main ~ .main,.privacy .main ~ p.sub,.privacy .main ~ [class*=list],.terms .main ~ .main,.terms .main ~ p.sub,.terms .main ~ [class*=list],.email-collect .main ~ .main,.email-collect .main ~ p.sub,.email-collect .main ~ [class*=list]{margin-top:1rem}.privacy .sub,.terms .sub,.email-collect .sub{font-weight:400}.privacy .sub ~ [class*=list],.terms .sub ~ [class*=list],.email-collect .sub ~ [class*=list]{padding-left:.8rem}.privacy [class*="-list"]>li:nth-of-type(1) ~ li,.terms [class*="-list"]>li:nth-of-type(1) ~ li,.email-collect [class*="-list"]>li:nth-of-type(1) ~ li{margin-top:1rem}.privacy .add-indent,.terms .add-indent,.email-collect .add-indent{padding-left:.8rem}.privacy .add-indent>li,.terms .add-indent>li,.email-collect .add-indent>li{text-indent:-0.8rem}.privacy .dash-list,.terms .dash-list,.email-collect .dash-list{padding-left:.5rem}.privacy .dash-list>li,.terms .dash-list>li,.email-collect .dash-list>li{text-indent:-10px}.privacy .dash-list>li:nth-of-type(1) ~ li,.terms .dash-list>li:nth-of-type(1) ~ li,.email-collect .dash-list>li:nth-of-type(1) ~ li{margin-top:.25rem}.privacy .dash-list>li::before,.terms .dash-list>li::before,.email-collect .dash-list>li::before{content:"";margin-right:.25rem;width:5px;height:1px;display:inline-block;vertical-align:middle;background-color:#c5c5c5}.privacy .dash-list.main:nth-of-type(1) ~ li,.terms .dash-list.main:nth-of-type(1) ~ li,.email-collect .dash-list.main:nth-of-type(1) ~ li{margin-top:1rem}.privacy p.main:nth-of-type(1) ~ p.main,.terms p.main:nth-of-type(1) ~ p.main,.email-collect p.main:nth-of-type(1) ~ p.main{margin-top:1.5rem}.privacy p.sub,.terms p.sub,.email-collect p.sub{font-weight:400}.privacy p.sub ~ .sub,.terms p.sub ~ .sub,.email-collect p.sub ~ .sub{margin-top:.4rem;color:#555}.privacy .rule-contents,.terms .rule-contents,.email-collect .rule-contents{margin-top:.75rem}.privacy .btn-item,.terms .btn-item,.email-collect .btn-item{margin-top:2.5rem;text-align:center}.privacy .btn-item p,.terms .btn-item p,.email-collect .btn-item p{margin-bottom:2.5rem;line-height:1.65}.privacy .btn-item a,.terms .btn-item a,.email-collect .btn-item a{padding-right:1.25rem;padding-left:1.25rem;width:150px;height:50px;line-height:50px;display:inline-block;border:1px solid #b5b5b5}@media screen and (max-width: 1080px){.privacy #contents,.terms #contents,.email-collect #contents{padding-right:35px;padding-left:35px;width:100%}.privacy .top-contents p,.terms .top-contents p,.email-collect .top-contents p{font-size:.75rem}}@media screen and (max-width: 768px){.privacy #contents,.terms #contents,.email-collect #contents{padding-right:25px;padding-left:25px}.privacy h3,.terms h3,.email-collect h3{font-size:1rem}.privacy .top-contents p,.terms .top-contents p,.email-collect .top-contents p{font-size:14px}.privacy .top-contents p:nth-of-type(1) ~ p,.terms .top-contents p:nth-of-type(1) ~ p,.email-collect .top-contents p:nth-of-type(1) ~ p{margin-top:1rem}.privacy dl,.terms dl,.email-collect dl{margin-top:2.5rem}.privacy .rules-date,.terms .rules-date,.email-collect .rules-date{font-size:13px}.privacy .accordion-title,.privacy .accordion-content,.terms .accordion-title,.terms .accordion-content,.email-collect .accordion-title,.email-collect .accordion-content{padding-right:1.25rem;padding-left:1.25rem}.privacy .accordion-title,.terms .accordion-title,.email-collect .accordion-title{height:55px}.privacy .accordion-title span,.terms .accordion-title span,.email-collect .accordion-title span{font-size:14px}.privacy .content,.terms .content,.email-collect .content{font-size:12px}.privacy .content ul,.terms .content ul,.email-collect .content ul{margin-top:.75rem;margin-bottom:.75rem}.privacy .btn-item p,.terms .btn-item p,.email-collect .btn-item p{margin-bottom:1.25rem}.privacy .accordion-title span,.terms .accordion-title span,.email-collect .accordion-title span{font-size:13px}}@media screen and (max-width: 480px){.privacy #contents,.terms #contents,.email-collect #contents{padding-right:15px;padding-left:15px}.privacy .accordion-title,.privacy .accordion-content,.terms .accordion-title,.terms .accordion-content,.email-collect .accordion-title,.email-collect .accordion-content{padding-right:.5rem;padding-left:.5rem}}
+@charset "UTF-8";
+/*by. threeBLAB*/
+#main {
+  margin-top: 250px;
+  width: 100%;
+  min-height: 580px;
+  overflow-x: hidden;
+}
+@media screen and (max-width: 960px) {
+  #main {
+    margin-top: 150px;
+  }
+}
+
+/*
+===================
+===================
+type
+===================
+===================
+*/
+.introduction .txt-item h4,
+.introduction .history-container h4,
+.introduction .img-item figcaption,
+.blog .contents-ttl,
+.introduction .img-item p {
+  font-family: "Barlow", "GmarketSans", sans-serif;
+}
+
+/*
+===================
+===================
+introduction
+===================
+===================
+*/
+.introduction .contents-ttl {
+  font-size: 1.25rem;
+  font-weight: 300;
+  text-align: center;
+}
+.introduction .txt-item,
+.introduction .history-container {
+  margin-right: auto;
+  margin-left: auto;
+  width: 50%;
+}
+.introduction .txt-item h4,
+.introduction .history-container h4 {
+  margin-bottom: 1.25rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.introduction .txt-item h4::before,
+.introduction .history-container h4::before {
+  content: "";
+  margin-right: 0.75rem;
+  margin-left: -40px;
+  width: 25px;
+  height: 3px;
+  display: inline-block;
+  vertical-align: middle;
+  background-color: #46bfb3;
+}
+.introduction .txt-item,
+.introduction .history-container {
+  margin-top: 5rem;
+}
+.introduction .img-item {
+  margin-top: 12.5rem;
+  width: 100%;
+  height: 450px;
+  text-align: center;
+  display: table;
+  background-color: #454545;
+}
+.introduction .img-item img {
+  margin-top: -7.5rem;
+}
+.introduction .img-item figcaption {
+  margin-top: 1.75rem;
+  font-size: 2.25rem;
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.15rem;
+  word-spacing: 0.15rem;
+}
+.introduction .img-item figcaption span::before, .introduction .img-item figcaption span::after {
+  margin-right: 0.5rem;
+  margin-left: 0.5rem;
+}
+.introduction .img-item figcaption span::before {
+  content: "❛";
+}
+.introduction .img-item figcaption span::after {
+  content: "❜";
+}
+.introduction .history {
+  display: flex;
+}
+.introduction .history li {
+  margin-right: -1px;
+  margin-bottom: -1px;
+  padding: 1.5rem;
+  width: 33.333333%;
+  border: 1px solid #e8e8e8;
+}
+.introduction .history h5 {
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+}
+.introduction .history figure {
+  margin-bottom: 1.5rem;
+}
+.introduction .history figure img {
+  max-width: 100%;
+}
+.introduction .history p {
+  font-size: 0.9rem;
+  word-break: break-all;
+}
+@media screen and (max-width: 960px) {
+  .introduction .txt-item,
+  .introduction .history-container {
+    width: 75%;
+  }
+}
+@media screen and (max-width: 768px) {
+  .introduction .txt-item,
+  .introduction .history-container {
+    width: 85%;
+  }
+  .introduction .txt-item h4::before,
+  .introduction .history-container h4::before {
+    margin-left: -35px;
+  }
+  .introduction .img-item {
+    height: 50vw;
+  }
+  .introduction .img-item img {
+    margin-top: -17.5vw;
+    max-width: 27.5vw;
+  }
+  .introduction .img-item figcaption {
+    margin-top: 7.5vw;
+  }
+}
+@media screen and (max-width: 640px) {
+  .introduction .img-item figcaption {
+    font-size: 1.5rem;
+    letter-spacing: -0.04rem;
+  }
+  .introduction .img-item figcaption span::before, .introduction .img-item figcaption span::after {
+    margin-right: 0.25rem;
+    margin-left: 0.25rem;
+  }
+  .introduction .history {
+    flex-flow: row wrap;
+  }
+  .introduction .history li {
+    padding: 1.25rem 0.75rem;
+    width: 50%;
+  }
+}
+
+/*
+===================
+===================
+blog
+===================
+===================
+*/
+.blog .contents-head {
+  margin-bottom: 2.5rem;
+  display: flex;
+}
+.blog .contents-ttl,
+.blog .category {
+  flex: 1;
+}
+.blog .contents-ttl {
+  font-size: 2rem;
+  color: #3a6e68;
+  font-weight: 300;
+  line-height: 1;
+}
+.blog .contents-ttl span {
+  display: inline-block;
+  vertical-align: middle;
+}
+.blog .contents-ttl span::before {
+  content: "";
+  margin-right: 0.75rem;
+  width: 25px;
+  height: 3px;
+  display: inline-block;
+  vertical-align: middle;
+  background-color: #46bfb3;
+}
+.blog .category {
+  text-align: right;
+  font-size: 0;
+}
+.blog .category li {
+  margin-left: -1px;
+  padding-right: 0.75rem;
+  padding-left: 0.75rem;
+  min-width: 70px;
+  font-size: 0.9rem;
+  color: rgb(148.75, 148.75, 148.75);
+  line-height: 45px;
+  letter-spacing: -0.04rem;
+  text-align: center;
+  display: inline-block;
+  vertical-align: middle;
+  cursor: pointer;
+  border: 1px solid #e8e8e8;
+}
+.blog .category li:hover, .blog .category li.on {
+  color: #fff;
+  background-color: #3a6e68;
+}
+.blog .atc-view {
+  margin-right: auto;
+  margin-left: auto;
+  width: 1200px;
+}
+@media screen and (max-width: 1280px) {
+  .blog .atc-view {
+    padding-right: 50px;
+    padding-left: 50px;
+    width: 100%;
+  }
+}
+@media screen and (max-width: 1080px) {
+  .blog .category li {
+    min-width: 80px;
+    line-height: 40px;
+  }
+  .blog .atc-view {
+    padding-right: 35px;
+    padding-left: 35px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .blog .contents-head {
+    flex-flow: row wrap;
+  }
+  .blog .contents-ttl,
+  .blog .category {
+    width: 100% !important;
+    flex: auto;
+  }
+  .blog .category {
+    margin-top: 1.25rem;
+    border-top: 1px solid #e8e8e8;
+  }
+  .blog .category li {
+    margin-top: -1px;
+  }
+}
+@media screen and (max-width: 640px) {
+  .blog .atc-view {
+    padding-right: 25px;
+    padding-left: 25px;
+  }
+}
+@media screen and (max-width: 480px) {
+  .blog .atc-view {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+}
+
+/*
+===================
+===================
+Privacy, terms, email-collect
+===================
+===================
+*/
+.privacy .ic,
+.terms .ic,
+.email-collect .ic {
+  margin-bottom: 1.5rem;
+}
+.privacy .ic i,
+.terms .ic i,
+.email-collect .ic i {
+  font-size: 2.5rem;
+}
+.privacy #contents,
+.terms #contents,
+.email-collect #contents {
+  margin-right: auto;
+  margin-left: auto;
+  width: 1000px;
+  font-weight: 300;
+}
+.privacy h3,
+.terms h3,
+.email-collect h3 {
+  font-size: 1.25rem;
+}
+.privacy h3 span,
+.terms h3 span,
+.email-collect h3 span {
+  position: relative;
+  display: inline-block;
+}
+.privacy h3 span::after,
+.terms h3 span::after,
+.email-collect h3 span::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #454545;
+}
+.privacy a span::after,
+.terms a span::after,
+.email-collect a span::after {
+  content: "\e980";
+  position: relative;
+  top: 1px;
+  margin-left: 3px;
+  font-family: xeicon !important;
+  font-size: 0.7rem;
+}
+.privacy .top-contents,
+.terms .top-contents,
+.email-collect .top-contents {
+  margin-top: 1.75rem;
+}
+.privacy .top-contents p,
+.terms .top-contents p,
+.email-collect .top-contents p {
+  font-size: 0.8rem;
+  line-height: 1.75;
+}
+.privacy .top-contents p:nth-of-type(1) ~ p,
+.terms .top-contents p:nth-of-type(1) ~ p,
+.email-collect .top-contents p:nth-of-type(1) ~ p {
+  margin-top: 1.75rem;
+}
+.privacy .rules-date,
+.terms .rules-date,
+.email-collect .rules-date {
+  padding: 1rem 1.5rem;
+  font-size: 0.7rem;
+  color: #555;
+  line-height: 1.65;
+  text-align: right;
+  background-color: #f7f8f9;
+}
+.privacy dl,
+.terms dl,
+.email-collect dl {
+  margin-top: 3rem;
+  border-top: 2px solid rgb(104.5, 104.5, 104.5);
+}
+.privacy .accordion-title,
+.privacy .accordion-content,
+.terms .accordion-title,
+.terms .accordion-content,
+.email-collect .accordion-title,
+.email-collect .accordion-content {
+  padding-right: 1.75rem;
+  padding-left: 1.75rem;
+}
+.privacy .accordion-title,
+.terms .accordion-title,
+.email-collect .accordion-title {
+  width: 100%;
+  height: 60px;
+  display: table;
+  cursor: pointer;
+  border-bottom: 1px solid #e8e8e8;
+}
+.privacy .accordion-title::after,
+.terms .accordion-title::after,
+.email-collect .accordion-title::after {
+  width: 10%;
+  font-family: xeicon !important;
+  font-size: 0.65rem;
+  text-align: right;
+  display: table-cell;
+  vertical-align: middle;
+  transition: all 0.3s ease;
+}
+.privacy .accordion-title span,
+.terms .accordion-title span,
+.email-collect .accordion-title span {
+  padding-left: 1.25rem;
+  width: 90%;
+  font-size: 0.8rem;
+  text-indent: -22px;
+  line-height: 1.45;
+  display: table-cell;
+  vertical-align: middle;
+}
+.privacy .accordion-title:not(.active)::after,
+.terms .accordion-title:not(.active)::after,
+.email-collect .accordion-title:not(.active)::after {
+  content: "\e936";
+}
+.privacy .accordion-title.active,
+.terms .accordion-title.active,
+.email-collect .accordion-title.active {
+  color: #46bfb3;
+}
+.privacy .accordion-title.active::after,
+.terms .accordion-title.active::after,
+.email-collect .accordion-title.active::after {
+  content: "\e930";
+}
+.privacy .accordion-content,
+.terms .accordion-content,
+.email-collect .accordion-content {
+  border-bottom: 1px solid #e8e8e8;
+}
+.privacy .accordion-content:after,
+.terms .accordion-content:after,
+.email-collect .accordion-content:after {
+  content: "";
+  clear: both;
+  display: block;
+}
+.privacy .content,
+.terms .content,
+.email-collect .content {
+  padding-top: 2.25rem;
+  padding-bottom: 2.25rem;
+  font-size: 0.7rem;
+  font-weight: 300;
+  line-height: 1.65;
+}
+.privacy .main,
+.terms .main,
+.email-collect .main {
+  font-weight: 500;
+}
+.privacy .main ~ .main, .privacy .main ~ p.sub, .privacy .main ~ [class*=list],
+.terms .main ~ .main,
+.terms .main ~ p.sub,
+.terms .main ~ [class*=list],
+.email-collect .main ~ .main,
+.email-collect .main ~ p.sub,
+.email-collect .main ~ [class*=list] {
+  margin-top: 1rem;
+}
+.privacy .sub,
+.terms .sub,
+.email-collect .sub {
+  font-weight: 400;
+}
+.privacy .sub ~ [class*=list],
+.terms .sub ~ [class*=list],
+.email-collect .sub ~ [class*=list] {
+  padding-left: 0.8rem;
+}
+.privacy [class*=-list] > li:nth-of-type(1) ~ li,
+.terms [class*=-list] > li:nth-of-type(1) ~ li,
+.email-collect [class*=-list] > li:nth-of-type(1) ~ li {
+  margin-top: 1rem;
+}
+.privacy .add-indent,
+.terms .add-indent,
+.email-collect .add-indent {
+  padding-left: 0.8rem;
+}
+.privacy .add-indent > li,
+.terms .add-indent > li,
+.email-collect .add-indent > li {
+  text-indent: -0.8rem;
+}
+.privacy .dash-list,
+.terms .dash-list,
+.email-collect .dash-list {
+  padding-left: 0.5rem;
+}
+.privacy .dash-list > li,
+.terms .dash-list > li,
+.email-collect .dash-list > li {
+  text-indent: -10px;
+}
+.privacy .dash-list > li:nth-of-type(1) ~ li,
+.terms .dash-list > li:nth-of-type(1) ~ li,
+.email-collect .dash-list > li:nth-of-type(1) ~ li {
+  margin-top: 0.25rem;
+}
+.privacy .dash-list > li::before,
+.terms .dash-list > li::before,
+.email-collect .dash-list > li::before {
+  content: "";
+  margin-right: 0.25rem;
+  width: 5px;
+  height: 1px;
+  display: inline-block;
+  vertical-align: middle;
+  background-color: rgb(196.5, 196.5, 196.5);
+}
+.privacy .dash-list.main:nth-of-type(1) ~ li,
+.terms .dash-list.main:nth-of-type(1) ~ li,
+.email-collect .dash-list.main:nth-of-type(1) ~ li {
+  margin-top: 1rem;
+}
+.privacy p.main:nth-of-type(1) ~ p.main,
+.terms p.main:nth-of-type(1) ~ p.main,
+.email-collect p.main:nth-of-type(1) ~ p.main {
+  margin-top: 1.5rem;
+}
+.privacy p.sub,
+.terms p.sub,
+.email-collect p.sub {
+  font-weight: 400;
+}
+.privacy p.sub ~ .sub,
+.terms p.sub ~ .sub,
+.email-collect p.sub ~ .sub {
+  margin-top: 0.4rem;
+  color: #555;
+}
+.privacy .rule-contents,
+.terms .rule-contents,
+.email-collect .rule-contents {
+  margin-top: 0.75rem;
+}
+.privacy .btn-item,
+.terms .btn-item,
+.email-collect .btn-item {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+.privacy .btn-item p,
+.terms .btn-item p,
+.email-collect .btn-item p {
+  margin-bottom: 2.5rem;
+  line-height: 1.65;
+}
+.privacy .btn-item a,
+.terms .btn-item a,
+.email-collect .btn-item a {
+  padding-right: 1.25rem;
+  padding-left: 1.25rem;
+  width: 150px;
+  height: 50px;
+  line-height: 50px;
+  display: inline-block;
+  border: 1px solid #b5b5b5;
+}
+@media screen and (max-width: 1080px) {
+  .privacy #contents,
+  .terms #contents,
+  .email-collect #contents {
+    padding-right: 35px;
+    padding-left: 35px;
+    width: 100%;
+  }
+  .privacy .top-contents p,
+  .terms .top-contents p,
+  .email-collect .top-contents p {
+    font-size: 0.75rem;
+  }
+}
+@media screen and (max-width: 768px) {
+  .privacy #contents,
+  .terms #contents,
+  .email-collect #contents {
+    padding-right: 25px;
+    padding-left: 25px;
+  }
+  .privacy h3,
+  .terms h3,
+  .email-collect h3 {
+    font-size: 1rem;
+  }
+  .privacy .top-contents p,
+  .terms .top-contents p,
+  .email-collect .top-contents p {
+    font-size: 14px;
+  }
+  .privacy .top-contents p:nth-of-type(1) ~ p,
+  .terms .top-contents p:nth-of-type(1) ~ p,
+  .email-collect .top-contents p:nth-of-type(1) ~ p {
+    margin-top: 1rem;
+  }
+  .privacy dl,
+  .terms dl,
+  .email-collect dl {
+    margin-top: 2.5rem;
+  }
+  .privacy .rules-date,
+  .terms .rules-date,
+  .email-collect .rules-date {
+    font-size: 13px;
+  }
+  .privacy .accordion-title,
+  .privacy .accordion-content,
+  .terms .accordion-title,
+  .terms .accordion-content,
+  .email-collect .accordion-title,
+  .email-collect .accordion-content {
+    padding-right: 1.25rem;
+    padding-left: 1.25rem;
+  }
+  .privacy .accordion-title,
+  .terms .accordion-title,
+  .email-collect .accordion-title {
+    height: 55px;
+  }
+  .privacy .accordion-title span,
+  .terms .accordion-title span,
+  .email-collect .accordion-title span {
+    font-size: 14px;
+  }
+  .privacy .content,
+  .terms .content,
+  .email-collect .content {
+    font-size: 12px;
+  }
+  .privacy .content ul,
+  .terms .content ul,
+  .email-collect .content ul {
+    margin-top: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+  .privacy .btn-item p,
+  .terms .btn-item p,
+  .email-collect .btn-item p {
+    margin-bottom: 1.25rem;
+  }
+  .privacy .accordion-title span,
+  .terms .accordion-title span,
+  .email-collect .accordion-title span {
+    font-size: 13px;
+  }
+}
+@media screen and (max-width: 480px) {
+  .privacy #contents,
+  .terms #contents,
+  .email-collect #contents {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+  .privacy .accordion-title,
+  .privacy .accordion-content,
+  .terms .accordion-title,
+  .terms .accordion-content,
+  .email-collect .accordion-title,
+  .email-collect .accordion-content {
+    padding-right: 0.5rem;
+    padding-left: 0.5rem;
+  }
+}

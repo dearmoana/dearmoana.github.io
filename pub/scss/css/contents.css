@@ -1,1 +1,72 @@
-.SCSS{background-color:#222}.SCSS h1{margin:2.5rem auto;color:#fff;text-align:center}.SCSS h1 strong{font-size:.85rem;font-weight:400}.SCSS h1 span{font-size:.65rem;display:block}.SCSS h2{margin-bottom:1.5rem}.SCSS main{margin:2.5rem auto;padding-right:2.5rem;padding-left:2.5rem;max-width:1400px}.SCSS main:after{content:"";clear:both;display:block}.SCSS code{font-size:.7rem; word-break: break-all;}.SCSS .item{padding:2.5rem;width:48.5%;line-height:1.15;letter-spacing:.025rem;float:left;background-color:#fff}.SCSS .item:nth-of-type(1) ~ .item{margin-left:3%}@media screen and (max-width: 960px){.SCSS code{white-space:pre-wrap}.SCSS .item{padding:4.5rem;width:100%;float:none}.SCSS .item:nth-of-type(1) ~ .item{margin-top:3rem;margin-left:auto}}@media screen and (max-width: 480px){.SCSS main{padding-right:.75rem;padding-left:.75rem}.SCSS .item{padding:2.5rem}}
+/*by. threeBLAB*/
+/*PUBLISHING PAGE*/
+.SCSS {
+  background-color: #222;
+}
+.SCSS h1 {
+  margin: 2.5rem auto;
+  color: #fff;
+  text-align: center;
+}
+.SCSS h1 strong {
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+.SCSS h1 span {
+  font-size: 0.65rem;
+  display: block;
+}
+.SCSS h2 {
+  margin-bottom: 1.5rem;
+}
+.SCSS main {
+  margin: 2.5rem auto;
+  padding-right: 2.5rem;
+  padding-left: 2.5rem;
+  max-width: 1400px;
+}
+.SCSS main:after {
+  content: "";
+  clear: both;
+  display: block;
+}
+.SCSS code {
+  font-size: 0.7rem;
+}
+.SCSS .item {
+  padding: 2.5rem;
+  width: 48.5%;
+  line-height: 1.15;
+  letter-spacing: 0.025rem;
+  float: left;
+  background-color: #fff;
+}
+.SCSS .item:nth-of-type(1) ~ .item {
+  margin-left: 3%;
+}
+.SCSS {
+  /*BREAK*/
+}
+@media screen and (max-width: 960px) {
+  .SCSS code {
+    white-space: pre-wrap;
+  }
+  .SCSS .item {
+    padding: 4.5rem;
+    width: 100%;
+    float: none;
+  }
+  .SCSS .item:nth-of-type(1) ~ .item {
+    margin-top: 3rem;
+    margin-left: auto;
+  }
+}
+@media screen and (max-width: 480px) {
+  .SCSS main {
+    padding-right: 0.75rem;
+    padding-left: 0.75rem;
+  }
+  .SCSS .item {
+    padding: 2.5rem;
+  }
+}

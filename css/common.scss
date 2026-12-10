@@ -1,23 +1,24 @@
-@import "variables";
+@use "sass:color";
+@use "variables" as *;
 
 html {
   font-size: 20px;
   scroll-behavior: smooth;
 
   /*BREAK*/
-  @include maxw(1480px) {
+  @include media-max-width(1480px) {
     font-size: 19px;
   } //1480
 
-  @include maxw(1280px) {
+  @include media-max-width(1280px) {
     font-size: 18px;
   } //1280
 
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     font-size: 17px;
   } //1080
 
-  @include maxw(768px) {
+  @include media-max-width(768px) {
     font-size: 16px;
   } //768
 }
@@ -25,8 +26,6 @@ html {
 *,
 ::before,
 ::after {
-  -webkit-box-sizing: border-box;
-  -moz-box-sizing: border-box;
   box-sizing: border-box;
 }
 
@@ -103,49 +102,49 @@ body {
 }
 
 .hidden {
-  display: none $imp;
+  display: none !important;
 }
 
 .width {
-  @include center;
+  @include center-with-max-width;
 }
 
 .contents-tb-space {
   margin: {
-    top: $contents-space;
-    bottom: $contents-space;
+    top: $section-spacing;
+    bottom: $section-spacing;
   }
 }
 
 .contents-top-space {
   margin: {
-    top: $contents-space;
+    top: $section-spacing;
   }
 }
 
 .contents-btm-space {
   margin: {
-    bottom: $contents-space;
+    bottom: $section-spacing;
   }
 }
 
 .bothside-space {
   /*BREAK*/
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     padding: {
       right: 30px;
       left: 30px;
     }
   } //1080
 
-  @include maxw(768px) {
+  @include media-max-width(768px) {
     padding: {
       right: 20px;
       left: 20px;
     }
   } //768
 
-  @include maxw(480px) {
+  @include media-max-width(480px) {
     padding: {
       right: 10px;
       left: 10px;
@@ -161,18 +160,18 @@ preloader
 ===================
 */
 #preloader {
-  @include pst($fix, 0, 0, 0 0, $z: 800);
-  @include full;
-  @include bgc(rgba(0, 0, 0, 0.8));
+  @include position-element(fixed, $top: 0, $right: 0, $bottom: 0, $z-index: 800);
+  @include fill-container;
+  @include background-color(rgb(0 0 0 / 0.8));
 }
 
 #loader {
-  @include pst($abs, $t: 50%, $l: 50%);
+  @include position-element(absolute, $top: 50%, $left: 50%);
   margin: {
     right: 0.25rem;
     left: 0.25rem;
   }
-  @include same(10px);
+  @include square-size(10px);
   border-radius: 50%;
   animation: loading 1s linear infinite alternate;
   transform: translate(-50%);
@@ -180,22 +179,22 @@ preloader
 
 @keyframes loading {
   0% {
-    @include bgc(rgba(255, 255, 255, 1));
+    @include background-color(#fff);
     box-shadow:
-      15px 0 0 0 rgba(255, 255, 255, 0.2),
-      30px 0 0 0 rgba(255, 255, 255, 0.2);
+      15px 0 0 0 rgb(255 255 255 / 0.2),
+      30px 0 0 0 rgb(255 255 255 / 0.2);
   }
   25% {
-    @include bgc(rgba(255, 255, 255, 0.4));
+    @include background-color(rgb(255 255 255 / 0.4));
     box-shadow:
-      15px 0 0 0 rgba(255, 255, 255, 2),
-      30px 0 0 0 rgba(255, 255, 255, 0.2);
+      15px 0 0 0 #fff,
+      30px 0 0 0 rgb(255 255 255 / 0.2);
   }
   75% {
-    @include bgc(rgba(255, 255, 255, 0.4));
+    @include background-color(rgb(255 255 255 / 0.4));
     box-shadow:
-      15px 0 0 0 rgba(255, 255, 255, 0.2),
-      30px 0 0 0 rgba(255, 255, 255, 1);
+      15px 0 0 0 rgb(255 255 255 / 0.2),
+      30px 0 0 0 #fff;
   }
 }
 
@@ -211,48 +210,48 @@ HEADER
 } //header
 
 .head-logo {
-  @include pst($fix, $t: 0, $z: 50);
-  @include same($hdr-space);
+  @include position-element(fixed, $top: 0, $z-index: 50);
+  @include square-size($header-desktop-size);
   transition: 0.5s;
 
   a {
-    @include full;
-    @include fsh(1.75rem, 1);
-    font-family: $shri;
+    @include fill-container;
+    @include font-size-and-line-height(1.75rem, 1);
+    font-family: $font-family-shrikhand;
     color: #fff;
     display: flex;
     justify-content: center;
     align-items: center;
-    @include bgc($mcr);
+    @include background-color($color-brand);
   }
 
   //break
-  @include maxw(1080px) {
-    @include same($hdr-space - 40px);
+  @include media-max-width(1080px) {
+    @include square-size($header-desktop-size - 40px);
 
     a {
       font-size: 1.5rem;
     }
   } //1080
 
-  @include maxw(768px) {
-    @include same($hdr-space - 60px);
+  @include media-max-width(768px) {
+    @include square-size($header-desktop-size - 60px);
 
     a {
       font-size: 1.25rem;
     }
   } //768
 
-  @include maxw(480px) {
-    @include same($hdr-space - 80px);
+  @include media-max-width(480px) {
+    @include square-size($header-desktop-size - 80px);
 
     a {
       font-size: 1rem;
     }
   } //480
 
-  @include maxw(360px) {
-    @include same($hdr-space - 100px);
+  @include media-max-width(360px) {
+    @include square-size($header-desktop-size - 100px);
 
     a {
       font-size: 0.75rem;
@@ -261,18 +260,18 @@ HEADER
 }
 
 .nav {
-  @include pst($fix, $t: 0, $r: 0, $z: 30);
+  @include position-element(fixed, $top: 0, $right: 0, $z-index: 30);
 }
 
-$for-nav-btn: 65px;
+$navigation-button-size: 65px;
 .nav-open-btn,
 .nav-close-btn {
   margin: {
     top: 1.5rem;
     right: 1.5rem;
   }
-  @include same($for-nav-btn);
-  @include fshc(1.75rem, $for-nav-btn, $mcr);
+  @include square-size($navigation-button-size);
+  @include font-size-line-height-and-color(1.75rem, $navigation-button-size, $color-brand);
   border: none;
   cursor: pointer;
 
@@ -285,17 +284,17 @@ $for-nav-btn: 65px;
   }
 
   //break
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     margin: {
       top: 1.25rem;
       right: 1.25rem;
     }
-    @include same($for-nav-btn - 15px);
+    @include square-size($navigation-button-size - 15px);
     font-size: 1.5rem;
-    line-height: $for-nav-btn - 15px;
+    line-height: $navigation-button-size - 15px;
   } //1080
 
-  @include maxw(768px) {
+  @include media-max-width(768px) {
     margin: {
       top: 0.75rem;
       right: 0.75rem;
@@ -305,14 +304,11 @@ $for-nav-btn: 65px;
 
 .nav-open-btn {
   border-radius: 50px;
-  @include bgc($lcr);
-  box-shadow:
-    -20px 20px 60px #ccc,
-    20px -20px 60px #fff;
+  @include background-color($color-muted-surface);
 
   &:hover {
     color: #fff;
-    @include bgc(lighten($mcr, 3%));
+    @include background-color(color.adjust($color-brand, $lightness: 3%));
     transition: color 0.1s ease;
   }
 
@@ -321,24 +317,24 @@ $for-nav-btn: 65px;
   }
 
   //break
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     font-size: 1.5rem;
   } //1080
 }
 
 .nav-close-btn {
-  @include pst($abs, $t: 0, $r: 0);
-  @include bgc(#fff);
+  @include position-element(absolute, $top: 0, $right: 0);
+  @include background-color(#fff);
 }
 
 .nav-contents {
-  @include pst($abs, $t: 0, $r: -350px, $z: 1);
+  @include position-element(absolute, $top: 0, $right: -350px, $z-index: 1);
   padding: {
     top: 1.75rem;
   }
-  @include wh(280px, 100vh);
+  @include size(280px, 100vh);
   overflow: hidden;
-  @include bgc(#fff);
+  @include background-color(#fff);
   box-shadow:
     -20px 20px 60px #eee,
     20px -20px 60px #fff;
@@ -360,14 +356,14 @@ $for-nav-btn: 65px;
     margin: {
       bottom: 2rem;
     }
-    @include fsh(1.5rem, 1);
-    font-family: $shri;
+    @include font-size-and-line-height(1.5rem, 1);
+    font-family: $font-family-shrikhand;
   }
 
   .nav-list {
     li {
       &:hover {
-        @include bgc(darken($lcr, 0.5%));
+        @include background-color(color.adjust($color-muted-surface, $lightness: -0.5%));
       }
     }
 
@@ -377,7 +373,7 @@ $for-nav-btn: 65px;
         bottom: 1rem;
       }
       font-size: 0.9rem;
-      color: $cr;
+      color: $color-text;
       letter-spacing: 0.1rem;
       text-transform: uppercase;
       display: block;
@@ -385,12 +381,12 @@ $for-nav-btn: 65px;
   }
 
   //break
-  @include maxw(960px) {
+  @include media-max-width(960px) {
     right: -300px;
     width: 250px;
   } //768
 
-  @include maxw(480px) {
+  @include media-max-width(480px) {
     right: -260px;
     width: 210px;
   } //480
@@ -398,7 +394,7 @@ $for-nav-btn: 65px;
 
 .folio-list {
   //break
-  @include minw(1081px) {
+  @include media-min-width(1081px) {
     .item {
       &:hover {
         transform: scale(1.08);
@@ -414,21 +410,22 @@ FOOTER
 ===================
 ===================
 */
-$tail-use: 50px;
+$footer-bottom-padding: 50px;
+$back-to-top-button-size: 50px;
 #footer {
   margin: {
-    top: $contents-space;
+    top: $section-spacing;
   }
   padding: {
-    bottom: $tail-use;
+    bottom: $footer-bottom-padding;
   }
 
   .guide {
     margin: {
       bottom: 0.25rem;
     }
-    @include fws(300, 12px);
-    @include spc(-0.04rem, 0.1rem);
+    @include font-weight-and-size(300, 12px);
+    @include letter-and-word-spacing(-0.04rem, 0.1rem);
   }
 
   .copyright {
@@ -444,21 +441,21 @@ to the top BUTTON
 ===================
 */
 .tothe-top {
-  @include pst($fix, $r: 2rem, $b: 2rem, $z: 5);
-  @include same($tail-use);
-  @include fshc(0.8rem, $tail-use, rgba(255, 255, 255, 0.75) $imp);
+  @include position-element(fixed, $right: 2rem, $bottom: 2rem, $z-index: 5);
+  @include square-size($back-to-top-button-size);
+  @include font-size-line-height-and-color(0.8rem, $back-to-top-button-size, rgb(255 255 255 / 0.75) !important);
   letter-spacing: 0.04rem;
   text-align: center;
   display: none;
-  @include bgc($dcr);
+  @include background-color($color-dark-surface);
   border-radius: 50px;
 
   /*BREAK*/
-  @include maxw(1080px) {
+  @include media-max-width(1080px) {
     right: auto;
     left: 25px;
     bottom: 30px;
-    @include same($tail-use - 10px);
-    @include fsh(10px, $tail-use - 10px);
+    @include square-size($back-to-top-button-size - 10px);
+    @include font-size-and-line-height(10px, $back-to-top-button-size - 10px);
   } //1080
 } //tothe-top

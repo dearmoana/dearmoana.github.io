@@ -1,1 +1,896 @@
-.visual{min-height:100vh}.visual ul{position:relative;min-height:100vh;overflow:hidden}.visual li{position:absolute;width:100%;height:100vh;background-position:50% 50% !important;background-size:cover !important}.skip{width:100vw;height:100vh;color:#fff;background:url(../img/intro/skip_bg.optimized.webp) no-repeat 50% 50%;background-size:cover}.skip .skip-wrapper{position:relative;width:100vw;height:100vh}.skip .inr-wrap{position:absolute;top:50%;left:50%;z-index:3;width:65%;height:50%;text-align:center;-moz-transform:translate(-50%, -50%);-o-transform:translate(-50%, -50%);-ms-transform:translate(-50%, -50%);-webkit-transform:translate(-50%, -50%);transform:translate(-50%, -50%)}.skip .large-txt{font-family:"Barlow",sans-serif;font-size:2.5rem;font-weight:200;display:block}.skip .small-txt{margin-top:1.5rem;font-size:.9rem;font-weight:200;line-height:1.5;letter-spacing:-.06rem;display:block}.skip .skip-btn{margin-top:2rem}.skip .skip-btn a{padding:10px 25px 10px 35px;text-transform:uppercase;display:inline-block;background-color:rgba(255,255,255,0.15)}.skip .skip-btn a:hover{background-color:#0e1832;-moz-transition:background-color .3s ease-in-out;-o-transition:background-color .3s ease-in-out;-webkit-transition:background-color .3s ease-in-out;transition:background-color .3s ease-in-out}.intro-effect{position:relative;margin-bottom:35px;height:130px}.intro-effect .effect{margin:0;padding:0;font-family:"Roboto",sans-serif;font-size:6.8vw;color:#fff;font-weight:800;text-transform:uppercase;white-space:nowrap;letter-spacing:0}@media screen and (-webkit-min-device-pixel-ratio: 0){.intro-effect .effect{color:transparent}}.intro-effect .effect:hover{text-decoration:none}.intro-effect .effect:hover>span i{-webkit-text-stroke:1px rgba(255,255,255,0.08)}.intro-effect .effect>span{position:relative}.intro-effect .effect span i{position:absolute;left:0;top:15px;z-index:1;font-style:normal;color:transparent;-webkit-text-stroke:1px rgba(14,24,50,0.12);transition:200ms -webkit-text-stroke linear;will-change:-webkit-text-stroke, transform;-webkit-animation:3s infinite alternate shift ease-in-out;animation:3s infinite alternate shift ease-in-out;will-change:transform}.intro-effect .effect span:nth-child(1){z-index:9}.intro-effect .effect span:nth-child(1) i:nth-child(1){transition-delay:calc(70ms + 10ms);-webkit-animation-delay:calc(170ms + 100ms);animation-delay:calc(170ms + 100ms)}.intro-effect .effect span:nth-child(1) i:nth-child(2){transition-delay:calc(70ms + 20ms);-webkit-animation-delay:calc(170ms + 200ms);animation-delay:calc(170ms + 200ms)}.intro-effect .effect span:nth-child(1) i:nth-child(3){transition-delay:calc(70ms + 30ms);-webkit-animation-delay:calc(170ms + 300ms);animation-delay:calc(170ms + 300ms)}.intro-effect .effect span:nth-child(1) i:nth-child(4){transition-delay:calc(70ms + 40ms);-webkit-animation-delay:calc(170ms + 400ms);animation-delay:calc(170ms + 400ms)}.intro-effect .effect span:nth-child(1) i:nth-child(5){transition-delay:calc(70ms + 50ms);-webkit-animation-delay:calc(170ms + 500ms);animation-delay:calc(170ms + 500ms)}.intro-effect .effect span:nth-child(1) i:nth-child(6){transition-delay:calc(70ms + 60ms);-webkit-animation-delay:calc(170ms + 600ms);animation-delay:calc(170ms + 600ms)}.intro-effect .effect span:nth-child(1) i:nth-child(7){transition-delay:calc(70ms + 70ms);-webkit-animation-delay:calc(170ms + 700ms);animation-delay:calc(170ms + 700ms)}.intro-effect .effect span:nth-child(1) i:nth-child(8){transition-delay:calc(70ms + 80ms);-webkit-animation-delay:calc(170ms + 800ms);animation-delay:calc(170ms + 800ms)}.intro-effect .effect span:nth-child(1) i:nth-child(9){transition-delay:calc(70ms + 90ms);-webkit-animation-delay:calc(170ms + 900ms);animation-delay:calc(170ms + 900ms)}.intro-effect .effect span:nth-child(1) i:nth-child(10){transition-delay:calc(70ms + 100ms);-webkit-animation-delay:calc(170ms + 1000ms);animation-delay:calc(170ms + 1000ms)}.intro-effect .effect span:nth-child(2){z-index:8}.intro-effect .effect span:nth-child(2) i:nth-child(1){transition-delay:calc(140ms + 10ms);-webkit-animation-delay:calc(340ms + 100ms);animation-delay:calc(340ms + 100ms)}.intro-effect .effect span:nth-child(2) i:nth-child(2){transition-delay:calc(140ms + 20ms);-webkit-animation-delay:calc(340ms + 200ms);animation-delay:calc(340ms + 200ms)}.intro-effect .effect span:nth-child(2) i:nth-child(3){transition-delay:calc(140ms + 30ms);-webkit-animation-delay:calc(340ms + 300ms);animation-delay:calc(340ms + 300ms)}.intro-effect .effect span:nth-child(2) i:nth-child(4){transition-delay:calc(140ms + 40ms);-webkit-animation-delay:calc(340ms + 400ms);animation-delay:calc(340ms + 400ms)}.intro-effect .effect span:nth-child(2) i:nth-child(5){transition-delay:calc(140ms + 50ms);-webkit-animation-delay:calc(340ms + 500ms);animation-delay:calc(340ms + 500ms)}.intro-effect .effect span:nth-child(2) i:nth-child(6){transition-delay:calc(140ms + 60ms);-webkit-animation-delay:calc(340ms + 600ms);animation-delay:calc(340ms + 600ms)}.intro-effect .effect span:nth-child(2) i:nth-child(7){transition-delay:calc(140ms + 70ms);-webkit-animation-delay:calc(340ms + 700ms);animation-delay:calc(340ms + 700ms)}.intro-effect .effect span:nth-child(2) i:nth-child(8){transition-delay:calc(140ms + 80ms);-webkit-animation-delay:calc(340ms + 800ms);animation-delay:calc(340ms + 800ms)}.intro-effect .effect span:nth-child(2) i:nth-child(9){transition-delay:calc(140ms + 90ms);-webkit-animation-delay:calc(340ms + 900ms);animation-delay:calc(340ms + 900ms)}.intro-effect .effect span:nth-child(2) i:nth-child(10){transition-delay:calc(140ms + 100ms);-webkit-animation-delay:calc(340ms + 1000ms);animation-delay:calc(340ms + 1000ms)}.intro-effect .effect span:nth-child(3){z-index:7}.intro-effect .effect span:nth-child(3) i:nth-child(1){transition-delay:calc(210ms + 10ms);-webkit-animation-delay:calc(510ms + 100ms);animation-delay:calc(510ms + 100ms)}.intro-effect .effect span:nth-child(3) i:nth-child(2){transition-delay:calc(210ms + 20ms);-webkit-animation-delay:calc(510ms + 200ms);animation-delay:calc(510ms + 200ms)}.intro-effect .effect span:nth-child(3) i:nth-child(3){transition-delay:calc(210ms + 30ms);-webkit-animation-delay:calc(510ms + 300ms);animation-delay:calc(510ms + 300ms)}.intro-effect .effect span:nth-child(3) i:nth-child(4){transition-delay:calc(210ms + 40ms);-webkit-animation-delay:calc(510ms + 400ms);animation-delay:calc(510ms + 400ms)}.intro-effect .effect span:nth-child(3) i:nth-child(5){transition-delay:calc(210ms + 50ms);-webkit-animation-delay:calc(510ms + 500ms);animation-delay:calc(510ms + 500ms)}.intro-effect .effect span:nth-child(3) i:nth-child(6){transition-delay:calc(210ms + 60ms);-webkit-animation-delay:calc(510ms + 600ms);animation-delay:calc(510ms + 600ms)}.intro-effect .effect span:nth-child(3) i:nth-child(7){transition-delay:calc(210ms + 70ms);-webkit-animation-delay:calc(510ms + 700ms);animation-delay:calc(510ms + 700ms)}.intro-effect .effect span:nth-child(3) i:nth-child(8){transition-delay:calc(210ms + 80ms);-webkit-animation-delay:calc(510ms + 800ms);animation-delay:calc(510ms + 800ms)}.intro-effect .effect span:nth-child(3) i:nth-child(9){transition-delay:calc(210ms + 90ms);-webkit-animation-delay:calc(510ms + 900ms);animation-delay:calc(510ms + 900ms)}.intro-effect .effect span:nth-child(3) i:nth-child(10){transition-delay:calc(210ms + 100ms);-webkit-animation-delay:calc(510ms + 1000ms);animation-delay:calc(510ms + 1000ms)}.intro-effect .effect span:nth-child(4){z-index:6}.intro-effect .effect span:nth-child(4) i:nth-child(1){transition-delay:calc(280ms + 10ms);-webkit-animation-delay:calc(680ms + 100ms);animation-delay:calc(680ms + 100ms)}.intro-effect .effect span:nth-child(4) i:nth-child(2){transition-delay:calc(280ms + 20ms);-webkit-animation-delay:calc(680ms + 200ms);animation-delay:calc(680ms + 200ms)}.intro-effect .effect span:nth-child(4) i:nth-child(3){transition-delay:calc(280ms + 30ms);-webkit-animation-delay:calc(680ms + 300ms);animation-delay:calc(680ms + 300ms)}.intro-effect .effect span:nth-child(4) i:nth-child(4){transition-delay:calc(280ms + 40ms);-webkit-animation-delay:calc(680ms + 400ms);animation-delay:calc(680ms + 400ms)}.intro-effect .effect span:nth-child(4) i:nth-child(5){transition-delay:calc(280ms + 50ms);-webkit-animation-delay:calc(680ms + 500ms);animation-delay:calc(680ms + 500ms)}.intro-effect .effect span:nth-child(4) i:nth-child(6){transition-delay:calc(280ms + 60ms);-webkit-animation-delay:calc(680ms + 600ms);animation-delay:calc(680ms + 600ms)}.intro-effect .effect span:nth-child(4) i:nth-child(7){transition-delay:calc(280ms + 70ms);-webkit-animation-delay:calc(680ms + 700ms);animation-delay:calc(680ms + 700ms)}.intro-effect .effect span:nth-child(4) i:nth-child(8){transition-delay:calc(280ms + 80ms);-webkit-animation-delay:calc(680ms + 800ms);animation-delay:calc(680ms + 800ms)}.intro-effect .effect span:nth-child(4) i:nth-child(9){transition-delay:calc(280ms + 90ms);-webkit-animation-delay:calc(680ms + 900ms);animation-delay:calc(680ms + 900ms)}.intro-effect .effect span:nth-child(4) i:nth-child(10){transition-delay:calc(280ms + 100ms);-webkit-animation-delay:calc(680ms + 1000ms);animation-delay:calc(680ms + 1000ms)}.intro-effect .effect span:nth-child(5){z-index:5}.intro-effect .effect span:nth-child(5) i:nth-child(1){transition-delay:calc(350ms + 10ms);-webkit-animation-delay:calc(850ms + 100ms);animation-delay:calc(850ms + 100ms)}.intro-effect .effect span:nth-child(5) i:nth-child(2){transition-delay:calc(350ms + 20ms);-webkit-animation-delay:calc(850ms + 200ms);animation-delay:calc(850ms + 200ms)}.intro-effect .effect span:nth-child(5) i:nth-child(3){transition-delay:calc(350ms + 30ms);-webkit-animation-delay:calc(850ms + 300ms);animation-delay:calc(850ms + 300ms)}.intro-effect .effect span:nth-child(5) i:nth-child(4){transition-delay:calc(350ms + 40ms);-webkit-animation-delay:calc(850ms + 400ms);animation-delay:calc(850ms + 400ms)}.intro-effect .effect span:nth-child(5) i:nth-child(5){transition-delay:calc(350ms + 50ms);-webkit-animation-delay:calc(850ms + 500ms);animation-delay:calc(850ms + 500ms)}.intro-effect .effect span:nth-child(5) i:nth-child(6){transition-delay:calc(350ms + 60ms);-webkit-animation-delay:calc(850ms + 600ms);animation-delay:calc(850ms + 600ms)}.intro-effect .effect span:nth-child(5) i:nth-child(7){transition-delay:calc(350ms + 70ms);-webkit-animation-delay:calc(850ms + 700ms);animation-delay:calc(850ms + 700ms)}.intro-effect .effect span:nth-child(5) i:nth-child(8){transition-delay:calc(350ms + 80ms);-webkit-animation-delay:calc(850ms + 800ms);animation-delay:calc(850ms + 800ms)}.intro-effect .effect span:nth-child(5) i:nth-child(9){transition-delay:calc(350ms + 90ms);-webkit-animation-delay:calc(850ms + 900ms);animation-delay:calc(850ms + 900ms)}.intro-effect .effect span:nth-child(5) i:nth-child(10){transition-delay:calc(350ms + 100ms);-webkit-animation-delay:calc(850ms + 1000ms);animation-delay:calc(850ms + 1000ms)}.intro-effect .effect span:nth-child(6){z-index:4}.intro-effect .effect span:nth-child(6) i:nth-child(1){transition-delay:calc(420ms + 10ms);-webkit-animation-delay:calc(1020ms + 100ms);animation-delay:calc(1020ms + 100ms)}.intro-effect .effect span:nth-child(6) i:nth-child(2){transition-delay:calc(420ms + 20ms);-webkit-animation-delay:calc(1020ms + 200ms);animation-delay:calc(1020ms + 200ms)}.intro-effect .effect span:nth-child(6) i:nth-child(3){transition-delay:calc(420ms + 30ms);-webkit-animation-delay:calc(1020ms + 300ms);animation-delay:calc(1020ms + 300ms)}.intro-effect .effect span:nth-child(6) i:nth-child(4){transition-delay:calc(420ms + 40ms);-webkit-animation-delay:calc(1020ms + 400ms);animation-delay:calc(1020ms + 400ms)}.intro-effect .effect span:nth-child(6) i:nth-child(5){transition-delay:calc(420ms + 50ms);-webkit-animation-delay:calc(1020ms + 500ms);animation-delay:calc(1020ms + 500ms)}.intro-effect .effect span:nth-child(6) i:nth-child(6){transition-delay:calc(420ms + 60ms);-webkit-animation-delay:calc(1020ms + 600ms);animation-delay:calc(1020ms + 600ms)}.intro-effect .effect span:nth-child(6) i:nth-child(7){transition-delay:calc(420ms + 70ms);-webkit-animation-delay:calc(1020ms + 700ms);animation-delay:calc(1020ms + 700ms)}.intro-effect .effect span:nth-child(6) i:nth-child(8){transition-delay:calc(420ms + 80ms);-webkit-animation-delay:calc(1020ms + 800ms);animation-delay:calc(1020ms + 800ms)}.intro-effect .effect span:nth-child(6) i:nth-child(9){transition-delay:calc(420ms + 90ms);-webkit-animation-delay:calc(1020ms + 900ms);animation-delay:calc(1020ms + 900ms)}.intro-effect .effect span:nth-child(6) i:nth-child(10){transition-delay:calc(420ms + 100ms);-webkit-animation-delay:calc(1020ms + 1000ms);animation-delay:calc(1020ms + 1000ms)}.intro-effect .effect span:nth-child(7){z-index:3}.intro-effect .effect span:nth-child(7) i:nth-child(1){transition-delay:calc(490ms + 10ms);-webkit-animation-delay:calc(1190ms + 100ms);animation-delay:calc(1190ms + 100ms)}.intro-effect .effect span:nth-child(7) i:nth-child(2){transition-delay:calc(490ms + 20ms);-webkit-animation-delay:calc(1190ms + 200ms);animation-delay:calc(1190ms + 200ms)}.intro-effect .effect span:nth-child(7) i:nth-child(3){transition-delay:calc(490ms + 30ms);-webkit-animation-delay:calc(1190ms + 300ms);animation-delay:calc(1190ms + 300ms)}.intro-effect .effect span:nth-child(7) i:nth-child(4){transition-delay:calc(490ms + 40ms);-webkit-animation-delay:calc(1190ms + 400ms);animation-delay:calc(1190ms + 400ms)}.intro-effect .effect span:nth-child(7) i:nth-child(5){transition-delay:calc(490ms + 50ms);-webkit-animation-delay:calc(1190ms + 500ms);animation-delay:calc(1190ms + 500ms)}.intro-effect .effect span:nth-child(7) i:nth-child(6){transition-delay:calc(490ms + 60ms);-webkit-animation-delay:calc(1190ms + 600ms);animation-delay:calc(1190ms + 600ms)}.intro-effect .effect span:nth-child(7) i:nth-child(7){transition-delay:calc(490ms + 70ms);-webkit-animation-delay:calc(1190ms + 700ms);animation-delay:calc(1190ms + 700ms)}.intro-effect .effect span:nth-child(7) i:nth-child(8){transition-delay:calc(490ms + 80ms);-webkit-animation-delay:calc(1190ms + 800ms);animation-delay:calc(1190ms + 800ms)}.intro-effect .effect span:nth-child(7) i:nth-child(9){transition-delay:calc(490ms + 90ms);-webkit-animation-delay:calc(1190ms + 900ms);animation-delay:calc(1190ms + 900ms)}.intro-effect .effect span:nth-child(7) i:nth-child(10){transition-delay:calc(490ms + 100ms);-webkit-animation-delay:calc(1190ms + 1000ms);animation-delay:calc(1190ms + 1000ms)}.intro-effect .effect span:nth-child(8){z-index:2}.intro-effect .effect span:nth-child(8) i:nth-child(1){transition-delay:calc(560ms + 10ms);-webkit-animation-delay:calc(1360ms + 100ms);animation-delay:calc(1360ms + 100ms)}.intro-effect .effect span:nth-child(8) i:nth-child(2){transition-delay:calc(560ms + 20ms);-webkit-animation-delay:calc(1360ms + 200ms);animation-delay:calc(1360ms + 200ms)}.intro-effect .effect span:nth-child(8) i:nth-child(3){transition-delay:calc(560ms + 30ms);-webkit-animation-delay:calc(1360ms + 300ms);animation-delay:calc(1360ms + 300ms)}.intro-effect .effect span:nth-child(8) i:nth-child(4){transition-delay:calc(560ms + 40ms);-webkit-animation-delay:calc(1360ms + 400ms);animation-delay:calc(1360ms + 400ms)}.intro-effect .effect span:nth-child(8) i:nth-child(5){transition-delay:calc(560ms + 50ms);-webkit-animation-delay:calc(1360ms + 500ms);animation-delay:calc(1360ms + 500ms)}.intro-effect .effect span:nth-child(8) i:nth-child(6){transition-delay:calc(560ms + 60ms);-webkit-animation-delay:calc(1360ms + 600ms);animation-delay:calc(1360ms + 600ms)}.intro-effect .effect span:nth-child(8) i:nth-child(7){transition-delay:calc(560ms + 70ms);-webkit-animation-delay:calc(1360ms + 700ms);animation-delay:calc(1360ms + 700ms)}.intro-effect .effect span:nth-child(8) i:nth-child(8){transition-delay:calc(560ms + 80ms);-webkit-animation-delay:calc(1360ms + 800ms);animation-delay:calc(1360ms + 800ms)}.intro-effect .effect span:nth-child(8) i:nth-child(9){transition-delay:calc(560ms + 90ms);-webkit-animation-delay:calc(1360ms + 900ms);animation-delay:calc(1360ms + 900ms)}.intro-effect .effect span:nth-child(8) i:nth-child(10){transition-delay:calc(560ms + 100ms);-webkit-animation-delay:calc(1360ms + 1000ms);animation-delay:calc(1360ms + 1000ms)}.intro-effect .effect span:nth-child(9){z-index:1}.intro-effect .effect span:nth-child(9) i:nth-child(1){transition-delay:calc(630ms + 10ms);-webkit-animation-delay:calc(1530ms + 100ms);animation-delay:calc(1530ms + 100ms)}.intro-effect .effect span:nth-child(9) i:nth-child(2){transition-delay:calc(630ms + 20ms);-webkit-animation-delay:calc(1530ms + 200ms);animation-delay:calc(1530ms + 200ms)}.intro-effect .effect span:nth-child(9) i:nth-child(3){transition-delay:calc(630ms + 30ms);-webkit-animation-delay:calc(1530ms + 300ms);animation-delay:calc(1530ms + 300ms)}.intro-effect .effect span:nth-child(9) i:nth-child(4){transition-delay:calc(630ms + 40ms);-webkit-animation-delay:calc(1530ms + 400ms);animation-delay:calc(1530ms + 400ms)}.intro-effect .effect span:nth-child(9) i:nth-child(5){transition-delay:calc(630ms + 50ms);-webkit-animation-delay:calc(1530ms + 500ms);animation-delay:calc(1530ms + 500ms)}.intro-effect .effect span:nth-child(9) i:nth-child(6){transition-delay:calc(630ms + 60ms);-webkit-animation-delay:calc(1530ms + 600ms);animation-delay:calc(1530ms + 600ms)}.intro-effect .effect span:nth-child(9) i:nth-child(7){transition-delay:calc(630ms + 70ms);-webkit-animation-delay:calc(1530ms + 700ms);animation-delay:calc(1530ms + 700ms)}.intro-effect .effect span:nth-child(9) i:nth-child(8){transition-delay:calc(630ms + 80ms);-webkit-animation-delay:calc(1530ms + 800ms);animation-delay:calc(1530ms + 800ms)}.intro-effect .effect span:nth-child(9) i:nth-child(9){transition-delay:calc(630ms + 90ms);-webkit-animation-delay:calc(1530ms + 900ms);animation-delay:calc(1530ms + 900ms)}.intro-effect .effect span:nth-child(9) i:nth-child(10){transition-delay:calc(630ms + 100ms);-webkit-animation-delay:calc(1530ms + 1000ms);animation-delay:calc(1530ms + 1000ms)}.intro-effect .effect span:nth-child(10){z-index:0}.intro-effect .effect span:nth-child(10) i:nth-child(1){transition-delay:calc(700ms + 10ms);-webkit-animation-delay:calc(1700ms + 100ms);animation-delay:calc(1700ms + 100ms)}.intro-effect .effect span:nth-child(10) i:nth-child(2){transition-delay:calc(700ms + 20ms);-webkit-animation-delay:calc(1700ms + 200ms);animation-delay:calc(1700ms + 200ms)}.intro-effect .effect span:nth-child(10) i:nth-child(3){transition-delay:calc(700ms + 30ms);-webkit-animation-delay:calc(1700ms + 300ms);animation-delay:calc(1700ms + 300ms)}.intro-effect .effect span:nth-child(10) i:nth-child(4){transition-delay:calc(700ms + 40ms);-webkit-animation-delay:calc(1700ms + 400ms);animation-delay:calc(1700ms + 400ms)}.intro-effect .effect span:nth-child(10) i:nth-child(5){transition-delay:calc(700ms + 50ms);-webkit-animation-delay:calc(1700ms + 500ms);animation-delay:calc(1700ms + 500ms)}.intro-effect .effect span:nth-child(10) i:nth-child(6){transition-delay:calc(700ms + 60ms);-webkit-animation-delay:calc(1700ms + 600ms);animation-delay:calc(1700ms + 600ms)}.intro-effect .effect span:nth-child(10) i:nth-child(7){transition-delay:calc(700ms + 70ms);-webkit-animation-delay:calc(1700ms + 700ms);animation-delay:calc(1700ms + 700ms)}.intro-effect .effect span:nth-child(10) i:nth-child(8){transition-delay:calc(700ms + 80ms);-webkit-animation-delay:calc(1700ms + 800ms);animation-delay:calc(1700ms + 800ms)}.intro-effect .effect span:nth-child(10) i:nth-child(9){transition-delay:calc(700ms + 90ms);-webkit-animation-delay:calc(1700ms + 900ms);animation-delay:calc(1700ms + 900ms)}.intro-effect .effect span:nth-child(10) i:nth-child(10){transition-delay:calc(700ms + 100ms);-webkit-animation-delay:calc(1700ms + 1000ms);animation-delay:calc(1700ms + 1000ms)}.intro-effect .effect span:nth-child(11){z-index:0}.intro-effect .effect span:nth-child(11) i:nth-child(1){transition-delay:calc(700ms + 10ms);-webkit-animation-delay:calc(1700ms + 100ms);animation-delay:calc(1700ms + 100ms)}.intro-effect .effect span:nth-child(11) i:nth-child(2){transition-delay:calc(700ms + 20ms);-webkit-animation-delay:calc(1700ms + 200ms);animation-delay:calc(1700ms + 200ms)}.intro-effect .effect span:nth-child(11) i:nth-child(3){transition-delay:calc(700ms + 30ms);-webkit-animation-delay:calc(1700ms + 300ms);animation-delay:calc(1700ms + 300ms)}.intro-effect .effect span:nth-child(11) i:nth-child(4){transition-delay:calc(700ms + 40ms);-webkit-animation-delay:calc(1700ms + 400ms);animation-delay:calc(1700ms + 400ms)}.intro-effect .effect span:nth-child(11) i:nth-child(5){transition-delay:calc(700ms + 50ms);-webkit-animation-delay:calc(1700ms + 500ms);animation-delay:calc(1700ms + 500ms)}.intro-effect .effect span:nth-child(11) i:nth-child(6){transition-delay:calc(700ms + 60ms);-webkit-animation-delay:calc(1700ms + 600ms);animation-delay:calc(1700ms + 600ms)}.intro-effect .effect span:nth-child(11) i:nth-child(7){transition-delay:calc(700ms + 70ms);-webkit-animation-delay:calc(1700ms + 700ms);animation-delay:calc(1700ms + 700ms)}.intro-effect .effect span:nth-child(11) i:nth-child(8){transition-delay:calc(700ms + 80ms);-webkit-animation-delay:calc(1700ms + 800ms);animation-delay:calc(1700ms + 800ms)}.intro-effect .effect span:nth-child(11) i:nth-child(9){transition-delay:calc(700ms + 90ms);-webkit-animation-delay:calc(1700ms + 900ms);animation-delay:calc(1700ms + 900ms)}.intro-effect .effect span:nth-child(11) i:nth-child(10){transition-delay:calc(700ms + 100ms);-webkit-animation-delay:calc(1700ms + 1000ms);animation-delay:calc(1700ms + 1000ms)}@-webkit-keyframes shift{0%{-webkit-transform:translate(-0.25em, 0);transform:translate(-0.25em, 0)}50%{-webkit-transform:translate(0.25em, 0);transform:translate(0.25em, 0)}}@keyframes shift{0%{-webkit-transform:translate(-0.25em, 0);transform:translate(-0.25em, 0)}50%{-webkit-transform:translate(0.25em, 0);transform:translate(0.25em, 0)}}.console-container{display:block}.console-container .hidden{opacity:0}.console-container .console-underscore{position:relative;top:-0.14em;left:10px;display:inline-block}.intro{overflow:hidden;backface-visibility:hidden}.intro .intro-parallax{position:relative;z-index:2;margin-top:-100vh;width:100%;height:100vh;overflow:hidden}.intro #overlay{background-color:#000;position:fixed;width:100%;height:100%;z-index:99;opacity:0.08}.intro #scene{padding:0;margin:0;width:115%;height:120vh;overflow:hidden;top:-5%;left:-5%;transform:translate(-50%, -50%);-webkit-transform:translate(-50%, -50%)}.intro .wrapper{position:absolute;top:50%;left:50%;z-index:101;transform:translate(-50%, -50%);-webkit-transform:translate(-50%, -50%);text-align:center}.intro .wrapper img{width:350px;height:auto}.intro .layer{width:110%;height:120vh;overflow:hidden}.intro .layer2{background-image:url(../img/intro/bottom.optimized.webp);background-size:cover;background-position:center;position:absolute;width:100%;height:100%;left:-5%;top:-5%}.intro .layer1{background-image:url(../img/intro/top.png);background-position:center;background-size:cover;position:absolute;width:100%;height:100%;left:-5%;top:-5%}@media (max-width: 1200px) and (min-width: 700px){.intro .wrapper img{width:220px;height:auto}}@media (max-width: 700px){.intro .layer2{background-size:cover;background-position:center;width:167%;height:77vh;left:-69%;top:27%}.intro .layer1{background-position:center;background-size:cover;width:100%;height:115%;left:-5%;top:-1%}.intro .wrapper img{width:180px;height:auto}}.skip.another{background:url(../img/intro/skip_bg2.optimized.webp) no-repeat 50% 50%}.skip.another .inr-wrap{text-align:right}.skip.another .small-txt br{display:none}.skip.another #wrapper{height:100vh;display:flex;justify-content:center;align-items:center}.skip.another .cssans__word{position:relative}.skip.another .cssans{font-size:1.35rem;--cssans-primary: 14, 24, 50;--cssans-secondary: 218, 99, 91;--cssans-accent1: 33, 180, 198;--cssans-accent2: 255, 92, 92;--cssans-accent3: 255, 184, 29;--cssans-letter-spacing: 0.1em;--cssans-word-spacing: 1em;--cssans-line-height: 1.1em;overflow:hidden}.skip.another .cssans-accessible{position:absolute;top:50%;left:50%;font-family:"Barlow",sans-serif;font-size:8rem;font-weight:800;text-transform:uppercase;-moz-transform:translate(-50%, -50%);-o-transform:translate(-50%, -50%);-ms-transform:translate(-50%, -50%);-webkit-transform:translate(-50%, -50%);transform:translate(-50%, -50%)}@media screen and (-webkit-min-device-pixel-ratio: 0){.skip.another .cssans-accessible{display:none}}@media screen and (max-width: 640px){.skip.another .cssans{font-size:1rem}}@media screen and (max-width: 580px){.skip.another .inr-wrap{top:25%;-moz-transform:translate(-50%, -25%);-o-transform:translate(-50%, -25%);-ms-transform:translate(-50%, -25%);-webkit-transform:translate(-50%, -25%);transform:translate(-50%, -25%)}.skip.another .small-txt br{display:inline}}@media screen and (max-width: 480px){.skip.another .cssans__word{display:block}.skip.another .cssans__word:last-child{margin-top:1rem}}.skip.another-another{height:100vh;background:url(../img/intro/skip_bg3.gif) no-repeat 50% 50%;background-size:cover}.skip.another-another .intro-sequence{position:absolute;top:0;width:100%;height:100%;animation:move 1s linear forwards}.skip.another-another .intro-sequence .line{position:absolute;top:50%;right:0;width:100%;height:1px;background:#fff;animation:line-length 1s linear .5s forwards}.skip.another-another .intro-sequence .inner{position:absolute;top:50%;right:80px;width:100%;text-align:right;-moz-transform:translateY(-50%);-o-transform:translateY(-50%);-ms-transform:translateY(-50%);-webkit-transform:translateY(-50%);transform:translateY(-50%)}.skip.another-another .intro-sequence h1{font-family:"Barlow",sans-serif;font-size:7rem;font-weight:200;line-height:1}.skip.another-another .intro-sequence h1 em{font-weight:800}.skip.another-another .intro-sequence #i1{opacity:0;animation:show_text 1s linear 1s forwards}.skip.another-another .intro-sequence #i2{opacity:0;animation:show_text 1s linear 3s forwards}.skip.another-another .intro-sequence #i2 span{display:inline-block;transform:scale(-1, 1);animation:spin 0.1s linear 5s forwards}.skip.another-another .intro-sequence #i3{opacity:0;animation:show_text 1s linear 2s forwards}.skip.another-another .intro-sequence #i4{opacity:0;animation:show_text 1s linear 4s forwards}.skip.another-another .intro-sequence #i5{opacity:0;animation:show_text 1s linear 5.5s forwards}@keyframes move{from{left:-100%}to{left:0}}@keyframes spin{from{transform:scale(-1, 1)}to{transform:scale(1, 1)}}@keyframes line-length{from{width:200%}to{width:0}}@keyframes show_text{from{z-index:-9999;opacity:0}to{z-index:1;opacity:1}}@media screen and (max-width: 768px){.skip.another-another .intro-sequence h1{font-size:10vw}}
+/*by. threeBLAB*/
+/*visual*/
+.visual {
+  min-height: 100vh;
+}
+.visual ul {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+.visual li {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  background-position: 50% 50% !important;
+  background-size: cover !important;
+  /*
+  &:nth-child(1) {
+  	@include bg(img/intro, portfolio5, jpg);
+  }
+
+  &:nth-child(2) {
+  	@include bg(img/intro, portfolio4, jpg);
+  }
+
+  &:nth-child(3) {
+  	@include bg(img/intro, portfolio3, jpg);
+  }
+
+  &:nth-child(4) {
+  	@include bg(img/intro, portfolio2, jpg);
+  }
+
+  &:nth-child(5) {
+  	@include bg(img/intro, portfolio1, jpg);
+  }
+  */
+}
+.skip {
+  width: 100vw;
+  height: 100vh;
+  color: #fff;
+  background: url(../img/intro/skip_bg.jpg) no-repeat 50% 50%;
+  background-size: cover;
+}
+.skip .skip-wrapper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+.skip .inr-wrap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 3;
+  width: 65%;
+  height: 50%;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+.skip .large-txt {
+  font-family: "Barlow", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 200;
+  display: block;
+}
+.skip .small-txt {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 200;
+  line-height: 1.5;
+  letter-spacing: -0.06rem;
+  display: block;
+}
+.skip .skip-btn {
+  margin-top: 2rem;
+}
+.skip .skip-btn a {
+  padding: 10px 25px 10px 35px;
+  text-transform: uppercase;
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+.skip .skip-btn a:hover {
+  background-color: #0e1832;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.intro-effect {
+  position: relative;
+  margin-bottom: 35px;
+  height: 130px;
+}
+.intro-effect .effect {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+  font-size: 6.8vw;
+  color: #fff;
+  font-weight: 800;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0;
+}
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .intro-effect .effect {
+    color: transparent;
+  }
+}
+.intro-effect .effect:hover {
+  text-decoration: none;
+}
+.intro-effect .effect:hover > span i {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.08);
+}
+.intro-effect .effect > span {
+  position: relative;
+}
+.intro-effect .effect span i {
+  position: absolute;
+  left: 0;
+  top: 15px;
+  z-index: 1;
+  font-style: normal;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(14, 24, 50, 0.12);
+  transition: 200ms -webkit-text-stroke linear;
+  will-change: -webkit-text-stroke, transform;
+  animation: 3s infinite alternate shift ease-in-out;
+  will-change: transform;
+}
+.intro-effect .effect span:nth-child(1) {
+  z-index: 9;
+}
+.intro-effect .effect span:nth-child(1) i:nth-child(1) {
+  transition-delay: 80ms;
+  animation-delay: 270ms;
+}
+.intro-effect .effect span:nth-child(1) i:nth-child(2) {
+  transition-delay: 90ms;
+  animation-delay: 370ms;
+}
+.intro-effect .effect span:nth-child(1) i:nth-child(3) {
+  transition-delay: 100ms;
+  animation-delay: 470ms;
+}
+.intro-effect .effect span:nth-child(1) i:nth-child(4) {
+  transition-delay: 110ms;
+  animation-delay: 570ms;
+}
+.intro-effect .effect span:nth-child(1) i:nth-child(5) {
+  transition-delay: 120ms;
+  animation-delay: 670ms;
+}
+.intro-effect .effect span:nth-child(1) i:nth-child(6) {
+  transition-delay: 130ms;
+  animation-delay: 770ms;
+}
+.intro-effect .effect span:nth-child(1) i:nth-child(7) {
+  transition-delay: 140ms;
+  animation-delay: 870ms;
+}
+.intro-effect .effect span:nth-child(1) i:nth-child(8) {
+  transition-delay: 150ms;
+  animation-delay: 970ms;
+}
+.intro-effect .effect span:nth-child(1) i:nth-child(9) {
+  transition-delay: 160ms;
+  animation-delay: 1070ms;
+}
+.intro-effect .effect span:nth-child(1) i:nth-child(10) {
+  transition-delay: 170ms;
+  animation-delay: 1170ms;
+}
+.intro-effect .effect span:nth-child(2) {
+  z-index: 8;
+}
+.intro-effect .effect span:nth-child(2) i:nth-child(1) {
+  transition-delay: 150ms;
+  animation-delay: 440ms;
+}
+.intro-effect .effect span:nth-child(2) i:nth-child(2) {
+  transition-delay: 160ms;
+  animation-delay: 540ms;
+}
+.intro-effect .effect span:nth-child(2) i:nth-child(3) {
+  transition-delay: 170ms;
+  animation-delay: 640ms;
+}
+.intro-effect .effect span:nth-child(2) i:nth-child(4) {
+  transition-delay: 180ms;
+  animation-delay: 740ms;
+}
+.intro-effect .effect span:nth-child(2) i:nth-child(5) {
+  transition-delay: 190ms;
+  animation-delay: 840ms;
+}
+.intro-effect .effect span:nth-child(2) i:nth-child(6) {
+  transition-delay: 200ms;
+  animation-delay: 940ms;
+}
+.intro-effect .effect span:nth-child(2) i:nth-child(7) {
+  transition-delay: 210ms;
+  animation-delay: 1040ms;
+}
+.intro-effect .effect span:nth-child(2) i:nth-child(8) {
+  transition-delay: 220ms;
+  animation-delay: 1140ms;
+}
+.intro-effect .effect span:nth-child(2) i:nth-child(9) {
+  transition-delay: 230ms;
+  animation-delay: 1240ms;
+}
+.intro-effect .effect span:nth-child(2) i:nth-child(10) {
+  transition-delay: 240ms;
+  animation-delay: 1340ms;
+}
+.intro-effect .effect span:nth-child(3) {
+  z-index: 7;
+}
+.intro-effect .effect span:nth-child(3) i:nth-child(1) {
+  transition-delay: 220ms;
+  animation-delay: 610ms;
+}
+.intro-effect .effect span:nth-child(3) i:nth-child(2) {
+  transition-delay: 230ms;
+  animation-delay: 710ms;
+}
+.intro-effect .effect span:nth-child(3) i:nth-child(3) {
+  transition-delay: 240ms;
+  animation-delay: 810ms;
+}
+.intro-effect .effect span:nth-child(3) i:nth-child(4) {
+  transition-delay: 250ms;
+  animation-delay: 910ms;
+}
+.intro-effect .effect span:nth-child(3) i:nth-child(5) {
+  transition-delay: 260ms;
+  animation-delay: 1010ms;
+}
+.intro-effect .effect span:nth-child(3) i:nth-child(6) {
+  transition-delay: 270ms;
+  animation-delay: 1110ms;
+}
+.intro-effect .effect span:nth-child(3) i:nth-child(7) {
+  transition-delay: 280ms;
+  animation-delay: 1210ms;
+}
+.intro-effect .effect span:nth-child(3) i:nth-child(8) {
+  transition-delay: 290ms;
+  animation-delay: 1310ms;
+}
+.intro-effect .effect span:nth-child(3) i:nth-child(9) {
+  transition-delay: 300ms;
+  animation-delay: 1410ms;
+}
+.intro-effect .effect span:nth-child(3) i:nth-child(10) {
+  transition-delay: 310ms;
+  animation-delay: 1510ms;
+}
+.intro-effect .effect span:nth-child(4) {
+  z-index: 6;
+}
+.intro-effect .effect span:nth-child(4) i:nth-child(1) {
+  transition-delay: 290ms;
+  animation-delay: 780ms;
+}
+.intro-effect .effect span:nth-child(4) i:nth-child(2) {
+  transition-delay: 300ms;
+  animation-delay: 880ms;
+}
+.intro-effect .effect span:nth-child(4) i:nth-child(3) {
+  transition-delay: 310ms;
+  animation-delay: 980ms;
+}
+.intro-effect .effect span:nth-child(4) i:nth-child(4) {
+  transition-delay: 320ms;
+  animation-delay: 1080ms;
+}
+.intro-effect .effect span:nth-child(4) i:nth-child(5) {
+  transition-delay: 330ms;
+  animation-delay: 1180ms;
+}
+.intro-effect .effect span:nth-child(4) i:nth-child(6) {
+  transition-delay: 340ms;
+  animation-delay: 1280ms;
+}
+.intro-effect .effect span:nth-child(4) i:nth-child(7) {
+  transition-delay: 350ms;
+  animation-delay: 1380ms;
+}
+.intro-effect .effect span:nth-child(4) i:nth-child(8) {
+  transition-delay: 360ms;
+  animation-delay: 1480ms;
+}
+.intro-effect .effect span:nth-child(4) i:nth-child(9) {
+  transition-delay: 370ms;
+  animation-delay: 1580ms;
+}
+.intro-effect .effect span:nth-child(4) i:nth-child(10) {
+  transition-delay: 380ms;
+  animation-delay: 1680ms;
+}
+.intro-effect .effect span:nth-child(5) {
+  z-index: 5;
+}
+.intro-effect .effect span:nth-child(5) i:nth-child(1) {
+  transition-delay: 360ms;
+  animation-delay: 950ms;
+}
+.intro-effect .effect span:nth-child(5) i:nth-child(2) {
+  transition-delay: 370ms;
+  animation-delay: 1050ms;
+}
+.intro-effect .effect span:nth-child(5) i:nth-child(3) {
+  transition-delay: 380ms;
+  animation-delay: 1150ms;
+}
+.intro-effect .effect span:nth-child(5) i:nth-child(4) {
+  transition-delay: 390ms;
+  animation-delay: 1250ms;
+}
+.intro-effect .effect span:nth-child(5) i:nth-child(5) {
+  transition-delay: 400ms;
+  animation-delay: 1350ms;
+}
+.intro-effect .effect span:nth-child(5) i:nth-child(6) {
+  transition-delay: 410ms;
+  animation-delay: 1450ms;
+}
+.intro-effect .effect span:nth-child(5) i:nth-child(7) {
+  transition-delay: 420ms;
+  animation-delay: 1550ms;
+}
+.intro-effect .effect span:nth-child(5) i:nth-child(8) {
+  transition-delay: 430ms;
+  animation-delay: 1650ms;
+}
+.intro-effect .effect span:nth-child(5) i:nth-child(9) {
+  transition-delay: 440ms;
+  animation-delay: 1750ms;
+}
+.intro-effect .effect span:nth-child(5) i:nth-child(10) {
+  transition-delay: 450ms;
+  animation-delay: 1850ms;
+}
+.intro-effect .effect span:nth-child(6) {
+  z-index: 4;
+}
+.intro-effect .effect span:nth-child(6) i:nth-child(1) {
+  transition-delay: 430ms;
+  animation-delay: 1120ms;
+}
+.intro-effect .effect span:nth-child(6) i:nth-child(2) {
+  transition-delay: 440ms;
+  animation-delay: 1220ms;
+}
+.intro-effect .effect span:nth-child(6) i:nth-child(3) {
+  transition-delay: 450ms;
+  animation-delay: 1320ms;
+}
+.intro-effect .effect span:nth-child(6) i:nth-child(4) {
+  transition-delay: 460ms;
+  animation-delay: 1420ms;
+}
+.intro-effect .effect span:nth-child(6) i:nth-child(5) {
+  transition-delay: 470ms;
+  animation-delay: 1520ms;
+}
+.intro-effect .effect span:nth-child(6) i:nth-child(6) {
+  transition-delay: 480ms;
+  animation-delay: 1620ms;
+}
+.intro-effect .effect span:nth-child(6) i:nth-child(7) {
+  transition-delay: 490ms;
+  animation-delay: 1720ms;
+}
+.intro-effect .effect span:nth-child(6) i:nth-child(8) {
+  transition-delay: 500ms;
+  animation-delay: 1820ms;
+}
+.intro-effect .effect span:nth-child(6) i:nth-child(9) {
+  transition-delay: 510ms;
+  animation-delay: 1920ms;
+}
+.intro-effect .effect span:nth-child(6) i:nth-child(10) {
+  transition-delay: 520ms;
+  animation-delay: 2020ms;
+}
+.intro-effect .effect span:nth-child(7) {
+  z-index: 3;
+}
+.intro-effect .effect span:nth-child(7) i:nth-child(1) {
+  transition-delay: 500ms;
+  animation-delay: 1290ms;
+}
+.intro-effect .effect span:nth-child(7) i:nth-child(2) {
+  transition-delay: 510ms;
+  animation-delay: 1390ms;
+}
+.intro-effect .effect span:nth-child(7) i:nth-child(3) {
+  transition-delay: 520ms;
+  animation-delay: 1490ms;
+}
+.intro-effect .effect span:nth-child(7) i:nth-child(4) {
+  transition-delay: 530ms;
+  animation-delay: 1590ms;
+}
+.intro-effect .effect span:nth-child(7) i:nth-child(5) {
+  transition-delay: 540ms;
+  animation-delay: 1690ms;
+}
+.intro-effect .effect span:nth-child(7) i:nth-child(6) {
+  transition-delay: 550ms;
+  animation-delay: 1790ms;
+}
+.intro-effect .effect span:nth-child(7) i:nth-child(7) {
+  transition-delay: 560ms;
+  animation-delay: 1890ms;
+}
+.intro-effect .effect span:nth-child(7) i:nth-child(8) {
+  transition-delay: 570ms;
+  animation-delay: 1990ms;
+}
+.intro-effect .effect span:nth-child(7) i:nth-child(9) {
+  transition-delay: 580ms;
+  animation-delay: 2090ms;
+}
+.intro-effect .effect span:nth-child(7) i:nth-child(10) {
+  transition-delay: 590ms;
+  animation-delay: 2190ms;
+}
+.intro-effect .effect span:nth-child(8) {
+  z-index: 2;
+}
+.intro-effect .effect span:nth-child(8) i:nth-child(1) {
+  transition-delay: 570ms;
+  animation-delay: 1460ms;
+}
+.intro-effect .effect span:nth-child(8) i:nth-child(2) {
+  transition-delay: 580ms;
+  animation-delay: 1560ms;
+}
+.intro-effect .effect span:nth-child(8) i:nth-child(3) {
+  transition-delay: 590ms;
+  animation-delay: 1660ms;
+}
+.intro-effect .effect span:nth-child(8) i:nth-child(4) {
+  transition-delay: 600ms;
+  animation-delay: 1760ms;
+}
+.intro-effect .effect span:nth-child(8) i:nth-child(5) {
+  transition-delay: 610ms;
+  animation-delay: 1860ms;
+}
+.intro-effect .effect span:nth-child(8) i:nth-child(6) {
+  transition-delay: 620ms;
+  animation-delay: 1960ms;
+}
+.intro-effect .effect span:nth-child(8) i:nth-child(7) {
+  transition-delay: 630ms;
+  animation-delay: 2060ms;
+}
+.intro-effect .effect span:nth-child(8) i:nth-child(8) {
+  transition-delay: 640ms;
+  animation-delay: 2160ms;
+}
+.intro-effect .effect span:nth-child(8) i:nth-child(9) {
+  transition-delay: 650ms;
+  animation-delay: 2260ms;
+}
+.intro-effect .effect span:nth-child(8) i:nth-child(10) {
+  transition-delay: 660ms;
+  animation-delay: 2360ms;
+}
+.intro-effect .effect span:nth-child(9) {
+  z-index: 1;
+}
+.intro-effect .effect span:nth-child(9) i:nth-child(1) {
+  transition-delay: 640ms;
+  animation-delay: 1630ms;
+}
+.intro-effect .effect span:nth-child(9) i:nth-child(2) {
+  transition-delay: 650ms;
+  animation-delay: 1730ms;
+}
+.intro-effect .effect span:nth-child(9) i:nth-child(3) {
+  transition-delay: 660ms;
+  animation-delay: 1830ms;
+}
+.intro-effect .effect span:nth-child(9) i:nth-child(4) {
+  transition-delay: 670ms;
+  animation-delay: 1930ms;
+}
+.intro-effect .effect span:nth-child(9) i:nth-child(5) {
+  transition-delay: 680ms;
+  animation-delay: 2030ms;
+}
+.intro-effect .effect span:nth-child(9) i:nth-child(6) {
+  transition-delay: 690ms;
+  animation-delay: 2130ms;
+}
+.intro-effect .effect span:nth-child(9) i:nth-child(7) {
+  transition-delay: 700ms;
+  animation-delay: 2230ms;
+}
+.intro-effect .effect span:nth-child(9) i:nth-child(8) {
+  transition-delay: 710ms;
+  animation-delay: 2330ms;
+}
+.intro-effect .effect span:nth-child(9) i:nth-child(9) {
+  transition-delay: 720ms;
+  animation-delay: 2430ms;
+}
+.intro-effect .effect span:nth-child(9) i:nth-child(10) {
+  transition-delay: 730ms;
+  animation-delay: 2530ms;
+}
+.intro-effect .effect span:nth-child(10) {
+  z-index: 0;
+}
+.intro-effect .effect span:nth-child(10) i:nth-child(1) {
+  transition-delay: 710ms;
+  animation-delay: 1800ms;
+}
+.intro-effect .effect span:nth-child(10) i:nth-child(2) {
+  transition-delay: 720ms;
+  animation-delay: 1900ms;
+}
+.intro-effect .effect span:nth-child(10) i:nth-child(3) {
+  transition-delay: 730ms;
+  animation-delay: 2000ms;
+}
+.intro-effect .effect span:nth-child(10) i:nth-child(4) {
+  transition-delay: 740ms;
+  animation-delay: 2100ms;
+}
+.intro-effect .effect span:nth-child(10) i:nth-child(5) {
+  transition-delay: 750ms;
+  animation-delay: 2200ms;
+}
+.intro-effect .effect span:nth-child(10) i:nth-child(6) {
+  transition-delay: 760ms;
+  animation-delay: 2300ms;
+}
+.intro-effect .effect span:nth-child(10) i:nth-child(7) {
+  transition-delay: 770ms;
+  animation-delay: 2400ms;
+}
+.intro-effect .effect span:nth-child(10) i:nth-child(8) {
+  transition-delay: 780ms;
+  animation-delay: 2500ms;
+}
+.intro-effect .effect span:nth-child(10) i:nth-child(9) {
+  transition-delay: 790ms;
+  animation-delay: 2600ms;
+}
+.intro-effect .effect span:nth-child(10) i:nth-child(10) {
+  transition-delay: 800ms;
+  animation-delay: 2700ms;
+}
+.intro-effect .effect span:nth-child(11) {
+  z-index: 0;
+}
+.intro-effect .effect span:nth-child(11) i:nth-child(1) {
+  transition-delay: 710ms;
+  animation-delay: 1800ms;
+}
+.intro-effect .effect span:nth-child(11) i:nth-child(2) {
+  transition-delay: 720ms;
+  animation-delay: 1900ms;
+}
+.intro-effect .effect span:nth-child(11) i:nth-child(3) {
+  transition-delay: 730ms;
+  animation-delay: 2000ms;
+}
+.intro-effect .effect span:nth-child(11) i:nth-child(4) {
+  transition-delay: 740ms;
+  animation-delay: 2100ms;
+}
+.intro-effect .effect span:nth-child(11) i:nth-child(5) {
+  transition-delay: 750ms;
+  animation-delay: 2200ms;
+}
+.intro-effect .effect span:nth-child(11) i:nth-child(6) {
+  transition-delay: 760ms;
+  animation-delay: 2300ms;
+}
+.intro-effect .effect span:nth-child(11) i:nth-child(7) {
+  transition-delay: 770ms;
+  animation-delay: 2400ms;
+}
+.intro-effect .effect span:nth-child(11) i:nth-child(8) {
+  transition-delay: 780ms;
+  animation-delay: 2500ms;
+}
+.intro-effect .effect span:nth-child(11) i:nth-child(9) {
+  transition-delay: 790ms;
+  animation-delay: 2600ms;
+}
+.intro-effect .effect span:nth-child(11) i:nth-child(10) {
+  transition-delay: 800ms;
+  animation-delay: 2700ms;
+}
+@keyframes shift {
+  0% {
+    transform: translate(-0.25em, 0);
+  }
+  50% {
+    transform: translate(0.25em, 0);
+  }
+}
+.console-container {
+  display: block;
+}
+.console-container .hidden {
+  opacity: 0;
+}
+.console-container .console-underscore {
+  position: relative;
+  top: -0.14em;
+  left: 10px;
+  display: inline-block;
+}
+
+.intro {
+  overflow: hidden;
+  backface-visibility: hidden;
+}
+.intro .intro-parallax {
+  position: relative;
+  z-index: 2;
+  margin-top: -100vh;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+.intro #overlay {
+  background-color: #000;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: 99;
+  opacity: 0.08;
+}
+.intro #scene {
+  padding: 0;
+  margin: 0;
+  width: 115%;
+  height: 120vh;
+  overflow: hidden;
+  top: -5%;
+  left: -5%;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+}
+.intro .wrapper {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 101;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  text-align: center;
+}
+.intro .wrapper img {
+  width: 350px;
+  height: auto;
+}
+.intro .layer {
+  width: 110%;
+  height: 120vh;
+  overflow: hidden;
+}
+.intro .layer2 {
+  background-image: url(../img/intro/bottom.png);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: -5%;
+  top: -5%;
+}
+.intro .layer1 {
+  background-image: url(../img/intro/top.png);
+  background-position: center;
+  background-size: cover;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: -5%;
+  top: -5%;
+}
+
+@media (max-width: 1200px) and (min-width: 700px) {
+  .intro .wrapper img {
+    width: 220px;
+    height: auto;
+  }
+}
+@media (max-width: 700px) {
+  .intro .layer2 {
+    background-size: cover;
+    background-position: center;
+    width: 167%;
+    height: 77vh;
+    left: -69%;
+    top: 27%;
+  }
+  .intro .layer1 {
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 115%;
+    left: -5%;
+    top: -1%;
+  }
+  .intro .wrapper img {
+    width: 180px;
+    height: auto;
+  }
+}
+
+.skip.another {
+  background: url(../img/intro/skip_bg2.jpg) no-repeat 50% 50%;
+}
+.skip.another .inr-wrap {
+  text-align: right;
+}
+.skip.another .small-txt br {
+  display: none;
+}
+.skip.another #wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.skip.another .cssans__word {
+  position: relative;
+}
+.skip.another .cssans {
+  font-size: 1.35rem;
+  --cssans-primary: 14, 24, 50;
+  --cssans-secondary: 218, 99, 91;
+  --cssans-accent1: 33, 180, 198;
+  --cssans-accent2: 255, 92, 92;
+  --cssans-accent3: 255, 184, 29;
+  --cssans-letter-spacing: 0.1em;
+  --cssans-word-spacing: 1em;
+  --cssans-line-height: 1.1em;
+  overflow: hidden;
+}
+.skip.another .cssans-accessible {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-family: "Barlow", sans-serif;
+  font-size: 8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  transform: translate(-50%, -50%);
+}
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .skip.another .cssans-accessible {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .skip.another .cssans {
+    font-size: 1rem;
+  }
+}
+@media screen and (max-width: 580px) {
+  .skip.another .inr-wrap {
+    top: 25%;
+    transform: translate(-50%, -25%);
+  }
+  .skip.another .small-txt br {
+    display: inline;
+  }
+}
+@media screen and (max-width: 480px) {
+  .skip.another .cssans__word {
+    display: block;
+  }
+  .skip.another .cssans__word:last-child {
+    margin-top: 1rem;
+  }
+}
+
+.skip.another-another {
+  height: 100vh;
+  background: url(../img/intro/skip_bg3.gif) no-repeat 50% 50%;
+  background-size: cover;
+}
+.skip.another-another .intro-sequence {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  animation: move 1s linear forwards;
+}
+.skip.another-another .intro-sequence .line {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: 100%;
+  height: 1px;
+  background: #fff;
+  animation: line-length 1s linear 0.5s forwards;
+}
+.skip.another-another .intro-sequence .inner {
+  position: absolute;
+  top: 50%;
+  right: 80px;
+  width: 100%;
+  text-align: right;
+  transform: translateY(-50%);
+}
+.skip.another-another .intro-sequence h1 {
+  font-family: "Barlow", sans-serif;
+  font-size: 7rem;
+  font-weight: 200;
+  line-height: 1;
+}
+.skip.another-another .intro-sequence h1 em {
+  font-weight: 800;
+}
+.skip.another-another .intro-sequence #i1 {
+  opacity: 0;
+  animation: show_text 1s linear 1s forwards;
+}
+.skip.another-another .intro-sequence #i2 {
+  opacity: 0;
+  animation: show_text 1s linear 3s forwards;
+}
+.skip.another-another .intro-sequence #i2 span {
+  display: inline-block;
+  transform: scale(-1, 1);
+  animation: spin 0.1s linear 5s forwards;
+}
+.skip.another-another .intro-sequence #i3 {
+  opacity: 0;
+  animation: show_text 1s linear 2s forwards;
+}
+.skip.another-another .intro-sequence #i4 {
+  opacity: 0;
+  animation: show_text 1s linear 4s forwards;
+}
+.skip.another-another .intro-sequence #i5 {
+  opacity: 0;
+  animation: show_text 1s linear 5.5s forwards;
+}
+@keyframes move {
+  from {
+    left: -100%;
+  }
+  to {
+    left: 0;
+  }
+}
+@keyframes spin {
+  from {
+    transform: scale(-1, 1);
+  }
+  to {
+    transform: scale(1, 1);
+  }
+}
+@keyframes line-length {
+  from {
+    width: 200%;
+  }
+  to {
+    width: 0;
+  }
+}
+@keyframes show_text {
+  from {
+    z-index: -9999;
+    opacity: 0;
+  }
+  to {
+    z-index: 1;
+    opacity: 1;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .skip.another-another .intro-sequence h1 {
+    font-size: 10vw;
+  }
+}
