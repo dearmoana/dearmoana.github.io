@@ -1,0 +1,14 @@
+.lightbox{position:fixed;inset:0;z-index:900;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center}
+.lightbox[hidden]{display:none}
+.lightbox-figure{margin:0;max-width:min(92vw,1200px);max-height:92vh;display:flex;flex-direction:column;align-items:center;gap:12px}
+.lightbox-img{max-width:100%;max-height:calc(92vh - 64px);object-fit:contain;transition:transform .25s ease;cursor:zoom-in}
+.lightbox-img.zoomed{transform:scale(2);cursor:zoom-out}
+.lightbox-caption{color:#eee;font-size:14px;line-height:1.5;text-align:center;max-width:720px}
+.lightbox-caption span{opacity:.75}
+.lightbox-close,.lightbox-prev,.lightbox-next{position:absolute;background:none;border:none;color:#fff;cursor:pointer;line-height:1;z-index:1}
+.lightbox-close{top:16px;right:20px;font-size:40px}
+.lightbox-prev,.lightbox-next{top:50%;transform:translateY(-50%);font-size:56px;padding:16px}
+.lightbox-prev{left:8px}
+.lightbox-next{right:8px}
+.lightbox-counter{position:absolute;bottom:16px;left:20px;color:#ccc;font-size:13px}
+@media screen and (max-width:768px){.lightbox-prev,.lightbox-next{font-size:40px;padding:8px}.lightbox-img{max-height:calc(92vh - 96px)}}

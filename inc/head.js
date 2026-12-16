@@ -8,10 +8,7 @@
     : '<link rel="stylesheet" href="css/content.css" />';
   const hasGallery = document.currentScript.hasAttribute("data-gallery");
   const galleryStyles = hasGallery
-    ? '<link rel="stylesheet" href="lib/lightgallery/lightgallery.css" />'
-    : "";
-  const galleryDependency = hasGallery
-    ? '<script src="lib/jquery-3.5.1.min.js"></script>'
+    ? '<link rel="stylesheet" href="css/lightbox.css" />'
     : "";
 
   // The shared head is inserted while the document is being parsed.
@@ -25,7 +22,6 @@
     <link rel="stylesheet" href="css/style.css" />
     ${portfolioStyles}
 
-    ${galleryDependency}
     <script src="js/portfolio.js"></script>
   `);
 }
