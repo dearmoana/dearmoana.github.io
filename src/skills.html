@@ -1,0 +1,171 @@
+﻿<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Skills | IamEunsil</title>
+    <meta name="description" content="UI/UX 디자이너 김은실의 퍼블리싱·마크업 스킬 데모 모음입니다." />
+    <meta property="og:site_name" content="IamEunsil" />
+    <meta property="og:title" content="Skills | IamEunsil" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="UI/UX 디자이너 김은실의 퍼블리싱·마크업 스킬 데모 모음입니다." />
+    <meta property="og:image" content="https://dearmoana.github.io/img/about_cover.webp" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <include src="inc/head.html" locals='{"page": "portfolio", "gallery": false}'></include>
+  </head>
+
+  <body class="pub">
+    <div id="preloader">
+      <div id="loader"></div>
+    </div>
+    <include src="inc/header.html" locals='{"menu": "portfolio"}'></include>
+
+    <!--*portfolio START*-->
+    <main>
+      <section class="contents-head">
+        <div>
+          <h3 class="ttl">Skills</h3>
+          <p class="lead">
+            Semantic HTML5 markup, CSS3, SCSS, jQuery, and UI libraries —
+            focused on standards-based publishing.
+          </p>
+        </div>
+      </section>
+
+      <div class="swiper-container folio-list publishing">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide item">
+            <a href="pub/designsystem/index.html" target="_blank">
+              <span class="types">Design<br />System</span>
+              <span class="title">codex 활용 디자인시스템 제작</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/scss/index.html" target="_blank">
+              <span class="types">SCSS</span>
+              <span class="title">scss Variables / SCSS</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/form/form_type2.html" target="_blank">
+              <span class="types">Form</span>
+              <span class="title">Type2</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/form/form_type1.html" target="_blank">
+              <span class="types">Form</span>
+              <span class="title">Type1</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/list/list_card1_c3.html" target="_blank">
+              <span class="types">List</span>
+              <span class="title">Card List</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/list/list_blog1.html" target="_blank">
+              <span class="types">List</span>
+              <span class="title">Blog List</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/list/list_leftandright2.html" target="_blank">
+              <span class="types">List</span>
+              <span class="title">Blog List</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/list/list_norm1_c3.html" target="_blank">
+              <span class="types">List</span>
+              <span class="title">Normal List</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/list/view.html" target="_blank">
+              <span class="types">List</span>
+              <span class="title">List View</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/newsletter/index.html" target="_blank">
+              <span class="types">News<br />letter</span>
+              <span class="title">반응형 뉴스레터</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/style5/index.html" target="_blank">
+              <span class="types">Style5</span>
+              <span class="title">HTML5, CSS3, Responsive, jQuery</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/style4/index.html" target="_blank">
+              <span class="types">Style4</span>
+              <span class="title">HTML5, CSS3, Responsive, jQuery</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/style3/index.html" target="_blank">
+              <span class="types">Style3</span>
+              <span class="title">HTML5, CSS3, Responsive, jQuery</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/style2/index.html" target="_blank">
+              <span class="types">Style2</span>
+              <span class="title">HTML5, CSS3, Responsive, jQuery</span>
+            </a>
+          </div>
+          <div class="swiper-slide item">
+            <a href="pub/style1/index.html" target="_blank">
+              <span class="types">Style1</span>
+              <span class="title">HTML5, CSS3, Responsive, jQuery</span>
+            </a>
+          </div>
+        </div>
+        <div class="swiper-scrollbar"></div>
+      </div>
+      <include src="inc/ps.html"></include>
+    </main>
+    <!--//portfolio END-->
+    <include src="inc/footer.html"></include>
+
+    <script src="lib/swiper/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/simple-parallax-js@5.0.2/dist/simpleParallax.min.js"></script>
+
+    <script>
+      var swiper = new Swiper(".swiper-container", {
+        slidesPerView: 7,
+        spaceBetween: 30,
+        speed: 400,
+        autoplay: {
+          delay: 2000,
+          disableOnInteraction: false,
+        },
+        //mousewheel: true,
+        centeredSlides: true,
+        scrollbar: {
+          el: ".swiper-scrollbar",
+          draggable: true,
+        },
+        breakpoints: {
+          0: {
+            slidesPerView: 2,
+          },
+          481: {
+            slidesPerView: 3,
+            spaceBetween: 20,
+          },
+          961: {
+            slidesPerView: 5,
+          },
+          1481: {
+            slidesPerView: 7,
+          },
+        },
+      });
+    </script>
+  </body>
+</html>

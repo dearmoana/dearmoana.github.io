@@ -1,0 +1,78 @@
+﻿<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Edit | IamEunsil</title>
+    <meta name="description" content="UI/UX 디자이너 김은실의 편집 디자인 작업물 포트폴리오입니다." />
+    <meta property="og:site_name" content="IamEunsil" />
+    <meta property="og:title" content="Edit | IamEunsil" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="UI/UX 디자이너 김은실의 편집 디자인 작업물 포트폴리오입니다." />
+    <meta property="og:image" content="https://dearmoana.github.io/img/about_cover.webp" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <include src="inc/head.html" locals='{"page": "portfolio", "gallery": true}'></include>
+  </head>
+  <body class="pub">
+    <div id="preloader">
+      <div id="loader"></div>
+    </div>
+    <include src="inc/header.html" locals='{"menu": "portfolio"}'></include>
+
+    <!--*portfolio START*-->
+    <main>
+      <section class="contents-head">
+        <div>
+          <h3 class="ttl">Edit</h3>
+          <p class="lead">
+            Visual design for posters, logos, name cards, brand identities, and
+            cover art.
+          </p>
+        </div>
+      </section>
+
+      <div class="swiper-container folio-list">
+        <div id="lightgallery" class="swiper-wrapper">
+          <script src="data/edit.js"></script>
+          <script src="js/portfolio-gallery.js"></script>
+        </div>
+        <div class="swiper-scrollbar"></div>
+      </div>
+      <include src="inc/ps.html"></include>
+    </main>
+    <!--//portfolio END-->
+    <include src="inc/footer.html"></include>
+
+    <script src="lib/swiper/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/simple-parallax-js@5.0.2/dist/simpleParallax.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/picturefill/2.3.1/picturefill.min.js"></script>
+    <script src="js/lightbox.js"></script>
+    <script>
+      var swiper = new Swiper(".swiper-container", {
+        slidesPerView: 5,
+        spaceBetween: 30,
+        speed: 400,
+        autoplay: {
+          delay: 2000,
+          disableOnInteraction: false,
+        },
+        //mousewheel: true,
+        centeredSlides: true,
+        scrollbar: {
+          el: ".swiper-scrollbar",
+          draggable: true,
+        },
+        breakpoints: {
+          0: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          961: {
+            slidesPerView: 4,
+          },
+        },
+      });
+
+    </script>
+  </body>
+</html>

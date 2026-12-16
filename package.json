@@ -1,0 +1,1 @@
+{"devDependencies":{"posthtml":"^0.16.6","posthtml-expressions":"^1.11.4","posthtml-include":"^2.0.1"},"name":"dearmoana-portfolio","private":true,"scripts":{"build":"node build.mjs"},"type":"module"}
