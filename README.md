@@ -1,15 +1,12 @@
 # Moana Portfolio
 
-기존 디자인을 유지하는 정적 HTML/CSS/JavaScript 포트폴리오입니다. PHP 실행 환경이나 Gulp/PostHTML 빌드가 필요하지 않습니다.
+GitHub Pages에서 배포하는 정적 HTML/CSS/JavaScript 포트폴리오입니다. PostHTML로 공통 HTML을 합쳐 루트 페이지를 생성합니다.
 
 ## VS Code에서 수정하기
 
-1. ZIP을 풀고 VS Code에서 moana 폴더를 엽니다.
-2. 페이지 본문은 루트 HTML, 제목·메타 태그·스타일 및 스크립트 로딩 목록은 `inc/head.js`, 헤더·메뉴는 `inc/header.js`, 푸터는 `inc/footer.js`에서 수정합니다. `head.js`는 메인 페이지와 서브페이지의 로딩 차이도 관리합니다.
-3. `index.html`을 더블클릭해 확인합니다. VS Code Live Server로도 열 수 있습니다.
-4. Codex에 요청할 때 AGENTS.md의 규칙이 적용되는지 확인하고 변경 사항을 검토합니다.
-
-루트 HTML은 로컬 파일을 열 때 한글 인코딩을 유지하도록 UTF-8 BOM으로 저장합니다. `head.js`는 페이지를 읽는 도중 실행되므로 해당 스크립트에 `async`나 `defer`를 붙이지 않습니다. 자바스크립트를 실행하지 않는 공유 서비스는 Open Graph 태그를 읽지 못할 수 있습니다.
+1. 저장소 폴더를 열고 처음 한 번 `npm ci`를 실행합니다.
+2. 페이지 본문과 제목·설명은 `src/*.html`에서 수정합니다. 공통 메타 태그와 리소스는 `inc/head.html`, 메뉴는 `inc/header.html`, 푸터는 `inc/footer.html`, 페이지 하단 문구는 `inc/ps.html`에서 수정합니다.
+3. `npm run build`로 루트 HTML을 다시 생성한 뒤 `index.html`을 브라우저나 Live Server에서 엽니다. 배포할 때 원본과 생성된 HTML을 함께 커밋합니다.
 
 ## 포트폴리오 이미지 추가
 

@@ -1,18 +1,14 @@
 ﻿<!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>IamEunsil | UI/UX 디자이너 김은실 포트폴리오</title>
-    <meta name="description" content="실무경력 19년차 UI/UX 디자이너 김은실의 포트폴리오. UI/UX 설계, 디자인 시스템, 웹 퍼블리싱 작업물을 소개합니다." />
-    <meta property="og:site_name" content="IamEunsil" />
-    <meta property="og:title" content="IamEunsil | UI/UX 디자이너 김은실 포트폴리오" />
-    <meta property="og:type" content="website" />
-    <meta property="og:description" content="실무경력 19년차 UI/UX 디자이너 김은실의 포트폴리오. UI/UX 설계, 디자인 시스템, 웹 퍼블리싱 작업물을 소개합니다." />
-    <meta property="og:image" content="https://dearmoana.github.io/img/about_cover.webp" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <include src="inc/head.html" locals='{"page": "home", "gallery": false}'></include>
-  </head>
+  <include
+    src="inc/head.html"
+    locals='{
+      "title": "IamEunsil | Visual Designer Kim Eunsil",
+      "description": "Visual Designer Kim Eunsil",
+      "page": "home",
+      "gallery": false
+    }'
+  ></include>
   <body class="idx">
     <div id="preloader">
       <div id="loader"></div>
@@ -67,7 +63,10 @@
             <div class="swiper-slide item">
               <a href="uiux.html">
                 <figure class="img-item">
-                  <img src="img/cover_uiuxdesign.webp" alt="UI/UX 디자인 작업물 표지" />
+                  <img
+                    src="img/cover_uiuxdesign.webp"
+                    alt="UI/UX 디자인 작업물 표지"
+                  />
                 </figure>
                 <div class="txt-item">
                   <strong>UI/UX Design</strong>
@@ -78,7 +77,10 @@
             <div class="swiper-slide item">
               <a href="maintenance.html">
                 <figure class="img-item">
-                  <img src="img/cover_maintenance.webp" alt="웹사이트 운영·유지보수 작업물 표지" />
+                  <img
+                    src="img/cover_maintenance.webp"
+                    alt="웹사이트 운영·유지보수 작업물 표지"
+                  />
                 </figure>
                 <div class="txt-item">
                   <strong>Maintenance</strong>
@@ -89,7 +91,10 @@
             <div class="swiper-slide item">
               <a href="skills.html">
                 <figure class="img-item">
-                  <img src="img/cover_skills.webp" alt="퍼블리싱 스킬 데모 표지" />
+                  <img
+                    src="img/cover_skills.webp"
+                    alt="퍼블리싱 스킬 데모 표지"
+                  />
                 </figure>
                 <div class="txt-item">
                   <strong>Skills</strong>
@@ -100,7 +105,10 @@
             <div class="swiper-slide item">
               <a href="edit.html">
                 <figure class="img-item">
-                  <img src="img/cover_edit.webp" alt="편집 디자인 작업물 표지" />
+                  <img
+                    src="img/cover_edit.webp"
+                    alt="편집 디자인 작업물 표지"
+                  />
                 </figure>
                 <div class="txt-item">
                   <strong>Edit</strong>
@@ -192,7 +200,11 @@
             Ab<i class="xi-emoticon-happy"></i>ut Me
           </h4>
           <figure class="about-cover">
-            <img src="img/about_cover.webp" alt="김은실 프로필 사진" class="move-down" />
+            <img
+              src="img/about_cover.webp"
+              alt="김은실 프로필 사진"
+              class="move-down"
+            />
             <figcaption>it's me!</figcaption>
           </figure>
         </div>
@@ -265,10 +277,30 @@
                 매칭한 스타일을 좋아합니다.
               </p>
               <a href="outfit.html" class="images">
-                <img src="img/outfit1.webp" alt="아웃핏 사진 1" loading="lazy" decoding="async" />
-                <img src="img/outfit2.webp" alt="아웃핏 사진 2" loading="lazy" decoding="async" />
-                <img src="img/outfit3.webp" alt="아웃핏 사진 3" loading="lazy" decoding="async" />
-                <img src="img/outfit4.webp" alt="아웃핏 사진 4" loading="lazy" decoding="async" />
+                <img
+                  src="img/outfit1.webp"
+                  alt="아웃핏 사진 1"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  src="img/outfit2.webp"
+                  alt="아웃핏 사진 2"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  src="img/outfit3.webp"
+                  alt="아웃핏 사진 3"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  src="img/outfit4.webp"
+                  alt="아웃핏 사진 4"
+                  loading="lazy"
+                  decoding="async"
+                />
                 <span>click!</span>
               </a>
             </div>
@@ -306,12 +338,7 @@
             </div>
           </li>
         </ul>
-        <div class="ps">
-          <p>
-            <span class="underline">유능한</span> 회사와 함께 더욱 성장하고
-            싶습니다.
-          </p>
-        </div>
+        <include src="inc/ps.html" locals='{"variant":"home"}'></include>
       </section>
     </main>
     <include src="inc/footer.html"></include>

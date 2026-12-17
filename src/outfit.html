@@ -1,18 +1,14 @@
 ﻿<!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Outfit | IamEunsil</title>
-    <meta name="description" content="디자이너 김은실의 아웃핏 기록입니다." />
-    <meta property="og:site_name" content="IamEunsil" />
-    <meta property="og:title" content="Outfit | IamEunsil" />
-    <meta property="og:type" content="website" />
-    <meta property="og:description" content="디자이너 김은실의 아웃핏 기록입니다." />
-    <meta property="og:image" content="https://dearmoana.github.io/img/about_cover.webp" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <include src="inc/head.html" locals='{"page": "portfolio", "gallery": false}'></include>
-  </head>
+  <include
+    src="inc/head.html"
+    locals='{
+      "title": "Outfit | IamEunsil",
+      "description": "Visual Designer Kim Eunsil",
+      "page": "portfolio",
+      "gallery": false
+    }'
+  ></include>
   <body class="pub">
     <div id="preloader">
       <div id="loader"></div>
@@ -34,7 +30,7 @@
           <script src="js/portfolio-gallery.js"></script>
         </div>
       </div>
-      <include src="inc/ps.html"></include>
+      <include src="inc/ps.html" locals='{"variant":"portfolio"}'></include>
     </main>
     <!--//portfolio END-->
     <include src="inc/footer.html"></include>
