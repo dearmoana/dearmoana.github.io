@@ -6,6 +6,7 @@ html {
   scroll-behavior: smooth;
   overflow-x: hidden;
   overflow-x: clip;
+  max-width: 100%;
 
   /*BREAK*/
   @include media-max-width(1480px) {
@@ -98,6 +99,8 @@ body {
   word-break: keep-all;
   overflow-x: hidden;
   overflow-x: clip;
+  max-width: 100%;
+  overscroll-behavior-x: none;
   position: relative;
 }
 
