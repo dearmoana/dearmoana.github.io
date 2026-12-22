@@ -1073,6 +1073,14 @@ contact
     }
 
     p {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      align-items: start;
+
+      .ps-text {
+        grid-column: 2;
+      }
+
       &::before,
       &::after {
         @include inline-block-align;
@@ -1213,10 +1221,6 @@ contact
         display: block;
       }
 
-      .ps-line2 {
-        display: inline-block;
-        padding-left: 1.42rem;
-      }
 
       p {
         &::before {
