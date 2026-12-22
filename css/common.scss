@@ -4,6 +4,8 @@
 html {
   font-size: 20px;
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  overflow-x: clip;
 
   /*BREAK*/
   @include media-max-width(1480px) {
@@ -95,6 +97,8 @@ body {
   font-family: $font-family-pretendard;
   word-break: keep-all;
   overflow-x: hidden;
+  overflow-x: clip;
+  position: relative;
 }
 
 .invisible {
