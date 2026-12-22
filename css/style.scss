@@ -1079,10 +1079,18 @@ contact
 
       .ps-text {
         grid-column: 2;
+
+        &::after {
+          content: "\275E";
+          @include inline-block-align;
+          @include position-element(relative, $top: -5px);
+          margin: {
+            left: 0.25rem;
+          }
+        }
       }
 
-      &::before,
-      &::after {
+      &::before {
         @include inline-block-align;
       }
 
@@ -1094,13 +1102,6 @@ contact
         font-size: 2.5rem;
       }
 
-      &::after {
-        content: "\275E";
-        @include position-element(relative, $top: -5px);
-        margin: {
-          left: 0.25rem;
-        }
-      }
     }
   }
 
