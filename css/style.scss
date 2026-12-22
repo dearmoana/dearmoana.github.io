@@ -477,8 +477,11 @@ $skill-pill-height: 4rem;
       right: 2.5rem;
       left: 2.5rem;
     }
+    display: flex;
+    align-items: center;
+    justify-content: center;
     @include font-weight-and-size(600, 0.9rem);
-    line-height: $skill-pill-height;
+    line-height: 1;
     color: $color-text;
     letter-spacing: 0.06rem;
     text-transform: uppercase;
@@ -488,8 +491,8 @@ $skill-pill-height: 4rem;
     }
 
     .skill-icon {
-      @include position-element(relative, $top: -2px);
-      @include inline-block-align;
+      display: block;
+      flex: none;
       margin-right: 0.5rem;
       width: 1em;
       height: 1em;

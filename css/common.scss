@@ -272,12 +272,17 @@ $navigation-button-size: 65px;
   }
   @include square-size($navigation-button-size);
   @include font-size-line-height-and-color(1.75rem, $navigation-button-size, $color-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
   border: none;
   cursor: pointer;
 
   .nav-icon {
     @include square-size(1em);
-    vertical-align: middle;
+    display: block;
+    flex: none;
   }
 
   //break
