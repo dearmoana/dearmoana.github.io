@@ -189,6 +189,10 @@ INDEX
       }
     }
 
+    .section.portfolio {
+      overflow: hidden;
+    }
+
     .folio-list {
       margin: {
         right: -60px;
@@ -1199,6 +1203,7 @@ contact
 
     .ps {
       font-size: 1.25rem;
+      white-space: normal;
 
       p {
         &::before {
