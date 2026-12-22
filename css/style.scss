@@ -1213,6 +1213,11 @@ contact
         display: block;
       }
 
+      .ps-line2 {
+        display: inline-block;
+        padding-left: 1.3rem;
+      }
+
       p {
         &::before {
           margin: {
