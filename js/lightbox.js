@@ -13,13 +13,13 @@
   overlay.setAttribute('aria-label', '이미지 크게 보기');
   overlay.hidden = true;
   overlay.innerHTML = `
-    <button type="button" class="lightbox-close" aria-label="닫기">&times;</button>
-    <button type="button" class="lightbox-prev" aria-label="이전 이미지">&#8249;</button>
+    <button type="button" class="lightbox-close" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    <button type="button" class="lightbox-prev" aria-label="이전 이미지"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
     <figure class="lightbox-figure">
       <img class="lightbox-img" alt="" />
       <figcaption class="lightbox-caption"></figcaption>
     </figure>
-    <button type="button" class="lightbox-next" aria-label="다음 이미지">&#8250;</button>
+    <button type="button" class="lightbox-next" aria-label="다음 이미지"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
     <div class="lightbox-counter" aria-live="polite"></div>
   `;
   document.body.append(overlay);

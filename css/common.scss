@@ -275,12 +275,9 @@ $navigation-button-size: 65px;
   border: none;
   cursor: pointer;
 
-  i {
-    margin: {
-      right: 50%;
-      left: 50%;
-    }
-    transform: translateX(-50%);
+  .nav-icon {
+    @include square-size(1em);
+    vertical-align: middle;
   }
 
   //break

@@ -13,7 +13,6 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="fonts/pretendard.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&amp;display=swap">
-  <link rel="stylesheet" href="fonts/xeicon.min.css">
   <link rel="stylesheet" href="lib/swiper/swiper-bundle.min.css">
 <link rel="stylesheet" href="css/common.css">
   <link rel="stylesheet" href="css/style.css">
@@ -30,15 +29,15 @@
   </h1>
   <section class="nav">
     <h2 class="hidden">Navigation</h2>
-    <button type="button" class="nav-open-btn">
-      <i class="xi-bars"></i>
+    <button type="button" class="nav-open-btn" aria-label="메뉴 열기">
+      <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
     </button>
     <nav class="nav-contents">
       <h3 class="nav-ttl">
         <a href="index.html">i am<br> eunsil</a>
       </h3>
-      <button type="button" class="nav-close-btn">
-        <i class="xi-close-thin"></i>
+      <button type="button" class="nav-close-btn" aria-label="메뉴 닫기">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"></path></svg>
       </button>
       <ul class="nav-list">
         
@@ -170,37 +169,43 @@
         <dl class="list">
           <dt>Visual Design</dt>
           <dd class="item">
-            <span><i class="xi-figma"></i>Figma</span>
+            <img class="skill-icon skill-icon--figma" src="img/ico_file_figma.svg" alt="">Figma
           </dd>
           <dd class="item">
-            <span><i class="xi-photoshop-circle"></i>Photoshop</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM6 7h3.4c2.5 0 3.8 1.2 3.8 3.1 0 2.1-1.5 3.3-3.9 3.3H8V17H6V7Zm2 1.8v2.8h1.4c1.2 0 1.8-.5 1.8-1.4s-.6-1.4-1.8-1.4H8Zm6 6.2c.7.4 1.3.6 2 .6.6 0 1-.2 1-.6 0-.3-.3-.5-1.2-.8-1.3-.4-2-1.1-2-2.1 0-1.4 1.1-2.3 2.7-2.3.8 0 1.6.2 2.2.5l-.5 1.5a3.8 3.8 0 0 0-1.7-.4c-.5 0-.8.2-.8.5s.3.5 1.2.8c1.4.4 2.1 1.1 2.1 2.2 0 1.5-1.1 2.4-3 2.4-1 0-2-.2-2.6-.6l.6-1.7Z"></path></svg>Photoshop
           </dd>
           <dd class="item">
-            <span><i class="xi-illustrator-circle"></i>Illustrator</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM6 17l3.5-10h2.7l3.6 10h-2.2l-.8-2.4H9L8.2 17H6Zm3.6-4.2h2.6l-1.3-4.1-1.3 4.1ZM17 10h2v7h-2v-7Zm1-3a1.1 1.1 0 1 0 0 2.2A1.1 1.1 0 0 0 18 7Z"></path></svg>Illustrator
           </dd>
           <dd class="item">
-            <span><i class="xi-office"></i>Power Point</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 6.5 14 2l6 2v16l-6 2-11-4 11 1.1V5.5L7 8v9l-4 1V6.5Z"></path></svg>Power Point
           </dd>
         </dl>
         <dl class="list">
           <dt>UI Development & Publishing</dt>
           <dd class="item">
-            <span><i class="xi-browser"></i>HTML</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18"></path></svg>HTML
           </dd>
           <dd class="item">
-            <span><i class="xi-browser-text"></i>CSS</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M7 13h10M7 16h7"></path></svg>CSS
           </dd>
           <dd class="item">
-            <span><i class="xi-code"></i>SCSS</span>
+            <svg class="skill-icon skill-icon--code" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-14-4 16"></path></svg>SCSS
           </dd>
           <dd class="item">
-            <span><i class="xi-code"></i>JQuery</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18"></rect><path d="M12 3v18M3 12h18"></path></svg>Various Libraries
+          </dd>
+        </dl>
+        <dl class="list">
+          <dt>AI Tools & Platforms</dt>
+          <dd class="item">
+            <img class="skill-icon skill-icon--brand" src="img/ico_chatgpt.svg" alt="">ChatGPT&#40;Codex&#41;
           </dd>
           <dd class="item">
-            <span><i class="xi-layout-snb"></i>Bootstrap</span>
+            <img class="skill-icon skill-icon--brand" src="img/ico_claude.svg" alt="">Claude
           </dd>
           <dd class="item">
-            <span><i class="xi-border-all"></i>Various Libraries</span>
+            <img class="skill-icon skill-icon--brand" src="img/ico_gemini.svg" alt="">Gemini
           </dd>
         </dl>
       </section>
@@ -210,10 +215,10 @@
           <h3 class="ttl">Self-Introduction</h3>
         </header>
         <div class="contents-top">
-          <h4 class="about-ttl">
+          <h4 class="about-ttl" aria-label="This is Everything About Me">
             This is<br>
             Everything<br>
-            Ab<i class="xi-emoticon-happy"></i>ut Me
+            Ab<svg class="about-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 14.5a4.5 4.5 0 0 0 8 0"></path><circle cx="9" cy="10" r="1" fill="currentColor" stroke="none"></circle><circle cx="15" cy="10" r="1" fill="currentColor" stroke="none"></circle></svg>ut Me
           </h4>
           <figure class="about-cover">
             <img src="img/about_cover.webp" alt="김은실 프로필 사진" class="move-down">

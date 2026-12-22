@@ -473,61 +473,52 @@ $skill-pill-height: 4rem;
     border-radius: 50px;
     background-color: #fff;
     border: 1px solid #ccc;
-    transition: 0.3s;
+    padding: {
+      right: 2.5rem;
+      left: 2.5rem;
+    }
+    @include font-weight-and-size(600, 0.9rem);
+    line-height: $skill-pill-height;
+    color: $color-text;
+    letter-spacing: 0.06rem;
+    text-transform: uppercase;
 
     &:hover {
-      > span {
-        color: $color-skills-accent;
-      }
+      color: $color-skills-accent;
     }
 
-    > span {
-      padding: {
-        right: 2.5rem;
-        left: 2.5rem;
-      }
-      @include font-weight-and-size(600, 0.9rem);
-      line-height: $skill-pill-height;
-      color: $color-text;
-      letter-spacing: 0.06rem;
-      text-transform: uppercase;
-      display: block;
-    }
-
-    i {
+    .skill-icon {
       @include position-element(relative, $top: -2px);
-      margin: {
-        right: 0.5rem;
-      }
       @include inline-block-align;
+      margin-right: 0.5rem;
+      width: 1em;
+      height: 1em;
+      font-size: 2rem;
+    }
 
-      &.xi-code {
-        font-size: 2.25rem;
-      }
+    .skill-icon--code {
+      font-size: 2.25rem;
+    }
 
-      &:not(.xi-code) {
-        font-size: 2rem;
-      }
+    .skill-icon--figma {
+      width: 24px;
+      height: 28px;
+      object-fit: contain;
+    }
 
-      &.xi-figma {
-        width: 24px;
-        height: 28px;
-        background-image: url(../img/ico_file_figma.svg);
-        background-size: contain;
-        background-repeat: no-repeat;
-        background-position: 50% 50%;
-      }
+    .skill-icon--brand {
+      width: 0.8em;
+      height: 0.8em;
+      object-fit: contain;
     }
   }
 
   //break
   @include media-max-width(1280px) {
     .item {
-      > span {
-        padding: {
-          right: 2rem;
-          left: 2rem;
-        }
+      padding: {
+        right: 2rem;
+        left: 2rem;
       }
     }
   } //1280
@@ -566,29 +557,24 @@ $skill-pill-height: 4rem;
       }
       min-width: calc(33.333333% - 20px);
       height: $skill-pill-height - 0.5rem;
+      padding: {
+        right: 1.5rem;
+        left: 1.5rem;
+      }
+      font-size: 0.75rem;
+      line-height: $skill-pill-height - 0.5rem;
 
-      > span {
-        padding: {
-          right: 1.5rem;
-          left: 1.5rem;
-        }
-        font-size: 0.75rem;
-        line-height: $skill-pill-height - 0.5rem;
+      .skill-icon {
+        font-size: 1.5rem;
       }
 
-      i {
-        &.xi-code {
-          font-size: 1.75rem;
-        }
+      .skill-icon--code {
+        font-size: 1.75rem;
+      }
 
-        &:not(.xi-code) {
-          font-size: 1.5rem;
-        }
-
-        &.xi-figma {
-          width: 17px;
-          height: 21px;
-        }
+      .skill-icon--figma {
+        width: 17px;
+        height: 21px;
       }
     }
   } //768
@@ -612,24 +598,19 @@ $skill-pill-height: 4rem;
     .item {
       min-width: calc(33.333333% - 10px);
       height: $skill-pill-height - 1rem;
+      line-height: $skill-pill-height - 1rem;
 
-      > span {
-        line-height: $skill-pill-height - 1rem;
+      .skill-icon {
+        font-size: 1rem;
       }
 
-      i {
-        &.xi-code {
-          font-size: 1.25rem;
-        }
+      .skill-icon--code {
+        font-size: 1.25rem;
+      }
 
-        &:not(.xi-code) {
-          font-size: 1rem;
-        }
-
-        &.xi-figma {
-          width: 10px;
-          height: 13px;
-        }
+      .skill-icon--figma {
+        width: 10px;
+        height: 13px;
       }
     }
   } //480
@@ -637,10 +618,7 @@ $skill-pill-height: 4rem;
   @include media-max-width(360px) {
     .item {
       height: $skill-pill-height - 1.5rem;
-
-      > span {
-        line-height: $skill-pill-height - 1.5rem;
-      }
+      line-height: $skill-pill-height - 1.5rem;
     }
   } //360
 }
@@ -667,8 +645,10 @@ about
     @include font-weight-size-and-line-height(800, 6.5rem, 1);
     text-transform: uppercase;
 
-    i {
+    .about-icon {
       @include position-element(relative, $top: 10px);
+      @include square-size(1em);
+      vertical-align: baseline;
       margin: {
         right: -0.5rem;
         left: -0.5rem;
@@ -797,7 +777,7 @@ about
     .about-ttl {
       font-size: 4.75rem;
 
-      i {
+      .about-icon {
         top: 8px;
       }
     }
@@ -811,7 +791,7 @@ about
     .about-ttl {
       font-size: 4.5rem;
 
-      i {
+      .about-icon {
         top: 5px;
       }
     }
@@ -825,7 +805,7 @@ about
     .about-ttl {
       font-size: 4rem;
 
-      i {
+      .about-icon {
         margin: {
           right: -0.35rem;
           left: -0.35rem;
@@ -848,7 +828,7 @@ about
     .about-ttl {
       font-size: 6vw;
 
-      i {
+      .about-icon {
         margin: {
           right: -0.25rem;
           left: -0.25rem;
@@ -875,7 +855,7 @@ about
 
   @include media-max-width(768px) {
     .about-ttl {
-      i {
+      .about-icon {
         margin: {
           right: -0.15rem;
           left: -0.15rem;
